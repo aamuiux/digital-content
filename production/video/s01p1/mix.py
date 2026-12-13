@@ -59,6 +59,7 @@ for name,t in sorted(ev,key=lambda x:x[1]):
 for name,a,b in amb:
     o,g=AP[name];dur=b-a;ins+=['-stream_loop','-1','-i',o];ms=int(a*1000)
     fc.append(f'[{n}:a]atrim=0:{dur:.3f},asetpts=PTS-STARTPTS,volume={g:.2f}dB,afade=t=in:d=1.2,afade=t=out:st={max(0,dur-1.2):.3f}:d=1.2,adelay={ms}|{ms}[a{n}]');lab.append(f'[a{n}]');n+=1
+Im,pkm=meas('music_bed.wav');ins+=['-i','music_bed.wav'];fc.append(f'[{n}:a]volume={-40-Im:.2f}dB[mu]');lab.append('[mu]');print('music gain',round(-40-Im,1),'from',Im);n+=1
 fc.append(''.join(lab)+f'amix=inputs={len(lab)}:normalize=0:dropout_transition=0,aformat=channel_layouts=mono,apad=whole_dur={TOT},atrim=0:{TOT},afade=t=in:d=0.3,afade=t=out:st={TOT-0.6}:d=0.6[m]')
 cmd=['ffmpeg','-y','-v','error']+ins+['-filter_complex',';'.join(fc),'-map','[m]','-ar','48000','mix_sfx_raw.wav']
 r=sh(cmd);print(r.stderr[:600] or 'mixed');print(len(lab),'inputs')
