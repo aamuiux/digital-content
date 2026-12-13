@@ -4,6 +4,7 @@ from collections import OrderedDict
 from plan import *
 SUBS=json.load(open('subs.json'))
 W,H=1080,1920
+BOT,TOP=1470,400
 _cache=OrderedDict();_scache={}
 def load(p):
     if p in _cache:_cache.move_to_end(p);return _cache[p]
@@ -38,7 +39,7 @@ def render(f):
     if pos:
         for sb in SUBS:
             if sb['start']<=t<sb['end']:
-                a=sload(sb['file']);h,w=a.shape[:2];x=(W-w)//2;cy=1640 if pos=='bottom' else 300;y=int(cy-h/2)
+                a=sload(sb['file']);h,w=a.shape[:2];x=(W-w)//2;cy=BOT if pos=='bottom' else TOP;y=int(cy-h/2)
                 al=a[:,:,3:4]/255.0;reg=img[y:y+h,x:x+w];img[y:y+h,x:x+w]=reg*(1-al)+a[:,:,:3]*al;break
     # global fade in at start / out at end
     tot=TL['total']
