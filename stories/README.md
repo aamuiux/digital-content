@@ -17,7 +17,7 @@
 |---|---|---|---|---|
 | S01 | বৃহস্পতিবারের দাবা | ৪ | ✅ অ্যাপ্রুভড (সংস্করণ ২) | [S01-brihoshpotibarer-daba--APPROVED.md](series/S01-brihoshpotibarer-daba--APPROVED.md) |
 | S02 | খুঁত ধরা থালা | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ২) | [S02-khut-dhora-thala--APPROVED.md](series/S02-khut-dhora-thala--APPROVED.md) |
-| S03 | দরজার নিচের ছবি | ৩ | ✍️ রিভিউ চলছে (সংস্করণ ১) | [S03-dorjar-nicher-chobi.md](series/S03-dorjar-nicher-chobi.md) |
+| S03 | দরজার নিচের ছবি | ৩ | ✍️ রিভিউ চলছে (সংস্করণ ২) | [S03-dorjar-nicher-chobi.md](series/S03-dorjar-nicher-chobi.md) |
 | S04 | অয়নের ফোন রিচার্জ | ৩ | 💡 আইডিয়া | [S04-ayoner-phone-recharge.md](series/S04-ayoner-phone-recharge.md) |
 | S05 | একুশটা দরখাস্ত | ৪ | 💡 আইডিয়া | [S05-ekushta-dorkhasto.md](series/S05-ekushta-dorkhasto.md) |
 | S06 | বাবার ঘড়ির দশ মিনিট | ৩ | 💡 আইডিয়া | [S06-babar-ghorir-dosh-minit.md](series/S06-babar-ghorir-dosh-minit.md) |
