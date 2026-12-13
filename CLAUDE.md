@@ -243,7 +243,7 @@
 - S03: নুসরাত ভাবি, রাফি (৮ বছরের ছেলের গলা)।
 
 ## ৯. গিট
-- রিপো: https://github.com/aamuiux/digital-content (পাবলিক, ব্যবহারকারী প্রাইভেট করবেন), **কাজ চলছে ব্রাঞ্চ `claude/quirky-turing-iifxm4`-এ, `main`-এ নয়**। রিমোট SSH-এ: `git@github.com:aamuiux/digital-content.git`।
+- রিপো: https://github.com/aamuiux/digital-content (পাবলিক, ব্যবহারকারী প্রাইভেট করবেন), **সবকিছু `main`-এ পুশ করা আছে (ব্যবহারকারীর নির্দেশে, ২০২৬-১২-১৩); `claude/quirky-turing-iifxm4` ব্রাঞ্চও একই কমিটে। নতুন কাজ `main`-এ**। রিমোট SSH-এ: `git@github.com:aamuiux/digital-content.git`।
 - প্রতিটা কাজ শেষে নিজে কমিট আর পুশ করবে। কমিট মেসেজ ইংরেজিতে।
 - পুশের পর `git status -sb` দিয়ে দেখবে লোকাল আর `origin/main` একই আছে কিনা।
 - নতুন কম্পিউটারে SSH কী না থাকলে ব্যবহারকারীকে জানাবে। নিজে কোনো ক্রেডেনশিয়াল খুঁজবে না বা টাইপ করবে না।

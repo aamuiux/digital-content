@@ -31,4 +31,4 @@
 "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --allow-file-access-from-files --virtual-time-budget=3000 --window-size=1400,7600 --screenshot=research/character-sheet.png research/character-sheet.html
 ```
 
-`reference/`-এ ব্যবহারকারীর দেওয়া ২টা Dearlife Bengali রেফারেন্স ভিডিও আছে (স্টাইল স্টাডি, ব্যবহারকারীর নির্দেশে, রিপো প্রাইভেট করা হবে)। আগের ২টা রেফারেন্স রিপোতে নেই। **কাজ চলছে ব্রাঞ্চ `claude/quirky-turing-iifxm4`-এ।**
+`reference/`-এ ব্যবহারকারীর দেওয়া ২টা Dearlife Bengali রেফারেন্স ভিডিও আছে (স্টাইল স্টাডি, ব্যবহারকারীর নির্দেশে, রিপো প্রাইভেট করা হবে)। আগের ২টা রেফারেন্স রিপোতে নেই। **সবকিছু `main`-এ।**
