@@ -15,7 +15,7 @@
 ## বোর্ড
 | # | গল্প | পর্ব | স্ট্যাটাস | ফাইল |
 |---|---|---|---|---|
-| S01 | বৃহস্পতিবারের দাবা | ৪ | ✍️ রিভিউ চলছে (সংস্করণ ২) | [S01-brihoshpotibarer-daba.md](series/S01-brihoshpotibarer-daba.md) |
+| S01 | বৃহস্পতিবারের দাবা | ৪ | ✅ অ্যাপ্রুভড (সংস্করণ ২) | [S01-brihoshpotibarer-daba--APPROVED.md](series/S01-brihoshpotibarer-daba--APPROVED.md) |
 | S02 | খুঁত ধরা থালা | ৩ | 💡 আইডিয়া | [S02-khut-dhora-thala.md](series/S02-khut-dhora-thala.md) |
 | S03 | দরজার নিচের ছবি | ৩ | 💡 আইডিয়া | [S03-dorjar-nicher-chobi.md](series/S03-dorjar-nicher-chobi.md) |
 | S04 | অয়নের ফোন রিচার্জ | ৩ | 💡 আইডিয়া | [S04-ayoner-phone-recharge.md](series/S04-ayoner-phone-recharge.md) |
