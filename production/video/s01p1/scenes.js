@@ -6,8 +6,8 @@ window.eyes=function(x1,x2,y,expr,ink){ return _eyes(x1,x2,y,_bl?'closed':expr,i
 const GEN={meghla:e=>meghla(e),shuvo:e=>shuvo(e),baba:e=>baba(e),ma:e=>ma(e),girl:e=>girl(e),boy:e=>boy(e)};
 function C(name,expr,st){ _mo=(st.talk===name); _bl=!!st.blink; const s=GEN[name](expr); _mo=false;_bl=false; return s; }
 // place a character: x=centre, feet=baseline y, sc=scale
-const at=(svg,x,feet,sc,flip)=> flip? `<g transform="translate(${x+145*sc} ${feet-506*sc}) scale(${-sc} ${sc})">${svg}</g>` : `<g transform="translate(${x-145*sc} ${feet-506*sc}) scale(${sc})">${svg}</g>`;
-const knightPath=`
+const at=(svg,x,feet,sc,flip)=>`<!--CH--><g filter="url(#chf)">${flip?`<g transform="translate(${x+145*sc} ${feet-506*sc}) scale(${-sc} ${sc})">${svg}</g>`:`<g transform="translate(${x-145*sc} ${feet-506*sc}) scale(${sc})">${svg}</g>`}</g><!--/CH-->`;
+const knightPathRaw=`
 <path d="M52 338 h236 q18 0 18 18 v16 h-272 v-16 q0 -18 18 -18Z" fill="#14121a"/>
 <path d="M72 340 C72 300 96 276 118 252 C96 250 70 244 54 228 C42 216 44 196 62 184 L118 140 C120 110 132 88 154 76 L152 44 L176 66 C184 62 194 60 202 62 L208 56 C262 92 288 160 282 236 C278 288 268 316 272 340Z" fill="#2b2833"/>
 <path d="M208 56 L196 62 L202 70 L214 66Z" fill="#2b2833"/>
@@ -18,6 +18,7 @@ const knightPath=`
 <circle cx="150" cy="130" r="10" fill="#f3ead6"/><circle cx="147" cy="132" r="5" fill="#14121a"/>
 <ellipse cx="58" cy="208" rx="6" ry="4" fill="#14121a"/>
 <path d="M60 232 q40 10 70 -14" stroke="#14121a" stroke-width="4" fill="none" stroke-linecap="round" opacity=".6"/>`;
+const knightPath=`<!--CH-->${knightPathRaw}<!--/CH-->`;
 const knight=(cx,cy,s,rot=0)=>`<g transform="translate(${cx} ${cy}) rotate(${rot}) scale(${s}) translate(-180 -208)">${knightPath}</g>`;
 const phone=(x,y,rot,glow='#bfe3ff')=>`<g transform="translate(${x} ${y}) rotate(${rot})"><rect x="-13" y="-25" width="26" height="50" rx="6" fill="#1c1c22"/><rect x="-10" y="-21" width="20" height="40" rx="3" fill="${glow}" opacity=".9"/></g>`;
 const SKIN={meghla:'#dba27c',shuvo:'#c48b62',baba:'#c99570',ma:'#c99570'};
@@ -89,9 +90,9 @@ const SHOTS={
  meghlaThink:st=>`${roomLight()}<g transform="translate(130 940)"><rect x="0" y="0" width="100" height="14" fill="#7a4a32"/><rect x="40" y="14" width="20" height="290" fill="#7a4a32"/><path d="M-10 -20 q60 -90 120 0Z" fill="#f6d26a"/></g>
   ${shadow(600,1740,330)}${at(C('meghla',st.k?'neutral':'sad',st),600,1740,2.1)}<g transform="translate(${600-145*2.1+92*2.1} ${1740-506*2.1+300*2.1}) rotate(-6) scale(.66) translate(-180 -340)">${knightPath}</g><circle cx="${600-145*2.1+92*2.1}" cy="${1740-506*2.1+305*2.1}" r="23" fill="#dba27c"/>`,
  calendar:st=>{const th=[3,10,17,24];const cells=[];for(let r=0;r<5;r++)for(let c=0;c<7;c++){const d=r*7+c-1;if(d>=1&&d<=30){const x=130+c*120,y=500+r*150;cells.push(`<text x="${x+60}" y="${y+92}" font-size="52" text-anchor="middle" fill="${c===4?'#7b1e3e':'#3a2a22'}" font-weight="${c===4?800:500}">${bn(d)}</text>${c===4&&th.indexOf(d)>=0&&th.indexOf(d)<st.k?`<circle cx="${x+60}" cy="${y+72}" r="54" fill="none" stroke="#e53935" stroke-width="9"/>`:''}`)}}
-   return `<rect width="1080" height="1920" fill="#d9c3a0"/><rect x="60" y="340" width="960" height="940" rx="26" fill="#f6efe1" stroke="#8a5a3c" stroke-width="12"/><rect x="60" y="340" width="960" height="120" rx="26" fill="#b51f32"/><text x="540" y="425" font-size="62" text-anchor="middle" fill="#fff" font-weight="800">অগ্রহায়ণ</text>
+   return `<rect width="1080" height="1920" fill="#d9c3a0"/><g transform="translate(0 130)"><rect x="60" y="340" width="960" height="940" rx="26" fill="#f6efe1" stroke="#8a5a3c" stroke-width="12"/><rect x="60" y="340" width="960" height="120" rx="26" fill="#b51f32"/><text x="540" y="425" font-size="62" text-anchor="middle" fill="#fff" font-weight="800">অগ্রহায়ণ</text>
    ${['রবি','সোম','মঙ্গল','বুধ','বৃহঃ','শুক্র','শনি'].map((n,i)=>`<text x="${190+i*120}" y="${500}" font-size="34" text-anchor="middle" fill="${i===4?'#7b1e3e':'#6a5a4a'}" font-weight="700">${n}</text>`).join('')}<g transform="translate(0 -20)">${cells.join('')}</g>
-   <g transform="translate(800 1178) scale(.55)"><rect x="-200" y="-90" width="400" height="180" rx="22" fill="#14121a"/><text x="0" y="40" font-size="110" text-anchor="middle" fill="#ff6a4a" font-family="monospace" font-weight="700">${bn('9:30')}</text></g>`;},
+   <g transform="translate(800 1178) scale(.55)"><rect x="-200" y="-90" width="400" height="180" rx="22" fill="#14121a"/><text x="0" y="40" font-size="110" text-anchor="middle" fill="#ff6a4a" font-family="monospace" font-weight="700">${bn('9:30')}</text></g></g>`;},
  hallShuvo:st=>`${hallNight()}${shadow(540,1740,330)}${at(C('shuvo',st.k?'neutral':'neutral',st),600,1740,2.05)}`,
  meghlaNight:st=>`${roomNight()}${lampGlow(260,900)}${shadow(560,1740,330)}${at(C('meghla',st.k?'surprised':'sad',st),560,1740,2.15)}<g transform="translate(${560-145*2.15+92*2.15} ${1740-506*2.15+300*2.15}) rotate(-6) scale(.66) translate(-180 -340)">${knightPath}</g><circle cx="${560-145*2.15+92*2.15}" cy="${1740-506*2.15+305*2.15}" r="23" fill="#dba27c"/>`,
  nightCall:st=>`${roomNight()}${shadow(540,2000,360)}${at(phoneChar('meghla',st.k?'surprised':'neutral',st),540,2060,3.3)}`,
@@ -124,13 +125,25 @@ const SHOTS={
   <text x="540" y="620" font-size="${st.k?440:380}" text-anchor="middle" fill="#ffc93c" font-weight="900" stroke="#0a1218" stroke-width="22" paint-order="stroke" opacity="${st.k?1:.9}">?</text>`,
  card:st=>`<rect width="1080" height="1920" fill="#14121a"/><text x="540" y="930" font-size="130" text-anchor="middle" fill="#fff3d6" font-weight="900">চলবে…</text><text x="540" y="1090" font-size="96" text-anchor="middle" fill="#ffc93c" font-weight="900">পর্ব ২</text>`
 };
-const DEFS=`<defs><linearGradient id="bgdark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2f3a"/><stop offset="1" stop-color="#0f1a22"/></linearGradient>
+const DEFS=`<defs><filter id="chf" x="-6%" y="-4%" width="112%" height="108%"><feOffset in="SourceAlpha" dx="10" dy="10" result="so"/><feFlood flood-color="#3a2a1c" flood-opacity=".16"/><feComposite in2="so" operator="in" result="sh"/><feColorMatrix in="SourceGraphic" type="matrix" values="0.45 0 0 0 0  0 0.45 0 0 0  0 0 0.45 0 0  0 0 0 1 0" result="dk"/><feMorphology in="dk" operator="dilate" radius="3" result="dd"/><feMerge><feMergeNode in="sh"/><feMergeNode in="dd"/><feMergeNode in="SourceGraphic"/></feMerge></filter><linearGradient id="bgdark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8aa0a8"/><stop offset="1" stop-color="#5f7882"/></linearGradient>
 <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".5"/></filter>
 <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 .3 0 0 0 0 .2 0 0 0 0 .1 0 0 0 .1 0" result="g"/><feComposite in="g" in2="SourceGraphic" operator="in" result="gg"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="gg"/></feMerge></filter>
 <pattern id="weave" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#6e7f3e"/><path d="M0 7 H14 M7 0 V14" stroke="#627336" stroke-width="2"/></pattern>
 <radialGradient id="spot" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe7a8" stop-opacity=".45"/><stop offset="1" stop-color="#ffe7a8" stop-opacity="0"/></radialGradient>
 <radialGradient id="lamp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd27a" stop-opacity=".5"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
 ${['meghla','baba','ma'].map(n=>`<clipPath id="noarm${n}"><path d="M-300 -300 H900 V200 H${ARMCFG[n].x0} V335 H900 V900 H-300Z M-300 335 H${ARMCFG[n].x0} V900 H-300Z"/></clipPath>`).join('')}<radialGradient id="vg" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".75"/></radialGradient></defs>`;
-function page(name,st,flash){ const body=SHOTS[name](st); return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" style="${flash?'filter:sepia(.75) saturate(1.15) contrast(.95)':''}">${DEFS}<g filter="url(#paper)" font-family="HS,sans-serif">${body}</g>${flash?vignette(.55):''}</svg>`; }
+
+const KEEP=new Set(['#3a2e26','#241a14','#1f1713']);
+function liftHex(h){ if(KEEP.has(h.toLowerCase()))return h; const r=parseInt(h.substr(1,2),16)/255,g=parseInt(h.substr(3,2),16)/255,b=parseInt(h.substr(5,2),16)/255;
+ const mx=Math.max(r,g,b),mn=Math.min(r,g,b);let l=(mx+mn)/2,d=mx-mn,s=d===0?0:d/(1-Math.abs(2*l-1)),hh=0;
+ if(d){ if(mx===r)hh=((g-b)/d)%6; else if(mx===g)hh=(b-r)/d+2; else hh=(r-g)/d+4; hh*=60; if(hh<0)hh+=360; }
+ if(s<0.08) { if(l<0.2) l=l+(0.8-l)*0.25; }
+ else if(hh>=15&&hh<=65){ s*=0.5; if(l<0.6) l=l+(0.85-l)*0.28; }
+ else if(hh>=190&&hh<=270&&l<0.45){ s*=0.5; l=l+(0.80-l)*0.45; }
+ const c=(1-Math.abs(2*l-1))*s,x=c*(1-Math.abs((hh/60)%2-1)),m=l-c/2;let R,G,B;
+ if(hh<60)[R,G,B]=[c,x,0];else if(hh<120)[R,G,B]=[x,c,0];else if(hh<180)[R,G,B]=[0,c,x];else if(hh<240)[R,G,B]=[0,x,c];else if(hh<300)[R,G,B]=[x,0,c];else [R,G,B]=[c,0,x];
+ const f=v=>Math.round((v+m)*255).toString(16).padStart(2,'0');return '#'+f(R)+f(G)+f(B);}
+function liftBg(body){ return body.split(/(<!--CH-->[\s\S]*?<!--\/CH-->)/).map(p=>p.startsWith('<!--CH-->')?p:p.replace(/#[0-9a-fA-F]{6}\b/g,liftHex)).join(''); }
+function page(name,st,flash){ let body=SHOTS[name](st); if(name!=="card"&&!window.NOLIFT) body=liftBg(body); return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" style="${flash?'filter:sepia(.75) saturate(1.15) contrast(.95)':''}">${DEFS}<g filter="url(#paper)" font-family="HS,sans-serif">${body}</g>${flash?vignette(.55):''}</svg>`; }
 
 SHOTS.meghlaNight2=SHOTS.meghlaNight;
