@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "helvetica",
+        "files": [
+          "research/character-sheet.html"
+        ],
+        "createdAt": "2026-12-13T08:09:25.027Z",
+        "reason": "Claude: internal character review sheet, not a product UI; font is neutral labeling only"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "research/character-sheet.html"
+        ],
+        "createdAt": "2026-12-13T08:09:25.045Z",
+        "reason": "Claude: sheet background matches the story's warm illustration palette so character colors are judged in context"
+      }
+    ]
+  }
+}

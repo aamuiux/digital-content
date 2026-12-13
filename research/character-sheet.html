@@ -1,0 +1,76 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Meghla & Shuvo — Character Sheet v2</title>
+<script src="chars.js"></script>
+<style>
+body{margin:0;background:#efe5d2;font-family:Helvetica,Arial,sans-serif;color:#3a2a22;width:1400px}
+h1{margin:34px 0 4px;text-align:center;font-size:34px}h2{margin:30px 40px 10px;font-size:20px;border-bottom:2px solid #d8c9ad;padding-bottom:6px}
+.sub{text-align:center;color:#7a6455;margin:0}
+.row{display:flex;gap:18px;padding:0 40px;flex-wrap:wrap}
+.card{background:#fbf6ec;border-radius:16px;padding:12px;box-shadow:0 2px 8px #0001;text-align:center}
+.card b{display:block;font-size:18px;margin-top:4px}.card i{display:block;font-size:13px;color:#7a6455;line-height:1.45;font-style:normal;margin-top:4px}
+.sw{display:flex;justify-content:center;gap:5px;margin-top:8px}.sw span{width:20px;height:20px;border-radius:50%;border:1px solid #0002}
+.ex{width:150px}.ex small{display:block;font-size:12px;color:#7a6455}
+.tex{filter:url(#paper)}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 .3  0 0 0 0 .2  0 0 0 0 .1  0 0 0 .09 0" result="g"/><feComposite in="g" in2="SourceGraphic" operator="in" result="gg"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="gg"/></feMerge></filter></svg>
+<h1>মেঘলা ও শুভ — Character Sheet v2</h1>
+<p class="sub">সম্পূর্ণ নতুন ডিজাইন · Warm gouache flat style · পুরো ভিডিওতে এই রং, পোশাক ও চেহারা অপরিবর্তিত থাকবে</p>
+<h2>১. মূল ক্যারেক্টার (Daily look)</h2><div class="row" id="main"></div>
+<h2>২. বাচ্চারা — ছেলে ও মেয়ে</h2><div class="row" id="kids"></div>
+<h2>৩. এক্সপ্রেশন শিট (গল্পের প্রয়োজন অনুযায়ী)</h2><div id="exp"></div>
+<h2>৪. ফ্ল্যাশব্যাক — বিয়ের দিন</h2><div class="row" id="fb"></div>
+<h2>৫. গল্পে বাদ পড়া ক্যারেক্টার (মেঘলা-শুভর গল্প)</h2><div class="row" id="miss"></div>
+<h2>৬. ভবিষ্যতের গল্পের জন্য — বর্ধিত পরিবার ও চারপাশের মানুষ</h2><div class="row" id="future"></div>
+<h2>৭. নতুন ক্যারেক্টারের এক্সপ্রেশন</h2><div id="exp2"></div>
+<script>
+const box=(inner,vb='60 -10 170 530',w=250,ht=420)=>`<svg class="tex" viewBox="${vb}" width="${w}" height="${ht}" preserveAspectRatio="xMidYMax meet">${inner}</svg>`;
+const head=(inner)=>`<svg class="tex" viewBox="88 20 114 130" width="130" height="148">${inner}</svg>`;
+const sw=a=>`<div class="sw">${a.map(c=>`<span style="background:${c}"></span>`).join('')}</div>`;
+document.getElementById('main').innerHTML=[
+ [meghla('neutral'),'মেঘলা','নববধূ, ~২৫। মাঝখানে সিঁথি। ডান কাঁধে লম্বা বেণি, লাল ফিতে। সরষে-হলুদ তাঁতের শাড়ি, মেরুন পাড় ও ব্লাউজ। হাতে রঙিন কাচের চুড়ি (মেরুন, সোনালি, সবুজ), সোনার নাকফুল। ভাবুক, অভিমানী, কিন্তু ভেতরে খুব কথা বলা মেয়ে।',[P.meghla.sari,P.meghla.border,P.meghla.hair,P.meghla.skin,'#c63c36']],
+ [shuvo('neutral'),'শুভ','স্বামী, ~২৯। জলপাই-সবুজ ফুল-হাতা শার্ট, কাফে বোতাম (গল্পের ছেঁড়া বোতাম এখানেই)। চারকোল প্যান্ট, গোল ফ্রেমের চশমা, সাইড-পার্টেড চুল, হালকা দাড়ি। কম কথা, চাপা অনুভূতি, নরম হাসি।',[P.shuvo.shirt,P.shuvo.pant,P.shuvo.hair,P.shuvo.skin]],
+ [ma('smile'),'মা','মেঘলার মা, ~৫২। কাঁচা-পাকা চুলের খোঁপা, ল্যাভেন্ডার-ধূসর সুতির শাড়ি, গাঢ় নীল পাড়, সাদা ব্লাউজ। দুই হাতে সরু সোনার চুড়ি, গালে ছোট তিল। গল্প বলতে ভালোবাসেন, আন্তরিক।',[P.ma.sari,P.ma.border,P.ma.hair,P.ma.skin]],
+ [baba('smile'),'বাবা','মেঘলার বাবা, ~৫৮। পেছনে আঁচড়ানো সাদা চুল, কপালের দিকে পাতলা। ছোট করে ছাঁটা সাদা দাড়ি-গোঁফ। ধূসর-নীল হাঁটু-লম্বা পাঞ্জাবি, সাদা পায়জামা, বাঁ কাঁধে বাদামি চাদর, হাতে পুরোনো ঘড়ি। পাতলা ধাতব চারকোনা চশমা (শুভর গোল চশমা থেকে আলাদা)।',[P.baba.top,P.baba.shawl,P.baba.hair,P.baba.skin]]
+].map(([s,n,d,c])=>`<div class="card" style="width:290px">${box(s,'60 -10 170 530',260,420)}<b>${n}</b><i>${d}</i>${sw(c)}</div>`).join('');
+const E={
+ meghla:[['neutral','স্বাভাবিক'],['sad','অভিমান'],['surprised','অবাক (কোন বোতাম?)'],['teary','চোখে জল'],['smile','হাসি'],['closed','মৃদু হাসি / লজ্জা']],
+ shuvo:[['neutral','স্বাভাবিক'],['closed','লজ্জা পাওয়া'],['sad','স্মৃতিতে ভারী মন'],['surprised','অবাক'],['smile','হেসে ফেলা']],
+ ma:[['smile','গল্প বলছেন'],['neutral','স্বাভাবিক'],['surprised','"কী নাকাল হলো!"'],['closed','মমতার হাসি']],
+ baba:[['neutral','স্বাভাবিক'],['smile','হাসি'],['closed','স্নেহের হাসি'],['sad','চিন্তিত'],['surprised','অবাক']],
+ boy:[['smile','হাসি'],['neutral','স্বাভাবিক'],['surprised','অবাক'],['sad','মন খারাপ'],['closed','খিলখিল']],
+ girl:[['smile','হাসি'],['neutral','স্বাভাবিক'],['surprised','অবাক'],['teary','কান্না'],['closed','লজ্জা']]};
+const F={meghla,shuvo,ma,baba,boy,girl}, N={meghla:'মেঘলা',shuvo:'শুভ',ma:'মা',baba:'বাবা',boy:'ছেলে',girl:'মেয়ে'};
+const HV={boy:'96 236 98 112',girl:'96 244 98 112'};
+document.getElementById('exp').innerHTML=Object.keys(E).map(k=>`<div class="row" style="margin-bottom:12px;align-items:center"><b style="width:70px;font-size:18px">${N[k]}</b>${E[k].map(([e,l])=>`<div class="card ex">${HV[k]?`<svg class="tex" viewBox="${HV[k]}" width="130" height="148">${F[k](e)}</svg>`:head(F[k](e))}<small>${l}</small></div>`).join('')}</div>`).join('');
+document.getElementById('kids').innerHTML=[
+ [boy('smile'),'ছেলে (~৮ বছর)','এলোমেলো খাড়া চুল, প্রবাল-লাল টি-শার্টে দুটো সাদা স্ট্রাইপ, খাকি হাফপ্যান্ট, নীল স্যান্ডেল। চঞ্চল, হাসিখুশি।',[P.boy.tee,P.boy.shorts,P.boy.hair,P.boy.skin]],
+ [girl('smile'),'মেয়ে (~৬ বছর)','সোজা কাটা ফ্রিঞ্জসহ ববকাট চুল, হলুদ ক্লিপ। আকাশি ফ্রকে হলুদ বুটি, সাদা কলার, লাল জুতো। মিষ্টি, একটু লাজুক।',[P.girl.frock,P.girl.clip,P.girl.hair,P.girl.skin]],
+ [`<g transform="translate(-60 0)">${baba('smile')}</g><g transform="translate(70 0)">${boy('smile')}</g><g transform="translate(150 0)">${girl('smile')}</g>`,'স্কেল তুলনা','বড়দের পাশে বাচ্চাদের উচ্চতা। সব দৃশ্যে এই অনুপাত ঠিক থাকবে।',null]
+].map(([s,n,d,c],i)=>`<div class="card" style="width:${i==2?480:290}px">${box(s,i==2?'0 -10 420 530':'60 200 170 320',i==2?460:240,i==2?420:420)}<b>${n}</b><i>${d}</i>${c?sw(c):''}</div>`).join('');
+document.getElementById('fb').innerHTML=[
+ [meghla('sad','bridal'),'মেঘলা — বিয়ের সাজ','লাল বেনারসি, সোনালি জরির পাড়, মাথায় ঘোমটা। মায়ের দিকে তাকিয়ে, "আর পাঁচ মিনিট"।'],
+ [shuvo('sad','wedding'),'শুভ — বিয়ের সাজ','ক্রিম পাঞ্জাবি-পায়জামা, মাথায় টোপর। চশমা ও মুখ একই, যেন দর্শক এক নজরে চিনতে পারে।']
+].map(([s,n,d])=>`<div class="card" style="width:400px">${box(s,'60 -20 170 540',300,460)}<b>${n}</b><i>${d}</i></div>`).join('');
+
+const card=(s,n,d,c,w=290)=>`<div class="card" style="width:${w}px">${box(s,'60 -20 170 540',240,420)}<b>${n}</b><i>${d}</i>${c?sw(c):''}</div>`;
+document.getElementById('miss').innerHTML=[
+ [CAST.friend('smile'),'বান্ধবী — রুম্পা (~২৫)','মেঘলার স্কুলের বন্ধু। গল্পে: "একটা বন্ধুর সঙ্গে দেখা করবে বলে" টিকিট পেছানো। গোলাপি সালোয়ার-কামিজ, পিচ রঙের ওড়না, উঁচু পনিটেল, কাঁধে ব্যাগ। হাসিখুশি, জোরে কথা বলে।',['#c96a8a','#f3c9a0','#241613']],
+ [CAST.aunty('smile'),'পাড়ার কাকিমা (~৪৮)','"এমন ছেলে পেয়েছিস, আর কী চাই?" যারা বলে, তাদের মুখ। টিল-সবুজ ছাপা শাড়ি, হলুদ পাড়, ক্যাট-আই চশমা, খোঁপায় পাকা চুলের রেখা, ভারী গড়ন। সব ব্যাপারে মতামত আছে।',['#2f7f86','#f0c23b','#7b1e3e']],
+ [CAST.porter('neutral'),'স্টেশনের কুলি (~৪০)','শেষ দৃশ্যের রেলস্টেশন। লাল জামা, মাথায় লাল গামছা, ঘন গোঁফ, হাতে যাত্রীর স্যুটকেস। ব্যাকগ্রাউন্ডে প্রাণ আনে।',['#b8362b','#4b4f58']],
+ [CAST.passenger('neutral'),'যাত্রী / অতিথি (~৪৫)','স্টেশন ও বিয়ের ভিড়ের সাধারণ মুখ। বেইজ শার্ট, বাদামি প্যান্ট, কাঁধে ব্যাগ। রং বদলে বারবার ভিড়ে ব্যবহার করা যাবে।',['#d6cdb4','#5a4636']]
+].map(a=>card(...a)).join('');
+document.getElementById('future').innerHTML=[
+ [CAST.mil('smile'),'শাশুড়ি — শুভর মা (~৫৫)','নিচু খোঁপা, কাঁচা-পাকা চুল, সোনালি গোল চশমা। গাঢ় বেগুনি শাড়ি, সোনালি পাড়। রাশভারী কিন্তু ভেতরে নরম।',['#5d3b6e','#d9a441']],
+ [CAST.fil('smile'),'শ্বশুর — শুভর বাবা (~৬২)','ঢেউখেলানো কাঁচা-পাকা চুল, ঘন কালো গোঁফ। সাদা শার্টের ওপর মেরুন সোয়েটার-ভেস্ট, ধূসর প্যান্ট, ঘড়ি। খবরের কাগজ পড়া মানুষ।',['#8b2f2f','#f1ece0','#5e6068']],
+ [CAST.dida('smile'),'দিদা / নানি (~৭৫)','ধবধবে সাদা চুলের ছোট খোঁপা, গোল চশমা, হাতে লাঠি। সবুজ পাড়ের সাদা সুতির শাড়ি। গল্প আর স্মৃতির ভান্ডার।',['#f3efe6','#4f7a4a']],
+ [CAST.brother('smile'),'ছোট ভাই — অয়ন (~১৭)','মেঘলার ছোট ভাই। নেভি টি-শার্ট, জিন্স, সাদা কেডস, গলায় হেডফোন। দুষ্টু, বোনের পেছনে লাগে।',['#2e4a6b','#3e5c86','#f0c23b']],
+ [CAST.helper('smile'),'কাজের মাসি / বুয়া (~৪০)','কোমরে গোঁজা সবুজ ছাপা শাড়ি, লাল পাড়, নাকফুল। বাড়ির সব খবর রাখে।',['#3f8a5a','#c63c36']],
+ [CAST.doctor('neutral'),'ডাক্তার (~৪০)','সাদা অ্যাপ্রন, গলায় স্টেথোস্কোপ, চারকোনা চশমা, নিচু খোঁপা। হাসপাতাল বা অসুস্থতার গল্পে।',['#f6f6f2','#6b8fb5']],
+ [CAST.colleague('smile'),'শুভর সহকর্মী — রাশেদ (~৩০)','নীল চেক শার্ট, শুভর মতো সাইড-পার্টেড চুল, চোয়াল বরাবর হালকা ছাঁটা দাড়ি আর সরু গোঁফ, অফিস ব্যাগ। অফিসের দৃশ্য বা বন্ধুর ভূমিকায়।',['#7fa3c8','#2f3240']],
+ [CAST.rickshaw('neutral'),'রিকশাওয়ালা (~৪৫)','সাদা হাফ-হাতা গেঞ্জি, নীল চেক লুঙ্গি, কাঁধে লাল গামছা। রাস্তার দৃশ্যে।',['#3d5a80','#c0392b']],
+ [CAST.hijabi('smile'),'প্রতিবেশী ভাবি (~৩২)','বেইজ হিজাব, নীল সালোয়ার-কামিজ। পাশের বাড়ির বন্ধুসুলভ মুখ।',['#e7c7a0','#4f6e8f']],
+ [baby('closed'),'নবজাতক (০-১ বছর)','হলুদ কাঁথায় মোড়ানো শিশু। কোলে নেওয়ার বা দোলনার দৃশ্যে। ভবিষ্যতে মেঘলা-শুভর সন্তান হতে পারে।',['#f2d6a2']]
+].map(a=>card(...a)).join('');
+const E2=[['friend','বান্ধবী'],['aunty','কাকিমা'],['mil','শাশুড়ি'],['fil','শ্বশুর'],['dida','দিদা'],['brother','ভাই'],['helper','মাসি'],['doctor','ডাক্তার'],['colleague','সহকর্মী'],['porter','কুলি']];
+const ex4=[['neutral','স্বাভাবিক'],['smile','হাসি'],['sad','মন খারাপ'],['surprised','অবাক'],['closed','মৃদু হাসি']];
+document.getElementById('exp2').innerHTML=E2.map(([k,n])=>`<div class="row" style="margin-bottom:10px;align-items:center"><b style="width:70px;font-size:16px">${n}</b>${ex4.map(([e,l])=>`<div class="card ex" style="width:120px">${`<svg class="tex" viewBox="84 14 122 140" width="104" height="120">${CAST[k](e)}</svg>`}<small>${l}</small></div>`).join('')}</div>`).join('');
+</script></body></html>

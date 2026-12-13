@@ -1,0 +1,43 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><script src="chars.js"></script>
+<style>body{margin:0;width:1080px;height:1920px;overflow:hidden}</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<script>
+// Scene 1 · মেঘলার বাপের বাড়ির ঘর · দুপুর · 9:16 sample
+document.getElementById('s').innerHTML=`
+<defs><filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="3" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 .3 0 0 0 0 .2 0 0 0 0 .1 0 0 0 .1 0" result="g"/><feComposite in="g" in2="SourceGraphic" operator="in" result="gg"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="gg"/></feMerge></filter>
+<linearGradient id="sun" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3c9" stop-opacity=".55"/><stop offset="1" stop-color="#fff3c9" stop-opacity="0"/></linearGradient></defs>
+<g filter="url(#paper)">
+<rect width="1080" height="1920" fill="#e9d8bd"/>
+<rect y="0" width="1080" height="70" fill="#d9c3a0"/>
+<!-- wall bottom band -->
+<rect y="1260" width="1080" height="40" fill="#cdb38f"/>
+<!-- window with blue grill, morning light -->
+<rect x="590" y="250" width="330" height="430" fill="#cfe4e8"/><rect x="590" y="250" width="330" height="430" fill="none" stroke="#3d5a80" stroke-width="16"/>
+${[1,2,3,4,5].map(i=>`<line x1="${590+i*55}" y1="250" x2="${590+i*55}" y2="680" stroke="#3d5a80" stroke-width="6"/>`).join('')}
+<path d="M600 560 q60 -50 120 -20 q70 -60 190 0 V670 H600Z" fill="#8fae7d"/>
+<rect x="560" y="680" width="390" height="22" fill="#8a5a3c"/>
+<path d="M590 250 L360 1260 L700 1260 L920 680Z" fill="url(#sun)"/>
+<!-- wall calendar & photo frame (wedding photo) -->
+<rect x="150" y="300" width="150" height="190" fill="#f6efe1" stroke="#8a5a3c" stroke-width="6"/><rect x="170" y="320" width="110" height="80" fill="#e2b43c"/><circle cx="225" cy="360" r="22" fill="#b51f32"/>
+${[0,1,2,3].map(r=>[0,1,2,3,4].map(c=>`<rect x="${172+c*22}" y="${414+r*18}" width="14" height="10" fill="#d8c9ad"/>`).join('')).join('')}
+<!-- bed -->
+<rect x="80" y="1050" width="620" height="60" rx="20" fill="#7a4a32"/>
+<rect x="100" y="1000" width="580" height="70" rx="26" fill="#f4efe4"/>
+<path d="M100 1040 h580" stroke="#c63c36" stroke-width="8" stroke-dasharray="30 18"/>
+<rect x="60" y="880" width="40" height="420" rx="8" fill="#7a4a32"/>
+<ellipse cx="190" cy="985" rx="85" ry="30" fill="#fbf6ec"/>
+<!-- open suitcase on bed -->
+<rect x="420" y="960" width="230" height="70" rx="10" fill="#3d5a80"/><rect x="420" y="920" width="230" height="50" rx="10" fill="#4f6f99"/>
+<rect x="440" y="940" width="190" height="24" fill="#e3a62a"/>
+<!-- floor -->
+<rect y="1300" width="1080" height="620" fill="#9a5a40"/>
+<path d="M0 1300 H1080" stroke="#7a4430" stroke-width="6"/>
+<ellipse cx="770" cy="1830" rx="170" ry="26" fill="#000" opacity=".18"/>
+<!-- Meghla, sad / অভিমান -->
+<g transform="translate(560 650) scale(2.3)">${meghla('sad')}</g>
+</g>
+<!-- subtitle safe-area example -->
+<rect x="140" y="1560" width="800" height="120" rx="18" fill="#2a1d18" opacity=".62"/>
+<text x="540" y="1612" font-size="40" fill="#fff" text-anchor="middle" font-family="Noto Sans Bengali, Helvetica">বিয়ের পর প্রথমবার বাপের বাড়ি গিয়ে মেঘলা</text>
+<text x="540" y="1660" font-size="40" fill="#fff" text-anchor="middle" font-family="Noto Sans Bengali, Helvetica">তিনবার ফেরার টিকিট পিছিয়েছিল।</text>`;
+</script></body></html>

@@ -1,0 +1,6 @@
+.DS_Store
+.impeccable/hook.cache.json
+# Third-party reference media (Dearlife Bengali) — kept local, not redistributed
+*.mp4
+*.mp3
+# ElevenLabs output will live in audio/ (decide later whether to commit)
