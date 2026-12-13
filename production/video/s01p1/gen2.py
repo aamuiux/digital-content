@@ -18,6 +18,26 @@ def comp(img,o):
     if o is None:return img
     y0,y1,x0,x1,a=o;out=img.copy();al=a[:,:,3:4]/255.0
     out[y0:y1,x0:x1]=img[y0:y1,x0:x1]*(1-al)+a[:,:,:3]*al;return out
+
+from PIL import ImageDraw
+import math
+def smell(img,t,s):
+    # animated scent dots drifting from Shuvo's shirt to Meghla's nose (orig coords -> screen via spec2.proj)
+    fade=min(1,max(0,(t-s['t'])/0.8))*min(1,max(0,(s['te']-t)/0.6))
+    if fade<=0:return img
+    N=16;pts=[]
+    for i in range(N):
+        u=(i/N+t*0.22)%1.0
+        x=700-320*u;y=940+25*u-45*math.sin(math.pi*u)+14*math.sin(u*9+t*3.2+i)
+        sx,sy=spec2.proj(t,x,y);a=(math.sin(math.pi*u)**0.8)*0.9*fade;r=(5+8*math.sin(math.pi*u))*1.12
+        pts.append((sx,sy,r,a))
+    x0=int(min(p[0] for p in pts)-30);x1=int(max(p[0] for p in pts)+30);y0=int(min(p[1] for p in pts)-40);y1=int(max(p[1] for p in pts)+40)
+    x0=max(0,x0);y0=max(0,y0);x1=min(W,x1);y1=min(H,y1)
+    k=3;lay=Image.new('RGBA',((x1-x0)*k,(y1-y0)*k),(0,0,0,0));d=ImageDraw.Draw(lay)
+    for sx,sy,r,a in pts:
+        cx=(sx-x0)*k;cy=(sy-y0)*k;d.ellipse((cx-r*k,cy-r*k,cx+r*k,cy+r*k),fill=(255,226,150,int(255*a)))
+    lay=lay.resize((x1-x0,y1-y0),Image.LANCZOS);a=np.asarray(lay).astype(np.float32)
+    out=img.copy();al=a[:,:,3:4]/255.0;out[y0:y1,x0:x1]=img[y0:y1,x0:x1]*(1-al)+a[:,:,:3]*al;return out
 def render(f):
     t=f/FPS;si=shot_at(t);s=S[si]
     img=shot_frame(si,t)
@@ -27,6 +47,7 @@ def render(f):
             a=ease((t-s['t'])/d);img=shot_frame(si-1,t)*(1-a)+img*a
             if s['flash'] or S[si-1]['flash']:
                 g=np.sin(np.pi*a)*0.55;img=img*(1-g)+np.array([255,241,196],dtype=np.float32)*g
+    if s['n']=='dalSmell':img=smell(img,t,s)
     if s['n']!='card':
         for c in M['chips']:
             if c['start']<=t<c['end']:img=comp(img,ov(c['file']))
