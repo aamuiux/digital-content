@@ -464,7 +464,7 @@ const CAST = {
   passenger:o=>man({outfit:'shirt',skin:'#c99570',skinSh:'#ad7a55',hair:'#2a1d18',hairStyle:'short',top:'#d6cdb4',topSh:'#bdb294',lower:'#5a4636',mustache:'thin',bag:'#7a4a32',watch:true},o),
   // future stories — extended family & world
   mil:    o=>woman({outfit:'sari',skin:'#c48c66',skinSh:'#a77250',hair:'#4a3f3d',hairStyle:'lowbun',greyStreak:'#b4b4b9',main:'#a8432f',mainSh:'#8b3525',border:'#e0b44a',blouse:'#e0b44a',glasses:'round',glassesCol:'#8a6a3a',earring:'#e2b43c',bangle:'#e2b43c',old:false},o),
-  fil:    o=>man({outfit:'vest',skin:'#b98058',skinSh:'#9c673f',hair:'#a9a9af',hairStyle:'wavy',browCol:'#7a7a80',top:'#f1ece0',topSh:'#d8d0bc',vest:'#8b2f2f',vestSh:'#742626',lower:'#5e6068',mustache:'thick',mustCol:'#78787e',watch:true,old:true},o),
+  fil:    o=>man({outfit:'vest',skin:'#b98058',skinSh:'#9c673f',hair:'#a9a9af',hairStyle:'wavy',browCol:'#7a7a80',top:'#e0c65e',topSh:'#c4ab46',vest:'#8b2f2f',vestSh:'#742626',lower:'#5e6068',mustache:'thick',mustCol:'#78787e',watch:true,old:true},o),
   dida:   o=>woman({outfit:'sari',skin:'#c69472',skinSh:'#a77857',hair:'#e6e3de',hairStyle:'bun',old:true,main:'#f3efe6',mainSh:'#ddd6c6',border:'#4f7a4a',blouse:'#f3efe6',glasses:'round',glassesCol:'#5b4636',stick:true,feet:'#a77857'},o),
   brother:o=>man({outfit:'tshirt',skin:'#d29c74',skinSh:'#b5805a',hair:'#1f1714',hairStyle:'wavy',top:'#2e4a6b',topSh:'#22394f',lower:'#3e5c86',logo:'#f0c23b',headphones:true,shoe:'#f4efe4'},o),
   helper: o=>woman({outfit:'sari',tucked:true,skin:'#a87250',skinSh:'#8c5c3c',hair:'#1f1512',hairStyle:'bun',main:'#3f8a5a',mainSh:'#317048',border:'#c63c36',blouse:'#c63c36',print:'#e8d36a',nosepin:true,bangle:'#c63c36'},o),
