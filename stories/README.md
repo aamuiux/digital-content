@@ -16,13 +16,13 @@
 | # | গল্প | পর্ব | স্ট্যাটাস | ফাইল |
 |---|---|---|---|---|
 | S01 | বৃহস্পতিবারের দাবা | ৪ | ✅ অ্যাপ্রুভড (সংস্করণ ২) | [S01-brihoshpotibarer-daba--APPROVED.md](series/S01-brihoshpotibarer-daba--APPROVED.md) |
-| S02 | খুঁত ধরা থালা | ৩ | 💡 আইডিয়া | [S02-khut-dhora-thala.md](series/S02-khut-dhora-thala.md) |
-| S03 | দরজার নিচের ছবি | ৩ | 💡 আইডিয়া | [S03-dorjar-nicher-chobi.md](series/S03-dorjar-nicher-chobi.md) |
+| S02 | খুঁত ধরা থালা | ৩ | ✍️ রিভিউ চলছে (সংস্করণ ১) | [S02-khut-dhora-thala.md](series/S02-khut-dhora-thala.md) |
+| S03 | দরজার নিচের ছবি | ৩ | ✍️ রিভিউ চলছে (সংস্করণ ১) | [S03-dorjar-nicher-chobi.md](series/S03-dorjar-nicher-chobi.md) |
 | S04 | অয়নের ফোন রিচার্জ | ৩ | 💡 আইডিয়া | [S04-ayoner-phone-recharge.md](series/S04-ayoner-phone-recharge.md) |
 | S05 | একুশটা দরখাস্ত | ৪ | 💡 আইডিয়া | [S05-ekushta-dorkhasto.md](series/S05-ekushta-dorkhasto.md) |
 | S06 | বাবার ঘড়ির দশ মিনিট | ৩ | 💡 আইডিয়া | [S06-babar-ghorir-dosh-minit.md](series/S06-babar-ghorir-dosh-minit.md) |
 | S07 | হাসপাতালের করিডোর | ৪ | 💡 আইডিয়া | [S07-haspataler-coridor.md](series/S07-haspataler-coridor.md) |
 
-**প্রস্তাবিত ক্রম:** S01 → S03 → S02 → S04 → S06 → S05 → S07। এই ক্রমে হালকা আর ভারী গল্প পালা করে আসে, আর প্রতি সিরিজে আলাদা সম্পর্ক কেন্দ্রে থাকে: বাবা, প্রতিবেশী, শাশুড়ি, ভাই।
+**ক্রম:** গল্প লেখা আর ভিডিও তৈরি হবে শুধু ক্রমিক নম্বর অনুযায়ী: S01 → S02 → S03 → … কোনো নম্বর বাদ যাবে না।
 
 > আগের প্রথম ভিডিও "মেঘলা ও শুভ" রেফারেন্স ট্রান্সক্রিপ্ট থেকে বানানো। ওটা নিজের লেখা গল্প নয়, তাই এই বোর্ডে রাখা হয়নি। ওর স্ক্রিপ্ট আছে `production/` ফোল্ডারে।
