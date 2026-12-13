@@ -6,7 +6,12 @@ window.eyes=function(x1,x2,y,expr,ink){ return _eyes(x1,x2,y,_bl?'closed':expr,i
 const GEN={meghla:e=>meghla(e),shuvo:e=>shuvo(e),baba:e=>baba(e),ma:e=>ma(e),girl:e=>girl(e),boy:e=>boy(e)};
 function C(name,expr,st){ _mo=(st.talk===name); _bl=!!st.blink; const s=GEN[name](expr); _mo=false;_bl=false; return s; }
 // place a character: x=centre, feet=baseline y, sc=scale
-const olw=svg=>window.OL?`<g filter="url(#olf)">${svg}</g><filter id="olf" x="-5%" y="-5%" width="110%" height="110%"><feMorphology in="SourceAlpha" operator="dilate" radius="${window.OL}" result="d"/><feFlood flood-color="#241a14"/><feComposite in2="d" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter>`:svg;
+const olw=svg=>{const m=window.OLMODE;if(!m)return svg;
+const F={
+soft:`<feGaussianBlur in="SourceAlpha" stdDeviation="14" result="b"/><feOffset in="b" dx="0" dy="14" result="o"/><feFlood flood-color="#3a2a1c" flood-opacity=".38"/><feComposite in2="o" operator="in" result="s"/><feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge>`,
+hard:`<feOffset in="SourceAlpha" dx="14" dy="12" result="o"/><feFlood flood-color="#3a2a1c" flood-opacity=".22"/><feComposite in2="o" operator="in" result="s"/><feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge>`,
+tone:`<feColorMatrix in="SourceGraphic" type="matrix" values="0.45 0 0 0 0  0 0.45 0 0 0  0 0 0.45 0 0  0 0 0 1 0" result="dk"/><feMorphology in="dk" operator="dilate" radius="3" result="dd"/><feMerge><feMergeNode in="dd"/><feMergeNode in="SourceGraphic"/></feMerge>`
+};return `<g filter="url(#olf)">${svg}</g><filter id="olf" x="-8%" y="-8%" width="116%" height="116%">${F[m]}</filter>`};
 const at0=(svg,x,feet,sc,flip)=> flip? `<g transform="translate(${x+145*sc} ${feet-506*sc}) scale(${-sc} ${sc})">${svg}</g>` : `<g transform="translate(${x-145*sc} ${feet-506*sc}) scale(${sc})">${svg}</g>`;
 const at=(svg,x,feet,sc,flip)=>olw(at0(svg,x,feet,sc,flip));
 const knightPath=`
