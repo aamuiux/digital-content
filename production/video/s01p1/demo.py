@@ -21,7 +21,8 @@ def render_demo(f):
         if t<s['t']+d:
             a=ease((t-s['t'])/d);img=shot_frame(si-1,t)*(1-a)+img*a
     # tag pill during phone shots
-    if s['n'] in('meghlaPhone','babaPhone') and t<s['t']+2.6:img=comp(img,ov('demo/pill.png'))
+    if s['n'] in('meghlaPhone','babaPhone') and t<s['t']+3.0:
+        img=comp(img,ov('demo/chip_tag.png'));img=comp(img,ov('demo/chip_m.png' if s['n']=='meghlaPhone' else 'demo/chip_bb.png'))
     for it in IT:
         if it['start']-0.05<=t<it['end']+0.15:
             k=sum(1 for x in it['times'] if x<=t)
