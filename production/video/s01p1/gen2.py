@@ -7,10 +7,17 @@ from plan import S,TL,FPS,shot_at
 M=json.load(open('ov/map.json'));SP=json.load(open('ov/spec.json'));IT=SP['items']
 _o={}
 def ov(p):
-    if p not in _o:_o[p]=np.asarray(Image.open(p).convert('RGBA')).astype(np.float32)
+    if p not in _o:
+        a=np.asarray(Image.open(p).convert('RGBA'));ys,xs=np.nonzero(a[:,:,3])
+        if len(ys)==0:_o[p]=None
+        else:
+            y0,y1,x0,x1=ys.min(),ys.max()+1,xs.min(),xs.max()+1
+            _o[p]=(y0,y1,x0,x1,a[y0:y1,x0:x1].astype(np.float32))
     return _o[p]
-def comp(img,a):
-    al=a[:,:,3:4]/255.0;return img*(1-al)+a[:,:,:3]*al
+def comp(img,o):
+    if o is None:return img
+    y0,y1,x0,x1,a=o;out=img.copy();al=a[:,:,3:4]/255.0
+    out[y0:y1,x0:x1]=img[y0:y1,x0:x1]*(1-al)+a[:,:,:3]*al;return out
 def render(f):
     t=f/FPS;si=shot_at(t);s=S[si]
     img=shot_frame(si,t)
