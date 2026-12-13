@@ -1,0 +1,78 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><script src="../research/chars.js"></script>
+<style>
+@font-face{font-family:NSB;font-weight:900;src:url(fonts/noto-serif-bengali-bengali-900-normal.woff2)}
+@font-face{font-family:NSB;font-weight:700;src:url(fonts/noto-serif-bengali-bengali-700-normal.woff2)}
+body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}
+svg{display:block} text{font-family:NSB,serif}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<script>
+const knight=`
+<path d="M52 338 h236 q18 0 18 18 v16 h-272 v-16 q0 -18 18 -18Z" fill="#14121a"/>
+<path d="M72 340 C72 300 96 276 118 252 C96 250 70 244 54 228 C42 216 44 196 62 184 L118 140 C120 110 132 88 154 76 L152 44 L176 66 C184 62 194 60 202 62 L208 56 C262 92 288 160 282 236 C278 288 268 316 272 340Z" fill="#2b2833"/>
+<path d="M208 56 L196 62 L202 70 L214 66Z" fill="#2b2833"/>
+<path d="M200 60 q4 -10 10 -6 q4 -8 10 -2 q-2 10 -8 14Z" fill="#e0bf8a"/>
+<path d="M206 72 C246 96 270 150 268 220" stroke="#4d4859" stroke-width="12" fill="none" stroke-linecap="round" opacity=".8"/>
+<path d="M226 92 q30 40 26 100 M240 104 q26 40 22 96" stroke="#15131b" stroke-width="7" fill="none" opacity=".55"/>
+<circle cx="150" cy="130" r="10" fill="#f3ead6"/><circle cx="147" cy="132" r="5" fill="#14121a"/>
+<ellipse cx="58" cy="208" rx="6" ry="4" fill="#14121a"/>
+<path d="M60 232 q40 10 70 -14" stroke="#14121a" stroke-width="4" fill="none" stroke-linecap="round" opacity=".6"/>
+`;
+document.getElementById('s').innerHTML=`
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2f3a"/><stop offset="1" stop-color="#0f1a22"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".55"/></filter>
+<filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 .3 0 0 0 0 .2 0 0 0 0 .1 0 0 0 .12 0" result="g"/><feComposite in="g" in2="SourceGraphic" operator="in" result="gg"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="gg"/></feMerge></filter>
+<pattern id="weave" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#6e7f3e"/><path d="M0 7 H14 M7 0 V14" stroke="#627336" stroke-width="2"/></pattern>
+<pattern id="chk" width="160" height="160" patternUnits="userSpaceOnUse"><rect width="160" height="160" fill="#e9dcc0"/><rect width="80" height="80" fill="#3a2a22"/><rect x="80" y="80" width="80" height="80" fill="#3a2a22"/></pattern>
+<radialGradient id="spot" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe7a8" stop-opacity=".45"/><stop offset="1" stop-color="#ffe7a8" stop-opacity="0"/></radialGradient>
+</defs>
+<g filter="url(#paper)">
+<rect width="1080" height="1920" fill="url(#bg)"/>
+<!-- shirt -->
+<path d="M330 560 H1080 V1740 H330Z" fill="url(#weave)"/>
+<path d="M330 560 H1080" stroke="#4d5a2a" stroke-width="10"/>
+<ellipse cx="700" cy="1000" rx="420" ry="420" fill="url(#spot)"/>
+<!-- chess band -->
+<rect x="0" y="1740" width="1080" height="180" fill="url(#chk)"/>
+</g>
+
+<!-- knight emerging from pocket -->
+<g transform="translate(480 560) scale(1.6)" filter="url(#sh)">${knight}</g>
+
+<!-- pocket front -->
+<g filter="url(#sh)">
+<path d="M440 1090 H1010 V1500 Q1010 1530 980 1530 H470 Q440 1530 440 1500Z" fill="url(#weave)" stroke="#4d5a2a" stroke-width="8"/>
+<path d="M462 1110 H990 M462 1112 V1500 M990 1112 V1500" stroke="#c9d39a" stroke-width="4" stroke-dasharray="14 10" fill="none" opacity=".7"/>
+<circle cx="705" cy="1030" r="0" fill="#fff"/>
+</g>
+
+<!-- callout around broken ear -->
+<circle cx="822" cy="652" r="62" fill="none" stroke="#ff3d3d" stroke-width="10" stroke-dasharray="1 0"/>
+<path d="M1010 860 q-10 -120 -110 -190" stroke="#ff3d3d" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M898 668 l8 36 M898 668 l36 -6" stroke="#ff3d3d" stroke-width="10" stroke-linecap="round"/>
+
+<!-- zoom loupe on the bitten ear -->
+<clipPath id="lp"><circle cx="500" cy="800" r="125"/></clipPath>
+<circle cx="500" cy="800" r="125" fill="#5a5a66"/>
+<g clip-path="url(#lp)"><rect x="370" y="670" width="260" height="260" fill="#6e7f3e"/>
+<g transform="translate(-760 480) scale(6)">${knight}
+<path d="M200 60 q4 -10 10 -6 q4 -8 10 -2 q-2 10 -8 14Z" fill="#e0bf8a"/>
+<path d="M203 57 q2 -3 4 0 M210 54 q2 -3 4 0 M217 53 q2 -3 4 0" stroke="#8a6a3a" stroke-width="1.2" fill="none"/>
+<circle cx="205" cy="61" r="1.3" fill="#8a6a3a"/><circle cx="211" cy="59" r="1.3" fill="#8a6a3a"/><circle cx="217" cy="60" r="1.3" fill="#8a6a3a"/></g></g>
+<circle cx="500" cy="800" r="125" fill="none" stroke="#ff3d3d" stroke-width="12"/>
+<path d="M590 712 L760 640" stroke="#ff3d3d" stroke-width="8" stroke-dasharray="4 14" stroke-linecap="round"/>
+
+<!-- headline -->
+<g text-anchor="middle" stroke="#0a1218" stroke-linejoin="round" paint-order="stroke">
+  <text x="540" y="230" font-size="132" font-weight="900" fill="#fff3d6" stroke-width="24">স্বামীর পকেটে</text>
+  <text x="540" y="380" font-size="118" font-weight="900" fill="#ffc93c" stroke-width="24">নিজের দাঁতের দাগ!</text>
+</g>
+
+<!-- Meghla -->
+<g transform="translate(-125 1060) scale(2.45)">${meghla('surprised')}</g>
+
+<!-- badge -->
+<g transform="translate(790 1620)"><rect width="230" height="80" rx="40" fill="#0f1a22" opacity=".9"/><text x="115" y="56" text-anchor="middle" font-size="42" font-weight="700" fill="#fff3d6">পর্ব ১</text></g>
+`;
+</script></body></html>
