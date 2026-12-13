@@ -3,4 +3,6 @@
 # Third-party reference media (Dearlife Bengali) — kept local, not redistributed
 *.mp4
 *.mp3
+# Exception (2026-12-13, explicit user instruction): the user's own study references live in reference/. Keep the repo private-ready; do not publish elsewhere.
+!reference/*.mp4
 # ElevenLabs output will live in audio/ (decide later whether to commit)
