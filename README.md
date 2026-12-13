@@ -10,6 +10,9 @@
 - `production/`
   - `01-voice-guide-script-shotlist.md` — ElevenLabs ভয়েস গাইড, ৩৭ লাইনের স্ক্রিপ্ট, শট লিস্ট, সাবটাইটেল আর সাউন্ড প্ল্যান
   - `script.json` — লাইন-বাই-লাইন স্ক্রিপ্ট (sync-এর জন্য)
+- `stories/` — নতুন গল্প
+  - `00-story-bible.md` — গল্প লেখার নিয়ম, চরিত্রের সম্পর্ক, সিরিজ তালিকা
+  - `S01-brihoshpotibarer-daba.md` — সিরিজ ১: বৃহস্পতিবারের দাবা (৪ পর্বের পূর্ণ স্ক্রিপ্ট)
 - `Meghla and Shuvo's Quiet Understanding.txt` — মূল ট্রান্সক্রিপ্ট
 
 ## শিট আবার রেন্ডার করা
