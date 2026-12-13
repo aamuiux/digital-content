@@ -1,6 +1,6 @@
 const {chromium}=require('playwright');const fs=require('fs');
 const spec=JSON.parse(fs.readFileSync('ov/spec.json'));
-const INK='#1f1713',FONT='fonts/node_modules/@fontsource/baloo-da-2/files/baloo-da-2-bengali-600-normal.woff2';
+const INK='#1f1713',FONT='../fonts/baloo-da-2-bengali-600-normal.woff2';
 const css=`@font-face{font-family:BD;font-weight:600;src:url(${FONT})}
 body{margin:0;width:1080px;height:1920px;background:transparent;font-family:BD,sans-serif;font-weight:600;position:relative;color:${INK}}
 .n{position:absolute;left:50%;transform:translateX(-50%);top:285px;max-width:960px;box-sizing:border-box;text-align:center;font-size:50px;line-height:1.25;background:#ecc9d2;border:5px solid ${INK};border-radius:46px;padding:10px 44px 16px;box-shadow:0 6px 0 rgba(31,23,19,.18)}

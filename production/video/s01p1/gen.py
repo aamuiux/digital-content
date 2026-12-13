@@ -2,7 +2,7 @@ import sys,json,subprocess,numpy as np
 from PIL import Image
 from collections import OrderedDict
 from plan import *
-SUBS=json.load(open('subs.json'))
+SUBS=[]
 W,H=1080,1920
 BOT,TOP=1470,400
 _cache=OrderedDict();_scache={}

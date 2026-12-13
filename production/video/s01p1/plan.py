@@ -41,7 +41,7 @@ def kat(s,t):
 ENV={}
 def env(lid):
     if lid in ENV: return ENV[lid]
-    w=wave.open('/home/user/digital-content/audio/S01P1/'+L[lid]['file']);n=w.getnframes();x=np.frombuffer(w.readframes(n),dtype=np.int16).astype(float)/32768;sr=w.getframerate()
+    w=wave.open('../../../audio/S01P1/'+L[lid]['file']);n=w.getnframes();x=np.frombuffer(w.readframes(n),dtype=np.int16).astype(float)/32768;sr=w.getframerate()
     hop=sr//FPS;m=len(x)//hop;r=np.array([np.sqrt(np.mean(x[i*hop:(i+1)*hop+hop//2]**2)) for i in range(m)])
     th=0.22*np.percentile(r,95);op=(r>th).astype(int)
     # min run 3 frames

@@ -28,7 +28,7 @@ def smell(img,t,s):
     N=16;pts=[]
     for i in range(N):
         u=(i/N+t*0.22)%1.0
-        x=700-320*u;y=940+25*u-45*math.sin(math.pi*u)+14*math.sin(u*9+t*3.2+i)
+        x=735-355*u+10*math.sin(u*7+t*2.6+i);y=1235-275*u-90*math.sin(math.pi*u)+12*math.sin(u*9+t*3.2+i)
         sx,sy=spec2.proj(t,x,y);a=(math.sin(math.pi*u)**0.8)*0.9*fade;r=(5+8*math.sin(math.pi*u))*1.12
         pts.append((sx,sy,r,a))
     x0=int(min(p[0] for p in pts)-30);x1=int(max(p[0] for p in pts)+30);y0=int(min(p[1] for p in pts)-40);y1=int(max(p[1] for p in pts)+40)
@@ -38,6 +38,19 @@ def smell(img,t,s):
         cx=(sx-x0)*k;cy=(sy-y0)*k;d.ellipse((cx-r*k,cy-r*k,cx+r*k,cy+r*k),fill=(255,226,150,int(255*a)))
     lay=lay.resize((x1-x0,y1-y0),Image.LANCZOS);a=np.asarray(lay).astype(np.float32)
     out=img.copy();al=a[:,:,3:4]/255.0;out[y0:y1,x0:x1]=img[y0:y1,x0:x1]*(1-al)+a[:,:,:3]*al;return out
+
+from plan import T
+LAUGH=(T('P1-09','বাবার হাসি')-0.3,105.8)
+_inset=None
+def laugh(img,t):
+    global _inset
+    if not(LAUGH[0]<=t<LAUGH[1]):return img
+    if _inset is None:_inset=Image.open('ov/inset.png').convert('RGBA')
+    fade=min(1,(t-LAUGH[0])/0.3)*min(1,(LAUGH[1]-t)/0.4)
+    sc=0.78*(1+0.07*math.sin(2*math.pi*2.4*t));rot=4*math.sin(2*math.pi*1.2*t)
+    im=_inset.resize((int(_inset.width*sc),int(_inset.height*sc)),Image.LANCZOS).rotate(rot,expand=True,resample=Image.BICUBIC)
+    a=np.asarray(im).astype(np.float32);h,w=a.shape[:2];cx,cy=185,1290;x0=int(cx-w/2);y0=int(cy-h/2)
+    al=a[:,:,3:4]/255.0*fade;out=img.copy();out[y0:y0+h,x0:x0+w]=img[y0:y0+h,x0:x0+w]*(1-al)+a[:,:,:3]*al;return out
 def render(f):
     t=f/FPS;si=shot_at(t);s=S[si]
     img=shot_frame(si,t)
@@ -48,6 +61,7 @@ def render(f):
             if s['flash'] or S[si-1]['flash']:
                 g=np.sin(np.pi*a)*0.55;img=img*(1-g)+np.array([255,241,196],dtype=np.float32)*g
     if s['n']=='dalSmell':img=smell(img,t,s)
+    if s['n']=='nightCall':img=laugh(img,t)
     if s['n']!='card':
         for c in M['chips']:
             if c['start']<=t<c['end']:img=comp(img,ov(c['file']))

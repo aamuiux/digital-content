@@ -51,7 +51,7 @@ json.dump(dict(events=sorted(ev,key=lambda x:x[1]),amb=amb),open('sfx_events.jso
 # build ffmpeg
 ins=[];fc=[];lab=[];n=0
 for l in TL['lines']:
-    ins+=['-i','/home/user/digital-content/audio/S01P1/'+l['file']];ms=int(l['start']*1000)
+    ins+=['-i','../../../audio/S01P1/'+l['file']];ms=int(l['start']*1000)
     fc.append(f'[{n}:a]adelay={ms}|{ms}[v{n}]');lab.append(f'[v{n}]');n+=1
 vn=n
 for name,t in sorted(ev,key=lambda x:x[1]):
