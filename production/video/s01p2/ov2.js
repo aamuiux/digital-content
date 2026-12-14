@@ -12,7 +12,7 @@ body{margin:0;width:1080px;height:1920px;background:transparent;font-family:BD,s
 .chip{position:absolute;border:5px solid ${INK};border-radius:40px;padding:2px 30px 8px;font-size:42px;box-shadow:0 5px 0 rgba(31,23,19,.18)}
 `;
 const BG={MEGHLA:'#fbe3d6',SHUVO:'#e1ebd0',BABA:'#dbe6f0',MA:'#ece0f0',RASHED:'#dde6ea',AUNTY:'#bfe6dc'};
-const CHIPBG={place:'#a9c8be','name:grey':'#d9d4c8','name:peach':'#f3cfb6','name:blue':'#b9cde0','name:olive':'#c9d8a8','name:lav':'#d9c6e6','name:aunty':'#8fd3c4'};
+const CHIPBG={place:'#a9c8be','name:grey':'#d9d4c8','name:peach':'#f3cfb6','name:blue':'#b9cde0','name:olive':'#c9d8a8','name:lav':'#d9c6e6','name:aunty':'#1f7a6c'};
 fs.writeFileSync('ov/page.html',`<meta charset="utf-8"><style>${css}</style><body></body>`);
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});
 await p.goto('file://'+process.cwd()+'/ov/page.html');await p.evaluate(()=>document.fonts.ready);
@@ -28,5 +28,5 @@ for(const it of spec.items){map[it.id]=[];
 }
 spec.chips.forEach((c,i)=>{c.file=`ov/chip_${i}.png`});
 for(const c of spec.chips){const pos=c.kind==='place'?'right:60px;top:200px':c.kind==='name:aunty'?'right:40px;top:560px':'left:60px;top:1440px';
- await p.evaluate(h=>{document.body.innerHTML=h},`<div class="chip" style="${pos};background:${CHIPBG[c.kind]}">${c.text}</div>`);await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:c.file,omitBackground:true})}
+ await p.evaluate(h=>{document.body.innerHTML=h},`<div class="chip" style="${pos};background:${CHIPBG[c.kind]}${c.kind==='name:aunty'?';color:#ffffff':''}">${c.text}</div>`);await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:c.file,omitBackground:true})}
 fs.writeFileSync('ov/map.json',JSON.stringify({map,chips:spec.chips}));await b.close();console.log('ok')})()

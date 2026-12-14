@@ -9,7 +9,8 @@ def T(line,text=None):
     return l['start']+l['dur']*i/len(l['text'])
 # name, start, flash, xf frames, chars, camera(z0,z1,px0,py0,px1,py1), sub, k-triggers
 S=[
- dict(n='hookRoom',t=T('P2-01'),flash=False,xf=0,ch=['meghla','shuvo'],cam=(1.12,1.17,0,250,0,230),sub='top',ks=[(T('P2-01','আঁচলে'),1)]),
+ dict(n='teaser',t=T('P2-00'),flash=False,xf=0,ch=['meghla','rashed'],cam=(1.12,1.17,0,250,0,230),sub='bottom',ks=[]),
+ dict(n='hookRoom',t=T('P2-01'),flash=False,xf=16,ch=['meghla','shuvo'],cam=(1.12,1.17,0,250,0,230),sub='top',ks=[(T('P2-01','আঁচলে'),1)]),
  dict(n='calendar',t=T('P2-04a'),flash=False,xf=14,ch=[],cam=(1.0,1.05,0,0,0,30),sub='bottom',ks=[(T('P2-04a','বৃহস্পতিবার'),1),(T('P2-04b','জিজ্ঞেস করলেই'),2),(T('P2-04b','নিজেই খুঁজবে'),4)]),
  dict(n='teaWide',t=T('P2-05'),flash=False,xf=14,ch=['meghla','rashed'],cam=(1.0,1.05,0,0,-10,-20),sub='bottom',ks=[(T('P2-05','জিজ্ঞেস করল'),1)]),
  dict(n='teaTwo',t=T('P2-06'),flash=False,xf=10,ch=['meghla','rashed'],cam=(1.12,1.17,0,250,0,230),sub='bottom',ks=[]),
@@ -57,7 +58,7 @@ def shot_at(t):
         if s['t']<=t<s['te']:return i
     return len(S)-1
 # মাথার নড়া: শটে কোন চরিত্রের মাথা কোথায় (চরিত্র, x, পা, স্কেল, উল্টো কিনা)। ঘাড়ের বিন্দু = (x∓sc, পা-320·sc)
-HEADS={'hookRoom':[('meghla',330,1740,1.95,False),('shuvo',790,1740,1.95,True)],
+HEADS={'teaser':[('meghla',330,1740,1.95,False),('rashed',790,1740,1.95,True)],'hookRoom':[('meghla',330,1740,1.95,False),('shuvo',790,1740,1.95,True)],
  'teaWide':[('meghla',330,1740,1.95,False),('rashed',790,1740,1.95,True)],
  'teaTwo':[('meghla',330,1740,1.95,False),('rashed',790,1740,1.95,True)],
  'windowAlone':[('meghla',420,1740,1.95,False)],'fearThink':[('meghla',420,1740,2.1,False)],

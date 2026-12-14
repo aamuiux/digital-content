@@ -65,13 +65,14 @@ def _headinfo(base):
     B=np.asarray(Image.open(base.replace('.png','__B.png')).convert('RGB'))
     d=np.abs(B.astype(np.int16)-A.astype(np.int16)).sum(axis=2)>6
     d=_ndi.binary_dilation(d,iterations=2)
-    rgba=np.dstack([B,(d*255).astype(np.uint8)])
     fm=None
     cp=base.replace('.png','__C.png')
     if os.path.exists(cp):
         Cc=np.asarray(Image.open(cp).convert('RGB')).astype(np.int16)
-        fm=((Cc[:,:,0]-Cc[:,:,1])>90)&((Cc[:,:,2]-Cc[:,:,1])>90)
-        fm=_ndi.binary_dilation(fm,iterations=1)
+        fm=((Cc[:,:,0]-Cc[:,:,1])>60)&((Cc[:,:,2]-Cc[:,:,1])>60)
+        fm=_ndi.binary_dilation(fm,iterations=3)
+        d=d&~fm  # ফোনের পিক্সেল মাথার ঘোরা স্তরে যাবে না (কালো কিনারা কাঁপত)
+    rgba=np.dstack([B,(d*255).astype(np.uint8)])
     _HC[base]=(A,B,rgba,fm)
     if len(_HC)>8: _HC.popitem(last=False)
     return _HC[base]
@@ -101,7 +102,7 @@ def _compose(si,t,st):
         r=crop.rotate(-ang,center=(px-x0,py-y0),resample=Image.BICUBIC)
         ra=np.asarray(r).astype(np.float32); al=ra[:,:,3:4]/255.0
         out[y0:y1,x0:x1]=out[y0:y1,x0:x1]*(1-al)+ra[:,:,:3]*al
-    if fm is not None: out[fm]=A[fm]  # ফোন আর তোলা হাত মাথার ওপরে, স্থির
+    if fm is not None: out[fm]=B[fm]  # ফোন আর তোলা হাত (আর তার ৩px কিনারা) মাথার ওপরে, স্থির; B = পুরো ছবি, তাই কোনো ফাঁক নেই
     return out
 def shot_frame(si,t):
     st=state(si,t)

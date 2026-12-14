@@ -13,8 +13,11 @@ def dur_of(path):
     return float(r.stdout.strip())
 
 
+# টিজার (ব্যবহারকারী, ২০২৬-১২-১৪): রাশেদের লাইনের প্রথম অংশ হুকের আগে, একই ক্লিপ থেকে কাটা (অ্যাপ্রুভড স্ক্রিপ্ট বদলায়নি)
+TEASER = dict(id='P2-00', speaker='RASHED', text='বৃহস্পতিবার? ও তো সাড়ে পাঁচটায় বেরিয়ে যায়, বলে শ্বশুর… মানে… মিটিং।',
+              file='S01P2-00_RASHED_teaser.wav', pause_after=0.8)
 lines, t = [], 0.0
-for l in SCRIPT['lines']:
+for l in [TEASER] + SCRIPT['lines']:
     d = dur_of('../../../audio/S01P2/' + l['file'])
     lines.append(dict(id=l['id'], speaker=l['speaker'], text=l['text'], file=l['file'],
                       start=round(t, 3), dur=round(d, 3), end=round(t + d, 3)))
