@@ -25,7 +25,7 @@ Object.assign(SHOTS,{
  fearThink:st=>`${roomLight('think')}${floorVase(880,1300)}${shadow(420,1740,300)}${at(C('meghla',st.k?'neutral':'sad',st),420,1740,2.1)}
   <rect x="640" y="1120" width="360" height="26" fill="#5a3a28"/><rect x="664" y="1146" width="16" height="120" fill="#5a3a28"/><rect x="960" y="1146" width="16" height="120" fill="#5a3a28"/>${chessBoard(660,1000,300,120)}`,
  bagNight:st=>`${roomNight(true)}${lampGlow(540,1000)}${briefcase(620,1186)}${shadow(420,1740,300)}${at(C('meghla',st.k?'surprised':'sad',st),420,1740,2.15)}`,
- pillClose:st=>`${roomNight(true)}${lampGlow(540,1000)}${pillStrip(540,1000,1.9)}`,
+ pillClose:st=>`${roomNight(true)}${lampGlow(540,1000)}${pillStrip(400,760,1.5)}`,
  maCall:st=>`${roomLight('phone')}${shadow(540,2000,360)}${at(phoneChar('meghla',st.talk==='meghla'?'neutral':'sad',st,'ma'),540,2060,3.3)}`,
  nightAwake:st=>SHOTS.meghlaNight(st),
  auntyCall:st=>`${roomLight('phone')}${shadow(540,2000,360)}${at(phoneChar('meghla',st.k?'surprised':'neutral',st,'aunty'),540,2060,3.3)}`,
