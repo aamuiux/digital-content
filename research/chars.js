@@ -54,7 +54,8 @@ function sleeveOn(p0,p1,p2,t,w,col,cuff){
 const ARM_POSES={
   hold:{e:[212,246],h:[250,232]},
   chin:{e:[228,224],h:[190,164]},
-  hip:{e:[228,246],h:[198,294]}
+  hip:{e:[228,246],h:[198,294]},
+  phone:{e:[236,250],h:[205,134]}
 };
 function holdArm(blouse,cuff,skin,pose){
   const P=ARM_POSES[pose]||ARM_POSES.hold, e=P.e, h=P.h;
