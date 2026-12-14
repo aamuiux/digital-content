@@ -21,6 +21,7 @@ h1{margin:34px 0 4px;text-align:center;font-size:34px}h2{margin:30px 40px 10px;f
 <h2>৫. গল্পে বাদ পড়া ক্যারেক্টার (মেঘলা-শুভর গল্প)</h2><div class="row" id="miss"></div>
 <h2>৬. ভবিষ্যতের গল্পের জন্য — বর্ধিত পরিবার ও চারপাশের মানুষ</h2><div class="row" id="future"></div>
 <h2>৭. নতুন ক্যারেক্টারের এক্সপ্রেশন</h2><div id="exp2"></div>
+<h2>৮. ফ্ল্যাশব্যাক — বিয়ের আগে (কলেজের দিন, তরুণ মেঘলা ও শুভ)</h2><div class="row" id="young"></div><div id="youngExp"></div>
 <script>
 const box=(inner,vb='60 -10 170 530',w=250,ht=420)=>`<svg class="tex" viewBox="${vb}" width="${w}" height="${ht}" preserveAspectRatio="xMidYMax meet">${inner}</svg>`;
 const head=(inner)=>`<svg class="tex" viewBox="88 20 114 130" width="130" height="148">${inner}</svg>`;
@@ -50,6 +51,14 @@ document.getElementById('fb').innerHTML=[
  [meghla('sad','bridal'),'মেঘলা — বিয়ের সাজ','লাল বেনারসি, সোনালি জরির পাড়, মাথায় ঘোমটা। মায়ের দিকে তাকিয়ে, "আর পাঁচ মিনিট"।'],
  [shuvo('sad','wedding'),'শুভ — বিয়ের সাজ','ক্রিম পাঞ্জাবি-পায়জামা, মাথায় টোপর। চশমা ও মুখ একই, যেন দর্শক এক নজরে চিনতে পারে।']
 ].map(([s,n,d])=>`<div class="card" style="width:400px">${box(s,'60 -20 170 540',300,460)}<b>${n}</b><i>${d}</i></div>`).join('');
+
+document.getElementById('young').innerHTML=[
+ [meghla('smile','young'),'তরুণ মেঘলা (~১৯-২০)',"কলেজের দিন, বিয়ের আগে। মুখ, মাঝখানে সিঁথি, ডান কাঁধে বেণি আর লাল ফিতে হুবহু একই, যেন দর্শক চেনে। গোলাপি সালোয়ার-কামিজে সরষে-হলুদ বুটি আর পাড়, ক্রিম চুড়িদার, হলুদ ওড়না, কাঁধে বাদামি ঝোলা ব্যাগ, চুলে লাল ক্লিপ। কম চুড়ি (মেরুন-সবুজ), নাকফুল নেই।",[Y.meghla.kameez,Y.meghla.trim,Y.meghla.dupatta,Y.meghla.churidar,Y.meghla.bag]],
+ [shuvo('smile','young'),'তরুণ শুভ (~২৩)',"কলেজ বা চাকরির শুরু। একই গোল চশমা আর সাইড-পার্টেড চুল (সামনে একটু বেশি), কিন্তু দাড়ি নেই। নীল চেক হাফহাতা শার্ট (বাইরে ছাড়া), নীল জিন্স, সাদা কেডস, বাঁ কাঁধে ব্যাগের স্ট্র্যাপ, হাতে কালো রিস্টব্যান্ড।",[Y.shuvo.shirt,Y.shuvo.check,Y.shuvo.jeans,Y.shuvo.shoe,Y.shuvo.strap]],
+ [`<g transform="translate(-70 0)">${meghla('neutral','young')}</g><g transform="translate(80 0)">${meghla('neutral')}</g>`,'তুলনা: তরুণ ও এখনকার মেঘলা','একই মুখ ও বেণি, শুধু পোশাক আর সাজ বদলায়।',null],
+ [`<g transform="translate(-70 0)">${shuvo('neutral','young')}</g><g transform="translate(80 0)">${shuvo('neutral')}</g>`,'তুলনা: তরুণ ও এখনকার শুভ','চশমা ও চুল একই; দাড়ি নেই, পোশাক হালকা।',null]
+].map(([s,n,d,c],i)=>`<div class="card" style="width:${i<2?340:400}px">${box(s,i<2?'60 -20 170 540':'-10 -20 320 540',i<2?280:380,440)}<b>${n}</b><i>${d}</i>${c?sw(c):''}</div>`).join('');
+document.getElementById('youngExp').innerHTML=[['meghla','তরুণ মেঘলা'],['shuvo','তরুণ শুভ']].map(([k,n])=>`<div class="row" style="margin:12px 0;align-items:center"><b style="width:110px;font-size:16px">${n}</b>${[['neutral','স্বাভাবিক'],['smile','হাসি'],['closed','লজ্জা'],['surprised','অবাক'],['sad','মন খারাপ'],['teary','চোখে জল']].map(([e,l])=>`<div class="card ex">${head(F[k](e,'young'))}<small>${l}</small></div>`).join('')}</div>`).join('');
 
 const card=(s,n,d,c,w=290)=>`<div class="card" style="width:${w}px">${box(s,'60 -20 170 540',240,420)}<b>${n}</b><i>${d}</i>${c?sw(c):''}</div>`;
 document.getElementById('miss').innerHTML=[

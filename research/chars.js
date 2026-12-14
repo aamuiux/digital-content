@@ -51,6 +51,7 @@ function sleeveOn(p0,p1,p2,t,w,col,cuff){
 
 // ---------- MEGHLA ----------
 function meghla(expr='neutral', outfit='daily'){
+  if(outfit==='young') return meghlaYoung(expr);
   const c=P.meghla, k=P.ink, bridal=outfit==='bridal';
   const sari = bridal?'#b51f32':c.sari, sariSh = bridal?'#8f1726':c.sariSh, bd = bridal?'#e2b43c':c.border;
   return `<g>
@@ -108,6 +109,7 @@ function meghla(expr='neutral', outfit='daily'){
 
 // ---------- SHUVO ----------
 function shuvo(expr='neutral', outfit='daily'){
+  if(outfit==='young') return shuvoYoung(expr);
   const c=P.shuvo, k=P.ink, wed=outfit==='wedding';
   const top = wed?'#efe3c3':c.shirt, topSh = wed?'#d6c79f':c.shirtSh;
   return `<g>
@@ -136,7 +138,109 @@ function shuvo(expr='neutral', outfit='daily'){
   <g stroke="${k}" stroke-width="2.8" fill="#ffffff22"><circle cx="127" cy="97" r="14"/><circle cx="163" cy="97" r="14"/></g><path d="M141 96 q4 -3 8 0M113 95 L102 92M177 95 L188 92" stroke="${k}" stroke-width="2.8" fill="none"/>
   ${eyes(127,163,97,expr,k)}
   <path d="M145 104 q-3 9 0 12" stroke="${c.skinSh}" stroke-width="2.4" fill="none" stroke-linecap="round"/>
-  ${blush(113,177,118,.3)}
+  
+  ${mouth(145,128,expr,c.lip)}
+  </g>`;
+}
+
+// ---------- YOUNG (pre-wedding, college days ~19-20 / ~23) ----------
+// Same face, hair, braid, glasses as the adult designs so viewers recognise them; only clothes/props change.
+const Y = {
+  meghla:{ kameez:'#d9677f', kameezSh:'#bd526a', trim:'#e3a62a', churidar:'#f1e6d0', churSh:'#d9ccb0', dupatta:'#f0c23b', dupSh:'#d6a82a', bag:'#7a4a32', bagSh:'#5e3624' },
+  shuvo: { shirt:'#3d6e9c', shirtSh:'#2f5a82', check:'#e9e1cc', jeans:'#4a5a78', jeansSh:'#3a4862', shoe:'#f4efe4', sole:'#8a8a94', strap:'#5a3a28' }
+};
+function meghlaYoung(expr='neutral'){
+  const c=P.meghla, y=Y.meghla, k=P.ink;
+  return `<g>
+  <!-- braid behind (same as adult, red ribbon) -->
+  <path d="M171 118 Q196 170 184 236 Q178 270 186 300" stroke="${c.hair}" stroke-width="19" fill="none" stroke-linecap="round"/>
+  <path d="M176 150 l12 8M180 180 l12 8M181 210 l12 8M180 240 l12 8M182 270 l11 7" stroke="#4a302a" stroke-width="2.4"/>
+  <path d="M180 302 l-6 26M186 302 l0 28M192 302 l6 26" stroke="#c63c36" stroke-width="4" stroke-linecap="round"/><rect x="176" y="296" width="18" height="8" rx="3" fill="#c63c36"/>
+  <!-- dupatta tails hanging behind both shoulders -->
+  <path d="M92 178 L76 360 L98 364 L108 186Z" fill="${y.dupSh}"/><path d="M196 178 L212 360 L190 364 L180 186Z" fill="${y.dupSh}"/>
+  <!-- flat sandals + feet -->
+  <ellipse cx="128" cy="512" rx="17" ry="6" fill="#8a3a2a"/><ellipse cx="160" cy="512" rx="17" ry="6" fill="#8a3a2a"/>
+  <ellipse cx="128" cy="508" rx="12" ry="5" fill="${c.skinSh}"/><ellipse cx="160" cy="508" rx="12" ry="5" fill="${c.skinSh}"/>
+  <!-- churidar legs with ankle gathers -->
+  <path d="M116 400 H141 L138 506 H120Z" fill="${y.churidar}"/><path d="M147 400 H172 L168 506 H150Z" fill="${y.churidar}"/>
+  ${[470,480,490].map(v=>`<path d="M121 ${v} q8 4 16 0M151 ${v} q8 4 16 0" stroke="${y.churSh}" stroke-width="2" fill="none"/>`).join('')}
+  <!-- kameez (knee length, side slits) -->
+  <path d="M104 176 Q144 162 184 176 L194 290 L210 430 L78 430 L94 290Z" fill="${y.kameez}"/>
+  <path d="M94 330 L86 430 M194 330 L202 430" stroke="${y.kameezSh}" stroke-width="3"/>
+  <path d="M78 430 L210 430 L208 416 L80 416Z" fill="${y.trim}"/>
+  ${[0,1,2,3,4,5].map(i=>`<circle cx="${94+i*20}" cy="423" r="2.6" fill="${y.kameezSh}"/>`).join('')}
+  ${[[118,300],[160,320],[130,360],[176,380],[106,392],[150,270]].map(([a,b])=>`<path d="M${a} ${b} l4 -6 l4 6 l-4 6Z" fill="${y.trim}" opacity=".85"/>`).join('')}
+  <!-- neckline -->
+  <path d="M130 170 Q144 190 158 170" stroke="${y.trim}" stroke-width="4" fill="none"/>
+  <!-- arms -->
+  <path d="M106 184 Q82 240 92 300" stroke="${c.skin}" stroke-width="15" fill="none" stroke-linecap="round"/>
+  <path d="M182 184 Q206 240 196 300" stroke="${c.skin}" stroke-width="15" fill="none" stroke-linecap="round"/>
+  <!-- three-quarter kameez sleeves follow the arm curve -->
+  ${sleeveOn([106,184],[82,240],[92,300],.62,25,y.kameezSh,'')}${sleeveOn([182,184],[206,240],[196,300],.62,25,y.kameezSh,'')}
+  ${sleeveOn([106,184],[82,240],[92,300],.6,20,y.kameez,y.trim)}
+  ${sleeveOn([182,184],[206,240],[196,300],.6,20,y.kameez,y.trim)}
+  <circle cx="92" cy="306" r="9" fill="${c.skin}"/><circle cx="196" cy="306" r="9" fill="${c.skin}"/>
+  <!-- a few glass bangles (fewer than adult) -->
+  <rect x="83" y="286" width="18" height="2.6" rx="1.3" fill="#7b1e3e"/><rect x="83" y="289.5" width="18" height="2.6" rx="1.3" fill="#3f7f6a"/>
+  <rect x="187" y="286" width="18" height="2.6" rx="1.3" fill="#7b1e3e"/><rect x="187" y="289.5" width="18" height="2.6" rx="1.3" fill="#3f7f6a"/>
+  <!-- dupatta drape across the chest (over the shoulders) -->
+  <path d="M100 176 Q144 236 188 176 L196 188 Q144 258 92 188Z" fill="${y.dupatta}"/>
+  <path d="M96 184 Q144 248 192 184" stroke="${y.dupSh}" stroke-width="2.4" fill="none" stroke-dasharray="3 5"/>
+  <!-- cloth jhola bag strap (right shoulder -> left hip) + bag -->
+  <path d="M180 178 L96 330" stroke="${y.bagSh}" stroke-width="7" stroke-linecap="round"/>
+  <g transform="translate(66 318)"><rect width="54" height="50" rx="6" fill="${y.bag}"/><path d="M0 14 H54" stroke="${y.bagSh}" stroke-width="3"/><path d="M14 26 h26 M14 34 h18" stroke="#e3a62a" stroke-width="3" stroke-linecap="round"/></g>
+  <!-- neck + head (identical to adult daily) -->
+  <path d="M134 138 h20 v34 h-20Z" fill="${c.skinSh}"/>
+  <ellipse cx="144" cy="100" rx="46" ry="52" fill="${c.skin}"/>
+  <ellipse cx="98" cy="106" rx="6" ry="10" fill="${c.skinSh}"/><ellipse cx="190" cy="106" rx="6" ry="10" fill="${c.skinSh}"/>
+  <circle cx="98" cy="120" r="4" fill="#e2b43c"/><circle cx="190" cy="120" r="4" fill="#e2b43c"/>
+  <path d="M96 104 Q90 44 144 42 Q198 44 192 104 Q186 74 150 62 L144 58 L138 62 Q102 74 96 104Z" fill="${c.hair}"/>
+  <!-- young: small hair clip -->
+  <rect x="104" y="70" width="16" height="6" rx="3" fill="#c63c36" transform="rotate(-30 112 73)"/>
+  ${brows(126,162,84,expr,c.hair)}
+  ${eyes(126,162,100,expr,k)}
+  <path d="M144 106 q-3 9 0 12" stroke="${c.skinSh}" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  ${blush(112,176,118,expr==='teary'||expr==='sad'?.62:.5)}
+  ${mouth(144,130,expr,c.lip)}
+  </g>`;
+}
+function shuvoYoung(expr='neutral'){
+  const c=P.shuvo, y=Y.shuvo, k=P.ink;
+  return `<g>
+  <!-- jeans + sneakers -->
+  <rect x="116" y="330" width="25" height="172" fill="${y.jeans}"/><rect x="149" y="330" width="25" height="172" fill="${y.jeans}"/>
+  <path d="M141 336 v160" stroke="${y.jeansSh}" stroke-width="2"/><path d="M120 470 h17 M153 470 h17" stroke="${y.jeansSh}" stroke-width="2"/>
+  <ellipse cx="124" cy="506" rx="20" ry="9" fill="${y.shoe}"/><ellipse cx="166" cy="506" rx="20" ry="9" fill="${y.shoe}"/>
+  <path d="M105 511 H143 M147 511 H185" stroke="${y.sole}" stroke-width="3.5" stroke-linecap="round"/><path d="M118 500 l8 4 M160 500 l8 4" stroke="#c63c36" stroke-width="3" stroke-linecap="round"/>
+  <!-- untucked half-sleeve check shirt -->
+  <path d="M94 166 Q145 148 196 166 L202 348 L88 348Z" fill="${y.shirt}"/>
+  <clipPath id="ysh"><path d="M94 166 Q145 148 196 166 L202 348 L88 348Z"/></clipPath>
+  <g clip-path="url(#ysh)" stroke="${y.check}" opacity=".35">${[0,1,2,3,4,5,6].map(i=>`<path d="M${96+i*17} 150 V350" stroke-width="3"/>`).join('')}${[0,1,2,3,4,5,6,7,8,9,10].map(i=>`<path d="M86 ${172+i*17} H204" stroke-width="3"/>`).join('')}</g>
+  <path d="M131 158 L145 186 L159 158 L152 152 L145 168 L138 152Z" fill="${y.shirtSh}"/><path d="M145 186 V348" stroke="${y.shirtSh}" stroke-width="2"/>
+  ${[0,1,2,3].map(i=>`<circle cx="145" cy="${204+i*34}" r="2.8" fill="${y.check}"/>`).join('')}
+  <!-- bare forearms, short sleeves drawn ON the arm curve -->
+  <path d="M96 172 Q70 230 80 300" stroke="${c.skin}" stroke-width="15" fill="none" stroke-linecap="round"/>
+  <path d="M194 172 Q220 230 210 300" stroke="${c.skin}" stroke-width="15" fill="none" stroke-linecap="round"/>
+  ${sleeveOn([96,172],[70,230],[80,300],.42,24,y.shirt,y.shirtSh)}
+  ${sleeveOn([194,172],[220,230],[210,300],.42,24,y.shirt,y.shirtSh)}
+  <circle cx="80" cy="310" r="10" fill="${c.skin}"/><circle cx="210" cy="310" r="10" fill="${c.skin}"/>
+  <!-- simple black wrist band -->
+  <rect x="72" y="284" width="17" height="6" rx="3" fill="#2a2a30"/>
+  <!-- backpack strap on left shoulder -->
+  <path d="M118 160 Q112 230 118 300" stroke="${y.strap}" stroke-width="10" fill="none" stroke-linecap="round"/><rect x="108" y="234" width="14" height="8" rx="2" fill="#9a9aa4"/>
+  <!-- neck + head (same face; no stubble — younger) -->
+  <path d="M135 126 h20 v34 h-20Z" fill="${c.skinSh}"/>
+  <ellipse cx="145" cy="94" rx="44" ry="50" fill="${c.skin}"/>
+  <ellipse cx="101" cy="100" rx="6" ry="10" fill="${c.skinSh}"/><ellipse cx="189" cy="100" rx="6" ry="10" fill="${c.skinSh}"/>
+  <!-- same side-parted hair, slightly fuller front tuft -->
+  <path d="M100 96 Q94 36 150 38 Q198 42 190 96 Q186 66 166 58 Q150 70 120 62 Q106 72 100 96Z" fill="${c.hair}"/>
+  <path d="M118 64 Q130 40 170 46 Q160 52 156 62 Q140 56 118 64Z" fill="${c.hair}"/>
+  <path d="M120 62 Q140 50 166 58" stroke="#3a2b24" stroke-width="2" fill="none"/>
+  ${brows(127,163,80,expr,c.hair)}
+  <g stroke="${k}" stroke-width="2.8" fill="#ffffff22"><circle cx="127" cy="97" r="14"/><circle cx="163" cy="97" r="14"/></g><path d="M141 96 q4 -3 8 0M113 95 L102 92M177 95 L188 92" stroke="${k}" stroke-width="2.8" fill="none"/>
+  ${eyes(127,163,97,expr,k)}
+  <path d="M145 104 q-3 9 0 12" stroke="${c.skinSh}" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  
   ${mouth(145,128,expr,c.lip)}
   </g>`;
 }
@@ -223,7 +327,7 @@ function baba(expr='neutral'){
   <path d="M140 94 q5 -3 10 0M111 93 L101 90M179 93 L189 90" stroke="#5b4636" stroke-width="2.4" fill="none"/>
   <path d="M112 98 l-6 -3M178 98 l6 -3M112 104 l-6 1M178 104 l6 1" stroke="${c.skinSh}" stroke-width="1.8"/>
   <path d="M145 100 q-4 11 0 15" stroke="${c.skinSh}" stroke-width="2.6" fill="none" stroke-linecap="round"/>
-  ${blush(112,178,112,.3)}
+  
   ${mouth(145,136,expr,c.lip)}
   </g>`;
 }
@@ -252,7 +356,7 @@ function boy(expr='smile'){
   ${brows(130,160,276,expr,c.hair)}
   ${eyes(130,160,292,expr,k)}
   <path d="M145 296 q-2 7 0 9" stroke="${c.skinSh}" stroke-width="2.2" fill="none" stroke-linecap="round"/>
-  ${blush(118,172,308,.5)}
+  
   ${mouth(145,316,expr,c.lip)}
   </g>`;
 }
@@ -394,7 +498,7 @@ function headM(o,expr){
   ${eyes(127,163,96,expr,k)}
   ${wrinkles(o,96)}
   <path d="M145 102 q-3 10 0 13" stroke="${o.skinSh}" stroke-width="2.4" fill="none" stroke-linecap="round"/>
-  ${blush(113,177,116,.28)}
+  
   ${mouth(145,130,expr,o.lip||'#7d4535')}
   ${must}
   ${glassesFor(o,96)}`;
