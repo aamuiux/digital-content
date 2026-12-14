@@ -66,7 +66,7 @@ const SHOTS={
   ${st.k>=1?`<circle cx="720" cy="610" r="78" fill="none" stroke="#ff3d3d" stroke-width="12"/><path d="M790 560 q80 -60 130 -10" stroke="#ff3d3d" stroke-width="10" fill="none" stroke-linecap="round" opacity=".0"/>`:''}
   ${st.k>=1?`<clipPath id="lp"><circle cx="300" cy="1010" r="150"/></clipPath><circle cx="300" cy="1010" r="150" fill="#5a5a66"/><g clip-path="url(#lp)"><rect x="150" y="860" width="300" height="300" fill="#6e7f3e"/><g transform="translate(-1330 560) scale(7.4)">${knightPath}</g></g><circle cx="300" cy="1010" r="150" fill="none" stroke="#ff3d3d" stroke-width="12"/><path d="M420 920 L650 650" stroke="#ff3d3d" stroke-width="8" stroke-dasharray="4 14" stroke-linecap="round"/>`:''}`,
  bedKnight:st=>`${roomDay()}
-  ${bed(200,1290)}
+  ${sofa(248,1300)}${shirtDraped(296,1034)}
   ${weddingPhoto(300,500,.78)}${rug(600,1690)}
   ${shadow(600,1700,300)}${at(C('meghla',st.k?'sad':'neutral',st),600,1700,2.0)}
   <g transform="translate(${600-145*2.0+92*2.0} ${1700-506*2.0+300*2.0}) rotate(-6) scale(.62) translate(-180 -340)">${knightPath}</g><circle cx="${600-145*2+92*2}" cy="${1700-506*2+305*2}" r="22" fill="#dba27c"/>`,
@@ -88,7 +88,7 @@ const SHOTS={
    ${['রবি','সোম','মঙ্গল','বুধ','বৃহঃ','শুক্র','শনি'].map((n,i)=>`<text x="${190+i*120}" y="${500}" font-size="34" text-anchor="middle" fill="${i===4?'#7b1e3e':'#6a5a4a'}" font-weight="700">${n}</text>`).join('')}<g transform="translate(0 -20)">${cells.join('')}</g>
    <g transform="translate(800 1178) scale(.55)"><rect x="-200" y="-90" width="400" height="180" rx="22" fill="#14121a"/><text x="0" y="40" font-size="110" text-anchor="middle" fill="#ff6a4a" font-family="monospace" font-weight="700">${bn('9:30')}</text></g></g>`;},
  hallShuvo:st=>`${hallNight(630,500,62)}${shadow(540,1740,330)}${at(C('shuvo',st.k?'neutral':'neutral',st),600,1740,2.05)}`,
- meghlaNight:st=>`${roomNight()}${lampGlow(260,900)}${shadow(560,1740,330)}${at(C('meghla',st.k?'surprised':'sad',st),560,1740,2.15)}<g transform="translate(${560-145*2.15+92*2.15} ${1740-506*2.15+300*2.15}) rotate(-6) scale(.66) translate(-180 -340)">${knightPath}</g><circle cx="${560-145*2.15+92*2.15}" cy="${1740-506*2.15+305*2.15}" r="23" fill="#dba27c"/>`,
+ meghlaNight:st=>`${roomNight()}${bed(310,1300,520)}${lampGlow(260,900)}${shadow(560,1740,330)}${at(C('meghla',st.k?'surprised':'sad',st),560,1740,2.15)}<g transform="translate(${560-145*2.15+92*2.15} ${1740-506*2.15+300*2.15}) rotate(-6) scale(.66) translate(-180 -340)">${knightPath}</g><circle cx="${560-145*2.15+92*2.15}" cy="${1740-506*2.15+305*2.15}" r="23" fill="#dba27c"/>`,
  nightCall:st=>`${roomNight()}${shadow(540,2000,360)}${at(phoneChar('meghla',st.k?'surprised':'neutral',st,'ma'),540,2060,3.3)}`,
  kitchenMa:st=>`${kitchen()}${steam(700,930,3)}${shadow(540,2000,360)}${at(phoneChar('ma','neutral',st,'meghla'),500,2060,3.3)}
   <g transform="translate(800 700)"><path d="M0 40 q40 -60 90 -40 q30 -40 70 0" stroke="#fff" stroke-width="0" fill="none"/></g>`,

@@ -61,7 +61,7 @@ for l in TL['lines']:
         if sp!='NAR':
             x,f,sc=ANCH[l['id']];tm=(a+b)/2;fx,hy=proj(tm,x,f-450*sc);it['fx']=round(fx);it['bot']=round(hy-62)
         items.append(it)
-CHIPS=[('bedKnight','place','শোবার ঘর'),('bedKnight','name:peach','মেঘলা'),('flashTable','place','ছোটবেলা'),('flashTable','name:blue','বাবা'),('meghlaPhone','place','ফোনে'),
+CHIPS=[('bedKnight','place','বসার ঘর'),('bedKnight','name:peach','মেঘলা'),('flashTable','place','ছোটবেলা'),('flashTable','name:blue','বাবা'),('meghlaPhone','place','ফোনে'),
 ('babaPhone','place','ফোনে'),('babaPhone','name:blue','বাবা'),('hallShuvo','place','রাত সাড়ে নটা'),('hallShuvo','name:olive','শুভ'),('nightCall','place','ফোনে'),
 ('kitchenMa','place','রান্নাঘরে'),('kitchenMa','name:lav','মা')]
 chips=[]

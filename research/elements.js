@@ -39,18 +39,54 @@ const oldTV=()=>`<g transform="translate(300 760)"><rect x="0" y="0" width="480"
   <path d="M290 760 q120 140 240 0 q120 140 240 0" stroke="#e9e3d4" stroke-width="12" fill="#f4efe4" opacity=".9"/><path d="M300 770 q40 90 100 20" stroke="#d6cdb4" stroke-width="3" fill="none"/>`;
 // ল্যাম্প-টেবিল (হলুদ শেড)
 const lampTable=(x,y)=>`<g transform="translate(${x} ${y})"><rect x="0" y="0" width="100" height="14" fill="#7a4a32"/><rect x="40" y="14" width="20" height="290" fill="#7a4a32"/><path d="M-10 -20 q60 -90 120 0Z" fill="#f6d26a"/></g>`;
-// বেতের ঝুড়ি, ভেতরে গাছ (আগে শোবার ঘরে ছিল; শোবার ঘরে মানায় না, বারান্দা/বসার ঘরের জন্য)
-const plantBasket=(x,y)=>`<g transform="translate(${x} ${y})"><ellipse cx="110" cy="150" rx="170" ry="16" fill="#000" opacity=".15"/><path d="M0 20 H220 L196 150 H24Z" fill="#c9985a" stroke="#8a5a3c" stroke-width="6"/>${[40,80,120].map(y=>`<path d="M${(y-20)*.11+6} ${y} H${214-(y-20)*.11}" stroke="#8a5a3c" stroke-width="4"/>`).join('')}${[40,80,120,160,190].map(x=>`<path d="M${x} 20 L${x-8+ (x-110)*.1} 150" stroke="#a87a44" stroke-width="3"/>`).join('')}<path d="M10 24 q40 -70 110 -50 q40 -40 90 20Z" fill="#6e7f3e" stroke="#58672f" stroke-width="5"/><path d="M180 12 q50 40 40 110 l-26 0 q6 -60 -24 -96Z" fill="#6e7f3e" stroke="#58672f" stroke-width="5"/><rect x="50" y="-4" width="40" height="22" rx="4" fill="#fbf6ec"/></g>`;
-// কাঠের খাট, পাশ থেকে: x = মাথার দিকের বাঁ কিনারা, y = পায়ার নিচ (মেঝে)।
-// সবুজ নকশিকাঁথার চাদর, লাল পাড়; সাদা বালিশ, গোলাপি ফুল-সেলাই। মাপ ~৩৬০×৩৪০।
-const bed=(x,y)=>`<g transform="translate(${x} ${y})">
-<rect x="0" y="-330" width="34" height="330" rx="6" fill="#7a4a2c" stroke="#3a2e26" stroke-width="6"/><path d="M-6 -330 Q17 -372 40 -330Z" fill="#7a4a2c" stroke="#3a2e26" stroke-width="6"/>
-<rect x="330" y="-200" width="30" height="200" rx="6" fill="#7a4a2c" stroke="#3a2e26" stroke-width="6"/>
-<rect x="30" y="-100" width="304" height="34" fill="#8e5a36" stroke="#3a2e26" stroke-width="6"/>
-<rect x="30" y="-150" width="304" height="52" rx="10" fill="#f6efe1" stroke="#3a2e26" stroke-width="6"/>
-<path d="M120 -152 H334 V-96 Q300 -78 270 -96 Q240 -78 210 -96 Q180 -78 150 -96 Q130 -84 120 -96Z" fill="#2f8a6a" stroke="#3a2e26" stroke-width="5"/>
-<path d="M120 -104 Q150 -90 180 -104 Q210 -90 240 -104 Q270 -90 300 -104 Q318 -96 334 -104" stroke="#d8402c" stroke-width="7" fill="none"/>
-${[150,200,250,300].map(a=>`<path d="M${a-10} -130 l10 -8 l10 8 l-10 8Z" fill="#ffc93c" stroke="#3a2e26" stroke-width="2"/>`).join('')}
-<rect x="40" y="-186" width="86" height="40" rx="18" fill="#fbf6ec" stroke="#3a2e26" stroke-width="5"/><circle cx="70" cy="-166" r="6" fill="#e8708a"/><circle cx="92" cy="-166" r="6" fill="#e8708a"/>
-<rect x="44" y="-66" width="20" height="66" fill="#6a3e24" stroke="#3a2e26" stroke-width="5"/><rect x="300" y="-66" width="20" height="66" fill="#6a3e24" stroke="#3a2e26" stroke-width="5"/>
+// বেতের ঝুড়িতে পাতাবাহার গাছ (বারান্দা/বসার ঘরের জন্য; শোবার ঘরে নয়)।
+// x,y = বাঁ-ওপর কোণ (ঝুড়ির মুখ y+20, তলা y+150)। ঝুড়ি ~২২০ চওড়া, গাছসহ ~৩৯০ উঁচু।
+// মধুরঙা বেত, ইটের মতো বুনন + খাড়া কাঠি, মোটা গোল কিনারা; গাছে দুই রঙের সবুজ লম্বা পাতা, মাঝের শিরা, দুটো সাদা ফুল।
+const PB_TONE={green:{d:'#3f7a2e',m:'#5c9a3f',l:'#7bbf5a',v:'#2f5a22',st:'#4a7a3a'},red:{d:'#9e2330',m:'#c23a3c',l:'#e0604c',v:'#5e1218',st:'#7a2a2a'}};
+// tone: 'green' (ডিফল্ট) বা 'red' (লাল পাতার গাছ)
+const plantBasket=(x,y,tone='green')=>{const T=PB_TONE[tone]||PB_TONE.green;const id='pb'+tone+Math.round(x)+'_'+Math.round(y);
+ const lf=(ang,len,w,c)=>`<g transform="translate(110 22) rotate(${ang})"><path d="M0 0 Q${w} ${-len*.5} 0 ${-len} Q${-w} ${-len*.5} 0 0Z" fill="${c}" stroke="#3a2e26" stroke-width="4" stroke-linejoin="round"/><path d="M0 -6 Q${w*.15} ${-len*.5} 0 ${-len+12}" stroke="${T.v}" stroke-width="3" fill="none" opacity=".55"/></g>`;
+ const fl=(ang,len)=>`<g transform="translate(110 22) rotate(${ang})"><path d="M0 0 V${-len}" stroke="${T.st}" stroke-width="4"/><path d="M0 ${-len+6} Q26 ${-len-26} 0 ${-len-66} Q-26 ${-len-26} 0 ${-len+6}Z" fill="#fbf8f1" stroke="#3a2e26" stroke-width="4"/><path d="M0 ${-len-4} V${-len-30}" stroke="#f0c23b" stroke-width="8" stroke-linecap="round"/></g>`;
+ return `<g transform="translate(${x} ${y})"><ellipse cx="110" cy="152" rx="130" ry="12" fill="#000" opacity=".15"/>
+${lf(-70,150,30,T.d)}${lf(70,150,30,T.d)}${lf(-46,200,34,T.m)}${lf(46,196,34,T.m)}${lf(-22,236,36,T.d)}${lf(22,228,36,T.l)}${lf(-4,256,34,T.m)}${lf(-88,110,26,T.l)}${lf(88,112,26,T.l)}${fl(-30,176)}${fl(14,206)}
+<clipPath id="${id}"><path d="M6 22 H214 L192 150 H28Z"/></clipPath>
+<path d="M6 22 H214 L192 150 H28Z" fill="#d9a55e"/>
+<g clip-path="url(#${id})">${[0,1,2,3].map(r=>[...Array(7)].map((_,c)=>`<rect x="${c*36-(r%2)*18}" y="${36+r*28}" width="32" height="24" rx="10" fill="${(r+c)%2?'#b8782f':'#e8b265'}" stroke="#7a4e22" stroke-width="3"/>`).join('')).join('')}</g>
+<path d="M6 22 H214 L192 150 H28Z" fill="none" stroke="#3a2e26" stroke-width="6" stroke-linejoin="round"/>
+<rect x="-2" y="10" width="224" height="24" rx="12" fill="#b9813f" stroke="#3a2e26" stroke-width="6"/>${[...Array(10)].map((_,i)=>`<path d="M${10+i*21} 13 l12 18" stroke="#8a5a2a" stroke-width="3"/>`).join('')}
+<rect x="40" y="146" width="140" height="10" rx="4" fill="#9a6a32" stroke="#3a2e26" stroke-width="4"/></g>`;};
+// খাট (রেফারেন্সের ধাঁচ: লম্বা, নিচু, মেঝের রেখা বরাবর সোজা)। পাশ থেকে দেখা।
+// x = মাথার দিকের বাঁ কিনারা, y = পায়ার নিচ (মেঝে), len = দৈর্ঘ্য (ডিফল্ট ৫৬০)।
+// মোটা সাদা তোশক, সাদা বালিশ, সরু গাঢ় কাঠের ফ্রেম, মাথার দিক উঁচু; পায়ের দিকে ভাঁজ করা নকশিকাঁথা (রঙের ছোঁয়া)।
+const bed=(x,y,len=560)=>`<g transform="translate(${x} ${y})">
+<rect x="0" y="-300" width="26" height="300" rx="5" fill="#5a3a28" stroke="#3a2e26" stroke-width="6"/><rect x="-6" y="-312" width="38" height="16" rx="5" fill="#5a3a28" stroke="#3a2e26" stroke-width="6"/>
+<rect x="${len-24}" y="-170" width="24" height="170" rx="5" fill="#5a3a28" stroke="#3a2e26" stroke-width="6"/>
+<rect x="26" y="-96" width="${len-50}" height="28" fill="#6e4a32" stroke="#3a2e26" stroke-width="6"/>
+<rect x="26" y="-170" width="${len-50}" height="76" rx="12" fill="#f7f3ea" stroke="#3a2e26" stroke-width="6"/>
+<path d="M40 -128 H${len-36}" stroke="#e6dccb" stroke-width="4"/>
+<rect x="38" y="-212" width="130" height="50" rx="22" fill="#fbf8f1" stroke="#3a2e26" stroke-width="6"/><path d="M60 -190 q40 10 86 0" stroke="#e6dccb" stroke-width="4" fill="none"/>
+<rect x="${len-170}" y="-182" width="136" height="44" rx="10" fill="#2f8a6a" stroke="#3a2e26" stroke-width="5"/><path d="M${len-170} -160 H${len-34}" stroke="#d8402c" stroke-width="7"/>${[0,1,2,3].map(i=>`<path d="M${len-150+i*32} -172 l8 -6 l8 6 l-8 6Z" fill="#ffc93c" stroke="#3a2e26" stroke-width="2"/>`).join('')}
+<rect x="10" y="-68" width="18" height="68" fill="#5a3a28" stroke="#3a2e26" stroke-width="5"/><rect x="${len-42}" y="-68" width="18" height="68" fill="#5a3a28" stroke="#3a2e26" stroke-width="5"/>
 </g>`;
+// সোফা (বসার ঘর): x = বাঁ কিনারা, y = পায়ার নিচ, w = চওড়া (ডিফল্ট ৭৬০)। সবুজাভ নীল, সোজা রেখা,
+// সরষে আর ইটরঙা দুটো কুশন। মাপ ~w×৩৮০।
+const sofa=(x,y,w=760)=>`<g transform="translate(${x} ${y})">
+<rect x="40" y="-380" width="${w-80}" height="200" rx="26" fill="#2c6e8f" stroke="#3a2e26" stroke-width="7"/>
+<path d="M${w/2} -370 V-190" stroke="#245c78" stroke-width="5"/>
+<rect x="50" y="-200" width="${w-100}" height="96" rx="16" fill="#3585a8" stroke="#3a2e26" stroke-width="7"/><path d="M${w/2} -196 V-108" stroke="#2c6e8f" stroke-width="5"/>
+<rect x="0" y="-270" width="80" height="230" rx="28" fill="#2c6e8f" stroke="#3a2e26" stroke-width="7"/><rect x="${w-80}" y="-270" width="80" height="230" rx="28" fill="#2c6e8f" stroke="#3a2e26" stroke-width="7"/>
+<rect x="60" y="-110" width="${w-120}" height="70" fill="#245c78" stroke="#3a2e26" stroke-width="7"/>
+<rect x="96" y="-300" width="120" height="104" rx="22" fill="#f0c23b" stroke="#3a2e26" stroke-width="6" transform="rotate(-8 156 -248)"/><path d="M120 -250 h72" stroke="#d99a1e" stroke-width="5" transform="rotate(-8 156 -248)"/>
+<rect x="${w-216}" y="-300" width="120" height="104" rx="22" fill="#d8402c" stroke="#3a2e26" stroke-width="6" transform="rotate(8 ${w-156} -248)"/>${[0,1,2].map(i=>`<circle cx="${w-186+i*30}" cy="-248" r="7" fill="#ffc93c" stroke="#3a2e26" stroke-width="2" transform="rotate(8 ${w-156} -248)"/>`).join('')}
+<rect x="80" y="-40" width="22" height="40" fill="#5a3a28" stroke="#3a2e26" stroke-width="5"/><rect x="${w-102}" y="-40" width="22" height="40" fill="#5a3a28" stroke="#3a2e26" stroke-width="5"/>
+</g>`;
+// সোফার হাতলে ফেলে রাখা শুভর শার্ট (জলপাই-সবুজ, শুভর রঙে): x,y = হাতলের মাথা। পকেট সামনে।
+const shirtDraped=(x,y)=>`<g transform="translate(${x} ${y})">
+<path d="M-40 -4 Q-62 20 -78 110 Q-82 130 -64 134 L-52 132 Q-46 70 -30 30Z" fill="#62722f" stroke="#3a2e26" stroke-width="5" stroke-linejoin="round"/><rect x="-74" y="124" width="26" height="16" rx="3" fill="#6e7f3e" stroke="#3a2e26" stroke-width="4"/>
+<path d="M-44 -8 Q0 -20 44 -8 L52 150 Q0 162 -52 150Z" fill="#6e7f3e" stroke="#3a2e26" stroke-width="6" stroke-linejoin="round"/>
+<path d="M-22 -14 L0 18 L22 -14" fill="#7d8e48" stroke="#3a2e26" stroke-width="5" stroke-linejoin="round"/>
+<path d="M0 18 V152" stroke="#58672f" stroke-width="5"/>${[40,72,104,134].map(v=>`<circle cx="0" cy="${v}" r="5" fill="#f4efe4" stroke="#3a2e26" stroke-width="2"/>`).join('')}
+<rect x="-38" y="42" width="26" height="26" rx="3" fill="#7d8e48" stroke="#3a2e26" stroke-width="4"/>
+</g>`;
+// লাল পাতার একই গাছ (বেতের ঝুড়িতে)
+const plantBasketRed=(x,y)=>plantBasket(x,y,'red');
