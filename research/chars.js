@@ -50,9 +50,24 @@ function sleeveOn(p0,p1,p2,t,w,col,cuff){
 }
 
 // ---------- MEGHLA ----------
-function meghla(expr='neutral', outfit='daily'){
+// মেঘলার ডান হাতের ভঙ্গি (ডান কাঁধের সেলাই (182,184) থেকে শুরু, কনুই বেঁকে): hold = কাপ, chin = মুখে হাত (ভাবনা), hip = কোমরে হাত
+const ARM_POSES={
+  hold:{e:[212,246],h:[250,232]},
+  chin:{e:[228,224],h:[190,164]},
+  hip:{e:[228,246],h:[198,294]}
+};
+function holdArm(blouse,cuff,skin,pose){
+  const P=ARM_POSES[pose]||ARM_POSES.hold, e=P.e, h=P.h;
+  return {
+    skin:`<path d="M182 184 Q${(182+e[0])/2+4} ${(184+e[1])/2-8} ${e[0]} ${e[1]} L${h[0]} ${h[1]}" stroke="${skin}" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
+    sleeve:sleeveOn([182,184],[(182+e[0])/2,(184+e[1])/2-8],e,.28,22,blouse,cuff),
+    hand:`<circle cx="${h[0]+2}" cy="${h[1]-2}" r="9" fill="${skin}"/>`
+  };
+}
+function meghla(expr='neutral', outfit='daily', pose=''){
   if(outfit==='young') return meghlaYoung(expr);
   const c=P.meghla, k=P.ink, bridal=outfit==='bridal';
+  const hold = !!ARM_POSES[pose]; const HOLD = hold ? holdArm(c.blouse,bridal?'#e2b43c':c.border,c.skin,pose) : null;
   const sari = bridal?'#b51f32':c.sari, sariSh = bridal?'#8f1726':c.sariSh, bd = bridal?'#e2b43c':c.border;
   return `<g>
   <!-- braid behind -->
@@ -74,16 +89,16 @@ function meghla(expr='neutral', outfit='daily'){
   ${bridal?`<path d="M100 120 Q144 60 188 120 L206 300 L190 300 Q180 170 144 150 Q108 170 98 300 L82 300Z" fill="${sari}" opacity=".92"/><path d="M100 122 Q144 66 188 122" stroke="${bd}" stroke-width="5" fill="none"/>`:''}
   <!-- arms -->
   <path d="M106 184 Q82 240 92 300" stroke="${c.skin}" stroke-width="15" fill="none" stroke-linecap="round"/>
-  <path d="M182 184 Q206 240 196 300" stroke="${c.skin}" stroke-width="15" fill="none" stroke-linecap="round"/>
+  ${hold?HOLD.skin:'<path d="M182 184 Q206 240 196 300" stroke="${c.skin}" stroke-width="15" fill="none" stroke-linecap="round"/>'}
   <!-- blouse cap sleeves, on top of the arms -->
   ${sleeveOn([106,184],[82,240],[92,300],.28,22,bridal?'#8f1726':c.blouse,bd)}
-  ${sleeveOn([182,184],[206,240],[196,300],.28,22,bridal?'#8f1726':c.blouse,bd)}
+  ${hold?HOLD.sleeve:sleeveOn([182,184],[206,240],[196,300],.28,22,bridal?'#8f1726':c.blouse,bd)}
   <!-- pallu drapes OVER the left shoulder sleeve -->
   <defs><clipPath id="palluShoulder"><rect x="60" y="150" width="100" height="74"/></clipPath></defs><g clip-path="url(#palluShoulder)"><path d="M106 178 L132 172 L196 300 L186 420 L150 300Z" fill="${sari}"/><path d="M106 178 L120 175 L190 312 L180 318Z" fill="${bd}"/></g>
-  <circle cx="92" cy="306" r="9" fill="${c.skin}"/><circle cx="196" cy="306" r="9" fill="${c.skin}"/>
+  <circle cx="92" cy="306" r="9" fill="${c.skin}"/>${hold?HOLD.hand:'<circle cx="196" cy="306" r="9" fill="${c.skin}"/>'}
   <!-- glass bangles -->
   <rect x="83" y="281" width="18" height="2.6" rx="1.3" fill="#7b1e3e"/><rect x="83" y="284.5" width="18" height="2.6" rx="1.3" fill="#e2b43c"/><rect x="83" y="288" width="18" height="2.6" rx="1.3" fill="#3f7f6a"/><rect x="83" y="291.5" width="18" height="2.6" rx="1.3" fill="#7b1e3e"/>
-  <rect x="187" y="281" width="18" height="2.6" rx="1.3" fill="#7b1e3e"/><rect x="187" y="284.5" width="18" height="2.6" rx="1.3" fill="#e2b43c"/><rect x="187" y="288" width="18" height="2.6" rx="1.3" fill="#3f7f6a"/><rect x="187" y="291.5" width="18" height="2.6" rx="1.3" fill="#7b1e3e"/>
+  ${hold?'':`<rect x="187" y="281" width="18" height="2.6" rx="1.3" fill="#7b1e3e"/><rect x="187" y="284.5" width="18" height="2.6" rx="1.3" fill="#e2b43c"/><rect x="187" y="288" width="18" height="2.6" rx="1.3" fill="#3f7f6a"/><rect x="187" y="291.5" width="18" height="2.6" rx="1.3" fill="#7b1e3e"/>`}
   <!-- neck + head -->
   <path d="M134 138 h20 v34 h-20Z" fill="${c.skinSh}"/>
   ${bridal?`<!-- bridal jewellery: choker + long necklace with pendant -->

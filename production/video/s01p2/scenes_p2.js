@@ -5,8 +5,8 @@ const pillStrip=(cx,cy,s=1)=>{const w=520,h=300;let pk='';for(let r=0;r<2;r++)fo
  return `<g transform="translate(${cx} ${cy}) scale(${s})"><rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="24" fill="#2f7fb0" stroke="#1f1713" stroke-width="6"/>${pk}<text x="0" y="${h/2-34}" font-size="30" text-anchor="middle" fill="#fff3d6" font-weight="700">প্রেশারের ওষুধ</text></g>`;};
 const briefcase=(x,y)=>`<g transform="translate(${x} ${y})"><path d="M-70 0 v-34 q0 -22 22 -22 h96 q22 0 22 22 v34" fill="none" stroke="#3a2e26" stroke-width="12"/><rect x="-100" y="0" width="200" height="110" rx="10" fill="#6a4630" stroke="#3a2e26" stroke-width="6"/><rect x="-100" y="36" width="200" height="8" fill="#4a3020"/><rect x="-16" y="28" width="32" height="24" rx="4" fill="#c9962e" stroke="#3a2e26" stroke-width="4"/></g>`;
 const bust=(cx,cy,r,fn,ring)=>{const id='bu'+cx+'_'+cy;return `<clipPath id="${id}"><circle cx="${cx}" cy="${cy}" r="${r}"/></clipPath><circle cx="${cx}" cy="${cy}" r="${r}" fill="#f1e4cf"/><g clip-path="url(#${id})"><!--CH--><g transform="translate(${cx} ${cy+10*r/150}) scale(${1.95*r/150}) translate(-136 -104)">${fn()}</g><!--/CH--></g><circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${ring||'#fff3d6'}" stroke-width="9"/>`;};
-const holdCupArm=()=>`<path d="M202 206 Q232 236 252 262" stroke="#7b1e3e" stroke-width="27" fill="none" stroke-linecap="round"/><path d="M252 262 L266 246" stroke="#dba27c" stroke-width="22" stroke-linecap="round"/><circle cx="268" cy="240" r="12" fill="#dba27c"/>${teaCup(270,222,0.62)}`;
-const teaScene=(st)=>`${roomDay()}${jarShelf(170,640)}${shadow(330,1740,290)}${at(`<g clip-path="url(#noarmmeghla)">${C('meghla',st.k?'smile':'neutral',st)}</g>`+holdCupArm(),330,1740,1.95)}${shadow(790,1740,290)}${at(C('rashed','neutral',st),790,1740,1.95,true)}`;
+const holdCupArm=()=>`${teaCup(266,214,0.62)}`;
+const teaScene=(st)=>`${roomDay()}${jarShelf(170,640)}${shadow(330,1740,290)}${at(C('meghla',st.k?'smile':'neutral',Object.assign({},st,{pose:'hold'}))+holdCupArm(),330,1740,1.95)}${shadow(790,1740,290)}${at(C('rashed','neutral',st),790,1740,1.95,true)}`;
 Object.assign(SHOTS,{
  hookRoom:st=>`${roomDay()}${sofa(248,1300)}${weddingPhoto(300,500,.78)}${rug(600,1690)}
   ${shadow(330,1740,290)}${at(C('meghla',st.k?'sad':'neutral',st),330,1740,1.95)}${knightAt(330-145*1.95+92*1.95,1740-506*1.95+300*1.95,.62)}
@@ -23,14 +23,14 @@ Object.assign(SHOTS,{
   +card(540,1330,()=>C('meghla','sad',{talk:null,blink:false}),st.k>=5,'মেঘলা','#e53935')
   +(st.k>=5?`<text x="700" y="1200" font-size="150" font-weight="900" fill="#ffc93c" stroke="#1f1713" stroke-width="8" paint-order="stroke">?</text>`:'');},
  windowAlone:st=>`${roomDay()}${floorVase(900,1300)}${shadow(420,1740,290)}${at(C('meghla','sad',st),420,1740,1.95)}`,
- fearThink:st=>`${roomLight('think')}${floorVase(880,1300)}${shadow(420,1740,300)}${at(C('meghla',st.k?'neutral':'sad',st),420,1740,2.1)}
+ fearThink:st=>`${roomLight('think')}${floorVase(880,1300)}${shadow(420,1740,300)}${at(C('meghla',st.k?'neutral':'sad',Object.assign({},st,{pose:'chin'})),420,1740,2.1)}
   <rect x="640" y="1120" width="360" height="26" fill="#5a3a28"/><rect x="664" y="1146" width="16" height="120" fill="#5a3a28"/><rect x="960" y="1146" width="16" height="120" fill="#5a3a28"/>${chessBoard(660,1000,300,120)}`,
- bagNight:st=>`${roomNight(true)}${lampGlow(540,1000)}${briefcase(620,1186)}${shadow(420,1740,300)}${at(C('meghla',st.k?'surprised':'sad',st),420,1740,2.15)}`,
+ bagNight:st=>`${roomNight(true)}${lampGlow(540,1000)}${briefcase(620,1186)}${shadow(420,1740,300)}${at(C('meghla',st.k?'surprised':'sad',Object.assign({},st,{pose:'hip'})),420,1740,2.15)}`,
  pillClose:st=>`${roomNight(true)}${lampGlow(540,1000)}${pillStrip(400,760,1.5)}`,
  maCall:st=>`${roomLight('phone')}${shadow(540,2000,360)}${at(phoneChar('meghla',st.talk==='meghla'?'neutral':'sad',st,'ma'),540,2060,3.3)}`,
  nightAwake:st=>SHOTS.meghlaNight(st),
  auntyCall:st=>`${roomLight('phone')}${shadow(540,2000,360)}${at(phoneChar('meghla',st.k?'surprised':'neutral',st,'aunty'),540,2060,3.3)}`,
- cliff:st=>`${roomLight('think')}${floorVase(960,1300)}${shadow(600,1740,330)}${at(C('meghla','sad',st),600,1740,2.1)}
+ cliff:st=>`${roomLight('think')}${floorVase(960,1300)}${shadow(600,1740,330)}${at(C('meghla','sad',Object.assign({},st,{pose:'chin'})),600,1740,2.1)}
   <text x="820" y="640" font-size="330" text-anchor="middle" fill="#ffc93c" font-weight="900" stroke="#0a1218" stroke-width="18" paint-order="stroke">?</text>`,
  card:st=>`<rect width="1080" height="1920" fill="#1c1a24"/><circle cx="540" cy="900" r="760" fill="#2a2636" opacity=".6"/>
   <text x="540" y="350" font-size="112" text-anchor="middle" fill="#fff3d6" font-weight="900">কী হলো?</text>

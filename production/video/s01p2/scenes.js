@@ -3,8 +3,8 @@ let _mo=false,_bl=false;
 const _mouth=mouth,_eyes=eyes;
 window.mouth=function(x,y,expr,lip){ if(_mo) return `<ellipse cx="${x}" cy="${y+3}" rx="6.5" ry="7" fill="${lip}"/><ellipse cx="${x}" cy="${y+6}" rx="4" ry="2.6" fill="#7a2a2a" opacity=".7"/>`; return _mouth(x,y,expr,lip)};
 window.eyes=function(x1,x2,y,expr,ink){ return _eyes(x1,x2,y,_bl?'closed':expr,ink)};
-const GEN={meghla:e=>meghla(e),shuvo:e=>shuvo(e),baba:e=>baba(e),ma:e=>ma(e),girl:e=>girl(e),boy:e=>boy(e),rashed:e=>CAST.colleague(e),aunty:e=>CAST.aunty(e)};
-function C(name,expr,st){ _mo=(st.talk===name); _bl=!!st.blink; const s=GEN[name](expr); _mo=false;_bl=false;
+const GEN={meghla:(e,st)=>meghla(e,'daily',st&&st.pose),shuvo:e=>shuvo(e),baba:e=>baba(e),ma:e=>ma(e),girl:e=>girl(e),boy:e=>boy(e),rashed:e=>CAST.colleague(e),aunty:e=>CAST.aunty(e)};
+function C(name,expr,st){ _mo=(st.talk===name); _bl=!!st.blink; const s=GEN[name](expr,st); _mo=false;_bl=false;
   // hc='out': মাথার অংশ (ঘাড়ের ওপরে, y<186) বাদ, মাথা আলাদা ছবিতে নড়ে (gen2.py)। hc নেই: পুরো চরিত্র।
   if(st.hc==='out') return `<defs><clipPath id="hcut"><rect x="-300" y="186" width="700" height="1400"/></clipPath></defs><g clip-path="url(#hcut)">${s}</g>`;
   return s; }
