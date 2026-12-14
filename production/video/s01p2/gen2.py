@@ -1,3 +1,4 @@
+import os
 import sys,json,subprocess,numpy as np
 from PIL import Image
 import spec2  # applies new cams to plan.S
@@ -65,7 +66,13 @@ def _headinfo(base):
     d=np.abs(B.astype(np.int16)-A.astype(np.int16)).sum(axis=2)>6
     d=_ndi.binary_dilation(d,iterations=2)
     rgba=np.dstack([B,(d*255).astype(np.uint8)])
-    _HC[base]=(A,B,rgba)
+    fm=None
+    cp=base.replace('.png','__C.png')
+    if os.path.exists(cp):
+        Cc=np.asarray(Image.open(cp).convert('RGB')).astype(np.int16)
+        fm=((Cc[:,:,0]-Cc[:,:,1])>90)&((Cc[:,:,2]-Cc[:,:,1])>90)
+        fm=_ndi.binary_dilation(fm,iterations=1)
+    _HC[base]=(A,B,rgba,fm)
     if len(_HC)>8: _HC.popitem(last=False)
     return _HC[base]
 def _talk_env(name,t):
@@ -78,7 +85,7 @@ def _head_angle(name,t):
     return a*math.sin(2*math.pi*t/3.0+{'meghla':0.0,'shuvo':1.7,'rashed':2.2,'ma':4.4}.get(name,0.0))
 def _compose(si,t,st):
     s=S[si]; base=key(si,st)
-    A,B,rgba=_headinfo(base)
+    A,B,rgba,fm=_headinfo(base)
     heads=HEADS.get(s['n'])
     if not heads: return B.astype(np.float32)
     out=A.astype(np.float32)
@@ -86,12 +93,15 @@ def _compose(si,t,st):
     for name,x,feet,sc,flip in heads:
         ang=_head_angle(name,t)
         px=(x+sc if flip else x-sc)*k; py=(feet-320*sc)*k
-        x0=int(round(px-300)); y0=int(round(py-420)); x1=x0+600; y1=y0+440
+        # বাক্স স্কেল ধরে: মাথার ওপর পর্যন্ত পুরোটা (আগে ৩.৩ স্কেলে মাথার ওপরটা কেটে যেত)
+        hw=int(130*sc*k); up=int(200*sc*k); dn=int(40*sc*k)
+        x0=int(round(px-hw)); y0=int(round(py-up)); x1=int(round(px+hw)); y1=int(round(py+dn))
         x0=max(0,x0); y0=max(0,y0); x1=min(out.shape[1],x1); y1=min(out.shape[0],y1)
         crop=Image.fromarray(rgba[y0:y1,x0:x1],'RGBA')
         r=crop.rotate(-ang,center=(px-x0,py-y0),resample=Image.BICUBIC)
         ra=np.asarray(r).astype(np.float32); al=ra[:,:,3:4]/255.0
         out[y0:y1,x0:x1]=out[y0:y1,x0:x1]*(1-al)+ra[:,:,:3]*al
+    if fm is not None: out[fm]=A[fm]  # ফোন আর তোলা হাত মাথার ওপরে, স্থির
     return out
 def shot_frame(si,t):
     st=state(si,t)

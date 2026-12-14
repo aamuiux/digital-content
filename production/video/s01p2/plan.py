@@ -64,6 +64,7 @@ HEADS={'hookRoom':[('meghla',330,1740,1.95,False),('shuvo',790,1740,1.95,True)],
  'bagNight':[('meghla',420,1740,2.15,False)],'maCall':[('meghla',540,2060,3.3,False)],
  'kitchenMa':[('ma',500,2060,3.3,False)],'nightAwake':[('meghla',560,1740,2.15,False)],
  'auntyCall':[('meghla',540,2060,3.3,False)],'cliff':[('meghla',600,1740,2.1,False)]}
+FRONT={'maCall','auntyCall','kitchenMa','fearThink','cliff'}
 def state(si,t):
     s=S[si];k=kat(s,t);tk=talker(t)
     if tk not in s['ch']:tk=None
@@ -81,7 +82,8 @@ if __name__=='__main__':
     os.makedirs('st',exist_ok=True)
     jobs=[]
     for f,v in need.items():
-        for hc,suf in (('out','__A'),('in','__B')):
+        # FRONT শটে তৃতীয় ছবি __C: ফোন/তোলা হাত ম্যাজেন্টায়, মাথার স্তরের ওপরে রাখার মাস্ক (২০২৬-১২-১৪)
+        for hc,suf in (('out','__A'),('in','__B'))+((('key','__C'),) if v[0] in FRONT else ()):
             jobs.append(dict(file=f.replace('.png',suf+'.png'),shot=v[0],st=dict(k=v[1][0],talk=v[1][1],blink=v[1][2],hc=hc),flash=v[2]))
     json.dump(jobs,open('jobs.json','w'));print(len(jobs),'states;',N,'frames')
     for s in S:print(f"{s['n']:12s} {s['t']:7.2f}-{s['te']:7.2f}")

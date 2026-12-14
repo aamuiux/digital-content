@@ -50,7 +50,7 @@ def proj(t,x,y):
     return (x-l)*z,(y-tp)*z
 # বাবলের অ্যাঙ্কর: (x, পা, স্কেল) — যে চরিত্র কথা বলছে তার মাথার ওপরে
 ANCH={'P2-02':(330,1740,1.95),'P2-03':(790,1740,1.95),'P2-06':(330,1740,1.95),'P2-07':(790,1740,1.95),
- 'P2-09b':(420,1740,2.1),'P2-11':(540,2060,3.3),'P2-12':(500,2060,3.3),'P2-13a':(560,1740,2.15),'P2-15':(540,2060,3.3)}
+ 'P2-09b':(420,1740,2.1),'P2-11':(540,2060,3.3),'P2-12':(500,2060,3.3),'P2-13a':(560,1740,2.15),'P2-15':(768,2060,3.3)}  # কাকিমার বাবল ফোনের দিকে (২০২৬-১২-১৪)
 items=[]
 for l in TL['lines']:
     sp=l['speaker'];ls,le=l['start'],l['end'];dur=le-ls
@@ -65,7 +65,7 @@ for l in TL['lines']:
         items.append(it)
 CHIPS=[('hookRoom','place','শুক্রবার'),('hookRoom','name:peach','মেঘলা'),('teaWide','place','শনিবার বিকেল'),('teaWide','name:grey','রাশেদ'),
 ('bagNight','place','রবিবার রাত'),('bagNight','name:peach','মেঘলা'),('maCall','place','সোমবার সকাল'),('kitchenMa','place','রান্নাঘরে'),('kitchenMa','name:lav','মা'),
-('auntyCall','place','বুধবার দুপুর'),('auntyCall','name:grey','রেখা কাকিমা')]
+('auntyCall','place','বুধবার দুপুর'),('auntyCall','name:aunty','রেখা কাকিমা')]
 chips=[]
 for sh,kind,txt in CHIPS:
     s=[x for x in S if x['n']==sh][0];chips.append(dict(kind=kind,text=txt,start=round(s['t'],3),end=round(min(s['t']+3.0,s['te']),3)))

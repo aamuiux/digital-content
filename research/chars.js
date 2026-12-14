@@ -90,13 +90,13 @@ function meghla(expr='neutral', outfit='daily', pose=''){
   ${bridal?`<path d="M100 120 Q144 60 188 120 L206 300 L190 300 Q180 170 144 150 Q108 170 98 300 L82 300Z" fill="${sari}" opacity=".92"/><path d="M100 122 Q144 66 188 122" stroke="${bd}" stroke-width="5" fill="none"/>`:''}
   <!-- arms -->
   <path d="M106 184 Q82 240 92 300" stroke="${c.skin}" stroke-width="15" fill="none" stroke-linecap="round"/>
-  ${hold?HOLD.skin:'<path d="M182 184 Q206 240 196 300" stroke="${c.skin}" stroke-width="15" fill="none" stroke-linecap="round"/>'}
+  ${hold?HOLD.skin:`<path d="M182 184 Q206 240 196 300" stroke="${c.skin}" stroke-width="15" fill="none" stroke-linecap="round"/>`}
   <!-- blouse cap sleeves, on top of the arms -->
   ${sleeveOn([106,184],[82,240],[92,300],.28,22,bridal?'#8f1726':c.blouse,bd)}
   ${hold?HOLD.sleeve:sleeveOn([182,184],[206,240],[196,300],.28,22,bridal?'#8f1726':c.blouse,bd)}
   <!-- pallu drapes OVER the left shoulder sleeve -->
   <defs><clipPath id="palluShoulder"><rect x="60" y="150" width="100" height="74"/></clipPath></defs><g clip-path="url(#palluShoulder)"><path d="M106 178 L132 172 L196 300 L186 420 L150 300Z" fill="${sari}"/><path d="M106 178 L120 175 L190 312 L180 318Z" fill="${bd}"/></g>
-  <circle cx="92" cy="306" r="9" fill="${c.skin}"/>${hold?HOLD.hand:'<circle cx="196" cy="306" r="9" fill="${c.skin}"/>'}
+  <circle cx="92" cy="306" r="9" fill="${c.skin}"/>${hold?HOLD.hand:`<circle cx="196" cy="306" r="9" fill="${c.skin}"/>`}
   <!-- glass bangles -->
   <rect x="83" y="281" width="18" height="2.6" rx="1.3" fill="#7b1e3e"/><rect x="83" y="284.5" width="18" height="2.6" rx="1.3" fill="#e2b43c"/><rect x="83" y="288" width="18" height="2.6" rx="1.3" fill="#3f7f6a"/><rect x="83" y="291.5" width="18" height="2.6" rx="1.3" fill="#7b1e3e"/>
   ${hold?'':`<rect x="187" y="281" width="18" height="2.6" rx="1.3" fill="#7b1e3e"/><rect x="187" y="284.5" width="18" height="2.6" rx="1.3" fill="#e2b43c"/><rect x="187" y="288" width="18" height="2.6" rx="1.3" fill="#3f7f6a"/><rect x="187" y="291.5" width="18" height="2.6" rx="1.3" fill="#7b1e3e"/>`}
@@ -521,6 +521,8 @@ function headM(o,expr){
 }
 
 // ---- adult man ----
+// পুরুষের ডান হাতের ভঙ্গি ('hold' = কাপ ধরা), দৃশ্য থেকে সেট হয় (২০২৬-১২-১৪)
+var _MANPOSE='';
 function man(o,expr='neutral'){
   const sk=o.skin;
   let legs, torso;
@@ -544,8 +546,8 @@ function man(o,expr='neutral'){
    ? `<path d="M100 176 Q80 236 86 304M190 176 Q210 236 204 304" stroke="${sk}" stroke-width="14" fill="none" stroke-linecap="round"/>
       <path d="M100 166 Q84 172 80 214 L102 222 Q108 196 112 176Z M190 166 Q206 172 210 214 L188 222 Q182 196 178 176Z" fill="${o.top}"/>
       <circle cx="86" cy="312" r="10" fill="${sk}"/><circle cx="204" cy="312" r="10" fill="${sk}"/>`
-   : `<path d="M96 172 Q70 230 80 300" stroke="${sleeveCol}" stroke-width="22" fill="none" stroke-linecap="round"/><path d="M194 172 Q220 230 210 300" stroke="${sleeveCol}" stroke-width="22" fill="none" stroke-linecap="round"/>
-      <circle cx="80" cy="312" r="10" fill="${sk}"/><circle cx="210" cy="312" r="10" fill="${sk}"/>`;
+   : `<path d="M96 172 Q70 230 80 300" stroke="${sleeveCol}" stroke-width="22" fill="none" stroke-linecap="round"/>${_MANPOSE==='hold'?`<path d="M194 172 Q214 206 216 250 L250 238" stroke="${sleeveCol}" stroke-width="22" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`:`<path d="M194 172 Q220 230 210 300" stroke="${sleeveCol}" stroke-width="22" fill="none" stroke-linecap="round"/>`}
+      <circle cx="80" cy="312" r="10" fill="${sk}"/>${_MANPOSE==='hold'?`<circle cx="258" cy="234" r="10" fill="${sk}"/>`:`<circle cx="210" cy="312" r="10" fill="${sk}"/>`}`;
   return `<g>
   ${legs}
   <ellipse cx="124" cy="508" rx="19" ry="7" fill="${o.shoe||'#3b2a22'}"/><ellipse cx="166" cy="508" rx="19" ry="7" fill="${o.shoe||'#3b2a22'}"/>
@@ -553,7 +555,7 @@ function man(o,expr='neutral'){
   ${o.gamchhaShoulder?`<path d="M100 168 Q120 160 130 164 L116 260 L100 256Z" fill="${o.gamchhaShoulder}"/><path d="M102 200 L124 204M100 230 L120 234" stroke="#fbf6ec" stroke-width="3"/>`:''}
   ${o.headphones?`<path d="M118 160 Q145 186 172 160" stroke="#26262c" stroke-width="5" fill="none"/><rect x="108" y="150" width="14" height="18" rx="5" fill="#26262c"/><rect x="168" y="150" width="14" height="18" rx="5" fill="#26262c"/>`:''}
   ${o.bag?`<path d="M190 170 L104 300" stroke="#2a2a2a" stroke-width="4"/><rect x="86" y="290" width="40" height="34" rx="6" fill="${o.bag}"/>`:''}
-  ${o.watch?`<rect x="200" y="302" width="20" height="6" rx="2" fill="#3b3b3b"/><circle cx="210" cy="305" r="1.8" fill="#d9d6d0"/>`:''}
+  ${o.watch&&_MANPOSE!=='hold'?`<rect x="200" y="302" width="20" height="6" rx="2" fill="#3b3b3b"/><circle cx="210" cy="305" r="1.8" fill="#d9d6d0"/>`:''}
   ${o.luggage?`<rect x="196" y="320" width="58" height="76" rx="8" fill="${o.luggage}"/><path d="M212 320 v-14 h26 v14" stroke="#3b2a22" stroke-width="4" fill="none"/><path d="M196 350 h58" stroke="#0003" stroke-width="3"/>`:''}
   ${headM(o,expr)}
   </g>`;
