@@ -66,7 +66,7 @@ const SHOTS={
   ${st.k>=1?`<circle cx="720" cy="610" r="78" fill="none" stroke="#ff3d3d" stroke-width="12"/><path d="M790 560 q80 -60 130 -10" stroke="#ff3d3d" stroke-width="10" fill="none" stroke-linecap="round" opacity=".0"/>`:''}
   ${st.k>=1?`<clipPath id="lp"><circle cx="300" cy="1010" r="150"/></clipPath><circle cx="300" cy="1010" r="150" fill="#5a5a66"/><g clip-path="url(#lp)"><rect x="150" y="860" width="300" height="300" fill="#6e7f3e"/><g transform="translate(-1330 560) scale(7.4)">${knightPath}</g></g><circle cx="300" cy="1010" r="150" fill="none" stroke="#ff3d3d" stroke-width="12"/><path d="M420 920 L650 650" stroke="#ff3d3d" stroke-width="8" stroke-dasharray="4 14" stroke-linecap="round"/>`:''}`,
  bedKnight:st=>`${roomDay()}
-  ${sofa(248,1300)}${shirtDraped(296,1034)}
+  ${alna(334,1300)}${sofa(472,1300,540)}
   ${weddingPhoto(300,500,.78)}${rug(600,1690)}
   ${shadow(600,1700,300)}${at(C('meghla',st.k?'sad':'neutral',st),600,1700,2.0)}
   <g transform="translate(${600-145*2.0+92*2.0} ${1700-506*2.0+300*2.0}) rotate(-6) scale(.62) translate(-180 -340)">${knightPath}</g><circle cx="${600-145*2+92*2}" cy="${1700-506*2+305*2}" r="22" fill="#dba27c"/>`,
@@ -81,7 +81,7 @@ const SHOTS={
   ${st.k>=1?`<circle cx="${540+(205-180)*3.4}" cy="${1000+(62-208)*3.4}" r="120" fill="none" stroke="#ff3d3d" stroke-width="12"/>`:''}`,
  meghlaPhone:st=>`${roomLight('phone')}${shadow(540,2000,360)}${at(phoneChar('meghla',st.talk==='meghla'?'neutral':'sad',st,'baba'),540,2060,3.3)}`,
  babaPhone:st=>`${babaLight()}${shadow(540,2000,360)}${at(phoneChar('baba','neutral',st,'meghla'),540,2060,3.3)}`,
- meghlaThink:st=>`${roomLight('think')}${floorVase(880,1300)}${lampTable(130,940)}
+ meghlaThink:st=>`${roomLight('think')}${floorVase(880,1300)}<g transform="translate(196 1163) scale(.9)">${plantBasketRed(0,0)}</g>${lampTable(130,940)}
   ${shadow(600,1740,330)}${at(C('meghla',st.k?'neutral':'sad',st),600,1740,2.1)}<g transform="translate(${600-145*2.1+92*2.1} ${1740-506*2.1+300*2.1}) rotate(-6) scale(.66) translate(-180 -340)">${knightPath}</g><circle cx="${600-145*2.1+92*2.1}" cy="${1740-506*2.1+305*2.1}" r="23" fill="#dba27c"/>`,
  calendar:st=>{const th=[3,10,17,24];const cells=[];for(let r=0;r<5;r++)for(let c=0;c<7;c++){const d=r*7+c-1;if(d>=1&&d<=30){const x=130+c*120,y=500+r*150;cells.push(`<text x="${x+60}" y="${y+92}" font-size="52" text-anchor="middle" fill="${c===4?'#7b1e3e':'#3a2a22'}" font-weight="${c===4?800:500}">${bn(d)}</text>${c===4&&th.indexOf(d)>=0&&th.indexOf(d)<st.k?`<circle cx="${x+60}" cy="${y+72}" r="54" fill="none" stroke="#e53935" stroke-width="9"/>`:''}`)}}
    return `<rect width="1080" height="1920" fill="#d9c3a0"/><g transform="translate(0 225)"><rect x="60" y="340" width="960" height="940" rx="26" fill="#f6efe1" stroke="#8a5a3c" stroke-width="12"/><rect x="60" y="340" width="960" height="120" rx="26" fill="#b51f32"/><text x="540" y="425" font-size="62" text-anchor="middle" fill="#fff" font-weight="800">অগ্রহায়ণ</text>

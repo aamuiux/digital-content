@@ -88,5 +88,27 @@ const shirtDraped=(x,y)=>`<g transform="translate(${x} ${y})">
 <path d="M0 18 V152" stroke="#58672f" stroke-width="5"/>${[40,72,104,134].map(v=>`<circle cx="0" cy="${v}" r="5" fill="#f4efe4" stroke="#3a2e26" stroke-width="2"/>`).join('')}
 <rect x="-38" y="42" width="26" height="26" rx="3" fill="#7d8e48" stroke="#3a2e26" stroke-width="4"/>
 </g>`;
+// হ্যাঙ্গারে ঝোলানো শুভর শার্ট (জলপাই-সবুজ): x = হ্যাঙ্গারের হুক, y = রডের উচ্চতা। নিচে ~২৮০ লম্বা।
+const shirtHanging=(x,y)=>`<g transform="translate(${x} ${y})">
+<path d="M0 8 V-4 Q0 -18 12 -18 Q24 -18 24 -6" stroke="#5a5a62" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M-60 32 Q-86 38 -98 70 L-106 196 Q-106 206 -96 206 L-78 206 Q-72 124 -58 92Z" fill="#62722f" stroke="#3a2e26" stroke-width="5" stroke-linejoin="round"/><rect x="-106" y="196" width="30" height="18" rx="3" fill="#6e7f3e" stroke="#3a2e26" stroke-width="4"/>
+<path d="M60 32 Q86 38 98 70 L106 196 Q106 206 96 206 L78 206 Q72 124 58 92Z" fill="#62722f" stroke="#3a2e26" stroke-width="5" stroke-linejoin="round"/><rect x="76" y="196" width="30" height="18" rx="3" fill="#6e7f3e" stroke="#3a2e26" stroke-width="4"/>
+<path d="M-64 30 Q0 16 64 30 L72 272 Q0 284 -72 272Z" fill="#6e7f3e" stroke="#3a2e26" stroke-width="6" stroke-linejoin="round"/>
+<path d="M0 6 L-70 32 M0 6 L70 32" stroke="#5a5a62" stroke-width="5" stroke-linecap="round"/>
+<path d="M-24 22 L0 58 L24 22" fill="#7d8e48" stroke="#3a2e26" stroke-width="5" stroke-linejoin="round"/>
+<path d="M0 58 V276" stroke="#58672f" stroke-width="5"/>${[88,130,172,214,252].map(v=>`<circle cx="0" cy="${v}" r="5" fill="#f4efe4" stroke="#3a2e26" stroke-width="2"/>`).join('')}
+<rect x="-50" y="96" width="32" height="32" rx="3" fill="#7d8e48" stroke="#3a2e26" stroke-width="4"/>
+</g>`;
+// কাঠের আলনা: x = মাঝখান, y = মেঝে। ওপরের রডে হ্যাঙ্গারে শুভর শার্ট, নিচের রডে লাল গামছা। উচ্চতা ~৬৩০, চওড়া ~২৩০।
+const alna=(x,y,shirt=true)=>`<g transform="translate(${x} ${y})">
+<rect x="-118" y="-640" width="18" height="640" rx="6" fill="#8a5a36" stroke="#3a2e26" stroke-width="5"/><rect x="100" y="-640" width="18" height="640" rx="6" fill="#8a5a36" stroke="#3a2e26" stroke-width="5"/>
+<circle cx="-109" cy="-646" r="13" fill="#a06a3e" stroke="#3a2e26" stroke-width="4"/><circle cx="109" cy="-646" r="13" fill="#a06a3e" stroke="#3a2e26" stroke-width="4"/>
+<rect x="-150" y="-14" width="82" height="16" rx="6" fill="#7a4a2c" stroke="#3a2e26" stroke-width="5"/><rect x="68" y="-14" width="82" height="16" rx="6" fill="#7a4a2c" stroke="#3a2e26" stroke-width="5"/>
+<rect x="-104" y="-628" width="208" height="14" rx="7" fill="#a06a3e" stroke="#3a2e26" stroke-width="4"/>
+<rect x="-104" y="-300" width="208" height="14" rx="7" fill="#a06a3e" stroke="#3a2e26" stroke-width="4"/>
+<rect x="-104" y="-110" width="208" height="14" rx="7" fill="#a06a3e" stroke="#3a2e26" stroke-width="4"/>
+<path d="M-60 -296 H60 V-150 Q0 -142 -60 -150Z" fill="#d8352f" stroke="#3a2e26" stroke-width="5" stroke-linejoin="round"/>${[-36,-12,12,36].map(v=>`<path d="M${v} -292 V-148" stroke="#f4efe4" stroke-width="4" opacity=".85"/>`).join('')}${[-260,-224,-188].map(v=>`<path d="M-58 ${v} H58" stroke="#f4efe4" stroke-width="4" opacity=".85"/>`).join('')}<path d="M-60 -296 H60" stroke="#3a2e26" stroke-width="5"/>
+${shirt?shirtHanging(0,-622):''}
+</g>`;
 // লাল পাতার একই গাছ (বেতের ঝুড়িতে)
 const plantBasketRed=(x,y)=>plantBasket(x,y,'red');
