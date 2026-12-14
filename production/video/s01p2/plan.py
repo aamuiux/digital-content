@@ -56,12 +56,22 @@ def shot_at(t):
     for i,s in enumerate(S):
         if s['t']<=t<s['te']:return i
     return len(S)-1
+PH={'meghla':0.0,'shuvo':1.7,'baba':3.1,'ma':4.4,'rashed':2.2,'aunty':5.0}
+def nodlvl(name,t,tk):
+    # মাথার হালকা নড়া (ইন্টারঅ্যাক্টিভ, দর্শকের সঙ্গে কথা বলার ভাব): কথকের সময় একটু বেশি। স্তর = ধাপ ০.৫°, সীমা ±৩
+    if tk==name: a,w=1.5,2*np.pi/2.4
+    else: a,w=0.8,2*np.pi/4.1
+    v=a*np.sin(w*t+PH.get(name,0.0))
+    return int(np.clip(round(v/0.5),-3,3))
 def state(si,t):
     s=S[si];k=kat(s,t);tk=talker(t)
     if tk not in s['ch']:tk=None
     bl=bool(bool(s['ch']) and tk is None and blink(t,si))
-    return (k,tk,bl)
-def key(si,st):return f"st/{S[si]['n']}__k{st[0]}_{st[1] or 'x'}_{int(st[2])}.png"
+    nods=tuple((c,nodlvl(c,t,tk)) for c in s['ch'])
+    return (k,tk,bl,nods)
+def key(si,st):
+    nd=''.join(f"_{c}{v}" for c,v in st[3])
+    return f"st/{S[si]['n']}__k{st[0]}_{st[1] or 'x'}_{int(st[2])}{nd}.png"
 if __name__=='__main__':
     N=int(TL['total']*FPS);need={}
     for f in range(N):
@@ -70,6 +80,6 @@ if __name__=='__main__':
             st=state(si,t)
             need[key(si,st)]=(S[si]['n'],st,S[si]['flash'])
     os.makedirs('st',exist_ok=True)
-    jobs=[dict(file=f,shot=v[0],st=dict(k=v[1][0],talk=v[1][1],blink=v[1][2]),flash=v[2]) for f,v in need.items()]
+    jobs=[dict(file=f,shot=v[0],st=dict(k=v[1][0],talk=v[1][1],blink=v[1][2],nods=dict(v[1][3])),flash=v[2]) for f,v in need.items()]
     json.dump(jobs,open('jobs.json','w'));print(len(jobs),'states;',N,'frames')
     for s in S:print(f"{s['n']:12s} {s['t']:7.2f}-{s['te']:7.2f}")
