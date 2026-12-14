@@ -51,6 +51,57 @@ def laugh(img,t):
     im=_inset.resize((int(_inset.width*sc),int(_inset.height*sc)),Image.LANCZOS).rotate(rot,expand=True,resample=Image.BICUBIC)
     a=np.asarray(im).astype(np.float32);h,w=a.shape[:2];cx,cy=185,1290;x0=int(cx-w/2);y0=int(cy-h/2)
     al=a[:,:,3:4]/255.0*fade;out=img.copy();out[y0:y0+h,x0:x0+w]=img[y0:y0+h,x0:x0+w]*(1-al)+a[:,:,:3]*al;return out
+# ---- মাথার মসৃণ নড়া: মাথা আলাদা স্তর, প্রতি ফ্রেমে ধারাবাহিক কোণে ঘোরে (ধাপ নেই) ----
+from plan import HEADS, talker, state, key
+from collections import OrderedDict
+from scipy import ndimage as _ndi
+_HC=OrderedDict()
+def _headinfo(base):
+    # A = মাথা বাদ দেওয়া ছবি, মাথার স্তর = B আর A-র পার্থক্যের জায়গা (শুধু মাথা)
+    if base in _HC:
+        _HC.move_to_end(base); return _HC[base]
+    A=np.asarray(Image.open(base.replace('.png','__A.png')).convert('RGB'))
+    B=np.asarray(Image.open(base.replace('.png','__B.png')).convert('RGB'))
+    d=np.abs(B.astype(np.int16)-A.astype(np.int16)).sum(axis=2)>6
+    d=_ndi.binary_dilation(d,iterations=2)
+    rgba=np.dstack([B,(d*255).astype(np.uint8)])
+    _HC[base]=(A,B,rgba)
+    if len(_HC)>8: _HC.popitem(last=False)
+    return _HC[base]
+def _talk_env(name,t):
+    # কথক হলে ১, আশেপাশের ০.১৫ সেকেন্ড মিলিয়ে মসৃণ (হঠাৎ লাফ নেই)
+    v=0.0
+    for dt in (-0.15,-0.05,0.05,0.15): v+= 1.0 if talker(t+dt)==name else 0.0
+    return v/4.0
+def _head_angle(name,t):
+    a=0.9+0.9*_talk_env(name,t)
+    return a*math.sin(2*math.pi*t/3.0+{'meghla':0.0,'shuvo':1.7,'rashed':2.2,'ma':4.4}.get(name,0.0))
+def _compose(si,t,st):
+    s=S[si]; base=key(si,st)
+    A,B,rgba=_headinfo(base)
+    heads=HEADS.get(s['n'])
+    if not heads: return B.astype(np.float32)
+    out=A.astype(np.float32)
+    k=1.2  # পিএনজি রেজোলিউশন ১.২ গুণ
+    for name,x,feet,sc,flip in heads:
+        ang=_head_angle(name,t)
+        px=(x+sc if flip else x-sc)*k; py=(feet-320*sc)*k
+        x0=int(round(px-300)); y0=int(round(py-420)); x1=x0+600; y1=y0+440
+        x0=max(0,x0); y0=max(0,y0); x1=min(out.shape[1],x1); y1=min(out.shape[0],y1)
+        crop=Image.fromarray(rgba[y0:y1,x0:x1],'RGBA')
+        r=crop.rotate(-ang,center=(px-x0,py-y0),resample=Image.BICUBIC)
+        ra=np.asarray(r).astype(np.float32); al=ra[:,:,3:4]/255.0
+        out[y0:y1,x0:x1]=out[y0:y1,x0:x1]*(1-al)+ra[:,:,:3]*al
+    return out
+def shot_frame(si,t):
+    st=state(si,t)
+    im=Image.fromarray(np.clip(_compose(si,t,st),0,255).astype(np.uint8))
+    z0,z1,x0,y0,x1,y1=S[si]['cam'];s_=S[si];u=ease((t-s_['t'])/max(0.01,s_['te']-s_['t']))
+    z=z0+(z1-z0)*u;px=x0+(x1-x0)*u;py=y0+(y1-y0)*u
+    iw,ih=im.size;sc=iw/W
+    w=iw/z;h=ih/z;cx=iw/2+px*sc;cy=ih/2+py*sc
+    l=min(max(cx-w/2,0),iw-w);tp=min(max(cy-h/2,0),ih-h)
+    return np.asarray(im.resize((W,H),Image.BICUBIC,box=(l,tp,l+w,tp+h))).astype(np.float32)
 def render(f):
     t=f/FPS;si=shot_at(t);s=S[si]
     img=shot_frame(si,t)
