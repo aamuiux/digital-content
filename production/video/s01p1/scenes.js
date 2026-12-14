@@ -88,7 +88,7 @@ const SHOTS={
    ${['রবি','সোম','মঙ্গল','বুধ','বৃহঃ','শুক্র','শনি'].map((n,i)=>`<text x="${190+i*120}" y="${500}" font-size="34" text-anchor="middle" fill="${i===4?'#7b1e3e':'#6a5a4a'}" font-weight="700">${n}</text>`).join('')}<g transform="translate(0 -20)">${cells.join('')}</g>
    <g transform="translate(800 1178) scale(.55)"><rect x="-200" y="-90" width="400" height="180" rx="22" fill="#14121a"/><text x="0" y="40" font-size="110" text-anchor="middle" fill="#ff6a4a" font-family="monospace" font-weight="700">${bn('9:30')}</text></g></g>`;},
  hallShuvo:st=>`${hallNight(630,500,62)}${shadow(540,1740,330)}${at(C('shuvo',st.k?'neutral':'neutral',st),600,1740,2.05)}`,
- meghlaNight:st=>`${roomNight(false)}${bed(310,1300,500,1.3)}${lampGlow(260,900)}${shadow(560,1740,330)}${at(C('meghla',st.k?'surprised':'sad',st),560,1740,2.15)}<g transform="translate(${560-145*2.15+92*2.15} ${1740-506*2.15+300*2.15}) rotate(-6) scale(.66) translate(-180 -340)">${knightPath}</g><circle cx="${560-145*2.15+92*2.15}" cy="${1740-506*2.15+305*2.15}" r="23" fill="#dba27c"/>`,
+ meghlaNight:st=>`${roomNight(false)}${bedFront(330,1300,760)}${lampGlow(260,900)}${shadow(560,1740,330)}${at(C('meghla',st.k?'surprised':'sad',st),560,1740,2.15)}<g transform="translate(${560-145*2.15+92*2.15} ${1740-506*2.15+300*2.15}) rotate(-6) scale(.66) translate(-180 -340)">${knightPath}</g><circle cx="${560-145*2.15+92*2.15}" cy="${1740-506*2.15+305*2.15}" r="23" fill="#dba27c"/>`,
  nightCall:st=>`${roomNight()}${shadow(540,2000,360)}${at(phoneChar('meghla',st.k?'surprised':'neutral',st,'ma'),540,2060,3.3)}`,
  kitchenMa:st=>`${kitchen()}${steam(700,930,3)}${shadow(540,2000,360)}${at(phoneChar('ma','neutral',st,'meghla'),500,2060,3.3)}
   <g transform="translate(800 700)"><path d="M0 40 q40 -60 90 -40 q30 -40 70 0" stroke="#fff" stroke-width="0" fill="none"/></g>`,
@@ -116,7 +116,18 @@ const SHOTS={
   ${shadow(230,1560,230)}${at(C('baba','neutral',st),230,1580,1.6)}${shadow(850,1560,230)}${at(C('shuvo','neutral',st),850,1580,1.6,true)}
   <rect x="130" y="1250" width="820" height="40" fill="#5a3a28"/>${chessBoard(290,1110,500,140)}<g transform="translate(540 1120) scale(.34) translate(-180 -340)">${knightPath}</g>
   <text x="540" y="620" font-size="${st.k?440:380}" text-anchor="middle" fill="#ffc93c" font-weight="900" stroke="#0a1218" stroke-width="22" paint-order="stroke" opacity="${st.k?1:.9}">?</text>`,
- card:st=>`<rect width="1080" height="1920" fill="#14121a"/><text x="540" y="820" font-size="120" text-anchor="middle" fill="#fff3d6" font-weight="900">কী হলো?</text><text x="540" y="990" font-size="84" text-anchor="middle" fill="#fff3d6" font-weight="900">জানতে চোখ রাখুন</text><text x="540" y="1160" font-size="110" text-anchor="middle" fill="#ffc93c" font-weight="900">পর্ব ২</text>`
+ card:st=>`<rect width="1080" height="1920" fill="#1c1a24"/><circle cx="540" cy="900" r="760" fill="#2a2636" opacity=".6"/>
+  <text x="540" y="350" font-size="112" text-anchor="middle" fill="#fff3d6" font-weight="900">কী হলো?</text>
+  <clipPath id="cdP"><rect x="440" y="800" width="580" height="480" rx="34"/></clipPath>
+  <rect x="440" y="800" width="580" height="480" rx="34" fill="#27304f"/>
+  <g clip-path="url(#cdP)"><circle cx="730" cy="940" r="300" fill="#f6d77a" opacity=".16"/>${at(C('baba','smile',st),620,1690,1.8)}${at(C('shuvo','smile',st),860,1700,1.8)}
+  <rect x="440" y="800" width="580" height="480" fill="#0e0c16" opacity=".58"/></g>
+  <rect x="440" y="800" width="580" height="480" rx="34" fill="none" stroke="#fff3d6" stroke-width="8"/>
+  <text x="620" y="905" font-size="120" text-anchor="middle" fill="#ffc93c" font-weight="900" stroke="#1c1a24" stroke-width="6" paint-order="stroke">?</text><text x="860" y="895" font-size="120" text-anchor="middle" fill="#ffc93c" font-weight="900" stroke="#1c1a24" stroke-width="6" paint-order="stroke">?</text>
+  <clipPath id="cdM"><circle cx="300" cy="720" r="240"/></clipPath>
+  <circle cx="300" cy="720" r="240" fill="#e9dcc6"/><g clip-path="url(#cdM)">${at(C('meghla','sad',st),300,1720,2.6)}</g><circle cx="300" cy="720" r="240" fill="none" stroke="#fff3d6" stroke-width="10"/>
+  <text x="620" y="700" font-size="280" text-anchor="middle" fill="#e53935" font-weight="900" stroke="#fff3d6" stroke-width="10" paint-order="stroke" transform="rotate(10 620 600)">?</text>
+  <text x="540" y="1420" font-size="80" text-anchor="middle" fill="#fff3d6" font-weight="900">জানতে চোখ রাখুন</text><text x="540" y="1545" font-size="110" text-anchor="middle" fill="#ffc93c" font-weight="900">পর্ব ২</text>`,
 };
 const DEFS=`<defs><filter id="chf" x="-6%" y="-4%" width="112%" height="108%"><feColorMatrix in="SourceGraphic" type="matrix" values="0.45 0 0 0 0  0 0.45 0 0 0  0 0 0.45 0 0  0 0 0 1 0" result="dk"/><feMorphology in="dk" operator="dilate" radius="3" result="dd"/><feMerge><feMergeNode in="dd"/><feMergeNode in="SourceGraphic"/></feMerge></filter><linearGradient id="bgdark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8aa0a8"/><stop offset="1" stop-color="#5f7882"/></linearGradient>
 <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".5"/></filter>

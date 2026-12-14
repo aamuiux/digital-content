@@ -68,6 +68,19 @@ const bed=(x,y,len=560,sc=1)=>`<g transform="translate(${x} ${y}) scale(${sc})">
 <rect x="${len-170}" y="-182" width="136" height="44" rx="10" fill="#2f8a6a" stroke="#3a2e26" stroke-width="5"/><path d="M${len-170} -160 H${len-34}" stroke="#d8402c" stroke-width="7"/>${[0,1,2,3].map(i=>`<path d="M${len-150+i*32} -172 l8 -6 l8 6 l-8 6Z" fill="#ffc93c" stroke="#3a2e26" stroke-width="2"/>`).join('')}
 <rect x="10" y="-68" width="18" height="68" fill="#5a3a28" stroke="#3a2e26" stroke-width="5"/><rect x="${len-42}" y="-68" width="18" height="68" fill="#5a3a28" stroke="#3a2e26" stroke-width="5"/>
 </g>`;
+// সামনাসামনি দেখা চওড়া খাট (রেফারেন্সের ধাঁচে, ২০২৬-১২-১৪): x = বাঁ কিনারা, y = পায়ার নিচ (মেঝে), w = চওড়া।
+// গোল কোনার উঁচু বাদামি হেডবোর্ড (ভেতরে হালকা প্যানেল), মোটা সাদা তোশকে নীলচে ডোরা, দুটো লম্বা সাদা বালিশ, গাঢ় কাঠের বেস। উচ্চতা ~৪২০।
+const bedFront=(x,y,w=760)=>{const pw=Math.round(w*0.34);return `<g transform="translate(${x} ${y})">
+<path d="M0 -140 V-360 Q0 -420 60 -420 H${w-60} Q${w} -420 ${w} -360 V-140Z" fill="#8a5a3c" stroke="#3a2e26" stroke-width="7"/>
+<rect x="34" y="-388" width="${w-68}" height="250" rx="24" fill="#c4926a" stroke="#6e4630" stroke-width="5"/>
+${[1,2].map(i=>`<path d="M${Math.round(34+(w-68)*i/3)} -386 V-140" stroke="#a87652" stroke-width="5"/>`).join('')}
+<rect x="-8" y="-150" width="${w+16}" height="86" rx="12" fill="#f7f3ea" stroke="#3a2e26" stroke-width="6"/>
+${[-120,-104,-88].map(v=>`<path d="M4 ${v} H${w-4}" stroke="#a9c0d6" stroke-width="5"/>`).join('')}
+<rect x="64" y="-212" width="${pw}" height="72" rx="36" fill="#fbf8f1" stroke="#3a2e26" stroke-width="6"/><path d="M${64+pw*.2} -176 H${64+pw*.8}" stroke="#e6dccb" stroke-width="4"/>
+<rect x="${w-64-pw}" y="-212" width="${pw}" height="72" rx="36" fill="#fbf8f1" stroke="#3a2e26" stroke-width="6"/><path d="M${w-64-pw*.8} -176 H${w-64-pw*.2}" stroke="#e6dccb" stroke-width="4"/>
+<rect x="-4" y="-66" width="${w+8}" height="36" fill="#6e4630" stroke="#3a2e26" stroke-width="6"/>
+<rect x="22" y="-32" width="24" height="32" fill="#5a3a28" stroke="#3a2e26" stroke-width="5"/><rect x="${w-46}" y="-32" width="24" height="32" fill="#5a3a28" stroke="#3a2e26" stroke-width="5"/>
+</g>`;};
 // সোফা (বসার ঘর): x = বাঁ কিনারা, y = পায়ার নিচ, w = চওড়া (ডিফল্ট ৭৬০)। সবুজাভ নীল, সোজা রেখা,
 // সরষে আর ইটরঙা দুটো কুশন। মাপ ~w×৩৮০।
 const sofa=(x,y,w=760)=>`<g transform="translate(${x} ${y})">
