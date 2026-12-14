@@ -58,7 +58,7 @@ ${lf(-70,150,30,T.d)}${lf(70,150,30,T.d)}${lf(-46,200,34,T.m)}${lf(46,196,34,T.m
 // খাট (রেফারেন্সের ধাঁচ: লম্বা, নিচু, মেঝের রেখা বরাবর সোজা)। পাশ থেকে দেখা।
 // x = মাথার দিকের বাঁ কিনারা, y = পায়ার নিচ (মেঝে), len = দৈর্ঘ্য (ডিফল্ট ৫৬০)।
 // মোটা সাদা তোশক, সাদা বালিশ, সরু গাঢ় কাঠের ফ্রেম, মাথার দিক উঁচু; পায়ের দিকে ভাঁজ করা নকশিকাঁথা (রঙের ছোঁয়া)।
-const bed=(x,y,len=560)=>`<g transform="translate(${x} ${y})">
+const bed=(x,y,len=560,sc=1)=>`<g transform="translate(${x} ${y}) scale(${sc})">
 <rect x="0" y="-300" width="26" height="300" rx="5" fill="#5a3a28" stroke="#3a2e26" stroke-width="6"/><rect x="-6" y="-312" width="38" height="16" rx="5" fill="#5a3a28" stroke="#3a2e26" stroke-width="6"/>
 <rect x="${len-24}" y="-170" width="24" height="170" rx="5" fill="#5a3a28" stroke="#3a2e26" stroke-width="6"/>
 <rect x="26" y="-96" width="${len-50}" height="28" fill="#6e4a32" stroke="#3a2e26" stroke-width="6"/>
