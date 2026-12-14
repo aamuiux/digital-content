@@ -14,7 +14,7 @@ const holdCupArm=()=>`${teaCup(266,214,0.62)}`;
 // বসার ঘর (হুক, টিজার, চা): সব শটে একই জিনিস একই জায়গায়: সোফা, বিয়ের ছবি, তার নিচে দেয়ালের ছোট বইয়ের তাক (ছবিতে লাগানো নয়), বাঁয়ে ফুলদানি, কার্পেট (২০২৬-১২-১৪)
 // দিনের শোবার ঘর (রাতের শোবার ঘরের একই খাট আর ল্যাম্প-টেবিল): শেষ ভাবনার শট (২০২৬-১২-১৪)
 const bedLamp=()=>`<g><rect x="60" y="1040" width="240" height="26" fill="#6a4630" stroke="#3a2e26" stroke-width="5"/><rect x="80" y="1066" width="18" height="200" fill="#6a4630"/><rect x="262" y="1066" width="18" height="200" fill="#6a4630"/><rect x="160" y="980" width="40" height="60" fill="#8a6a4a"/><path d="M130 980 h100 l-24 -80 h-52Z" fill="#f0d9a0" stroke="#3a2e26" stroke-width="5"/></g>`;
-const teaRoom=()=>`${roomDay()}${sofa(248,1300)}${weddingPhoto(300,500,.78)}${jarShelf(110,760)}${rug(600,1690)}${floorVase(110,1300)}`;
+const teaRoom=()=>`${roomDay()}${sofa(248,1300)}${weddingPhoto(170,500,.78)}${jarShelf(90,760)}${rug(600,1690)}${floorVase(110,1300)}`;
 // আঁচলের কোণে গিঁট দিয়ে বাঁধা ছোট কাঠের ঘোড়া (ব্যবহারকারী: বড় ঘোড়ায় বাঁধা বোঝা যায় না)
 const KX=330+(204-145)*1.95, KY=1740-(506-326)*1.95;
 const anchalKnight=(x,y)=>`<path d="M${x} ${y} q-4 14 2 26" stroke="#3a2e26" stroke-width="4" fill="none"/><circle cx="${x}" cy="${y}" r="13" fill="#7b1e3e" stroke="#3a2e26" stroke-width="4"/><path d="M${x-4} ${y+8} l-12 16 M${x+4} ${y+8} l10 16" stroke="#7b1e3e" stroke-width="7" stroke-linecap="round"/>${knightAt(x+4,y+118,.32,4)}`;
@@ -28,22 +28,22 @@ Object.assign(SHOTS,{
  teaWide:st=>teaScene(st,st.k?1:0),
  teaTwo:st=>teaScene(st,2),
  fourFaces:st=>{const card=(cx,cy,fn,show,label,ring)=>`<g opacity="${show?1:0}">${bust(cx,cy,150,fn,ring)}<text x="${cx}" y="${cy+204}" font-size="46" text-anchor="middle" fill="#3a2a22" font-weight="700">${label}</text></g>`;
-  return `${roomDay()}${floorVase(900,1300)}`
+  return `${roomDay()}<g transform="translate(200 1560) scale(.72) translate(-200 -1560)">${plantBasketRed(200,1560)}</g>`
   +card(250,600,()=>C('shuvo','smile',{talk:null,blink:false}),st.k>=1,'শুভ')
   +card(830,600,()=>C('ma','smile',{talk:null,blink:false}),st.k>=2,'মা')
   +card(250,1010,()=>C('baba','smile',{talk:null,blink:false}),st.k>=3,'বাবা')
   +card(830,1010,()=>C('rashed','neutral',{talk:null,blink:false}),st.k>=4,'রাশেদ')
   +card(540,1330,()=>C('meghla','sad',{talk:null,blink:false}),st.k>=5,'মেঘলা','#e53935')
-  +(st.k>=5?`<text x="700" y="1200" font-size="150" font-weight="900" fill="#ffc93c" stroke="#1f1713" stroke-width="8" paint-order="stroke">?</text>`:'');},
- windowAlone:st=>`${roomDay()}${floorVase(140,1300)}<g transform="translate(880 1290) scale(.72) translate(-880 -1290)">${plantBasketRed(880,1290)}</g>${shadow(420,1740,290)}${at(C('meghla','sad',st),420,1740,1.95)}`,
- fearThink:st=>`${roomLight('think')}${floorVase(880,1300)}${shadow(420,1740,300)}${at(C('meghla',st.k?'neutral':'sad',Object.assign({},st,{pose:'chin'})),420,1740,2.1)}`,
+  +(st.k>=5?`<text x="780" y="1440" font-size="170" text-anchor="middle" font-weight="900" fill="#e53935" stroke="#fff3d6" stroke-width="10" paint-order="stroke">?</text>`:'');},
+ windowAlone:st=>`${roomDay()}${floorVase(140,1300)}<g transform="translate(760 1290) scale(.72) translate(-760 -1290)">${plantBasketRed(760,1290)}</g>${shadow(420,1740,290)}${at(C('meghla','sad',st),420,1740,1.95)}`,
+ fearThink:st=>`${roomLight('think')}${floorVase(790,1300)}${shadow(420,1740,300)}${at(C('meghla',st.k?'neutral':'sad',Object.assign({},st,{pose:'chin'})),420,1740,2.1)}`,
  bagNight:st=>`${roomNight(true)}${lampGlow(540,1000)}${briefcaseOpen(640,1200)}${shadow(420,1740,300)}${at(C('meghla',st.k?'surprised':'sad',Object.assign({},st,{pose:'bag'})),420,1740,2.15)}${briefcaseFront(640,1200)}`,
  pillClose:st=>`${roomNight(true)}${lampGlow(540,1000)}${pillStrip(540,820,1.3)}`,
  maCall:st=>`${roomLight('phone')}${shadow(540,2000,360)}${at(phoneChar('meghla',st.talk==='meghla'?'neutral':'sad',st,'ma'),540,2060,3.3)}`,
- nightAwake:st=>SHOTS.meghlaNight(st),
+ nightAwake:st=>{const x=560+(204-145)*2.15,y=1740-(506-326)*2.15;return `${roomNight(false)}${bedFront(330,1300,760)}${lampGlow(260,900)}${shadow(560,1740,330)}${at(C('meghla',st.k?'surprised':'sad',st),560,1740,2.15)}${anchalKnight(x,y)}`;},
  auntyCall:st=>`${roomLight('phone')}${shadow(540,2000,360)}${at(phoneChar('meghla',st.k?'surprised':'neutral',st,'aunty'),540,2060,3.3)}`,
  cliff:st=>`${roomDay()}${bedLamp()}${bedFront(330,1300,760)}${shadow(600,1740,330)}${at(C('meghla','sad',Object.assign({},st,{pose:'chin'})),600,1740,2.1)}
-  <text x="190" y="850" font-size="300" text-anchor="middle" fill="#e53935" font-weight="900" stroke="#fff3d6" stroke-width="14" paint-order="stroke">?</text>`,
+  <text x="300" y="900" font-size="260" text-anchor="middle" fill="#e53935" font-weight="900" stroke="#fff3d6" stroke-width="14" paint-order="stroke">?</text>`,
  card:st=>`<rect width="1080" height="1920" fill="#1c1a24"/><circle cx="540" cy="900" r="760" fill="#2a2636" opacity=".6"/>
   <text x="540" y="350" font-size="112" text-anchor="middle" fill="#fff3d6" font-weight="900">কী হলো?</text>
   <clipPath id="cdP2"><rect x="440" y="800" width="580" height="480" rx="34"/></clipPath>
