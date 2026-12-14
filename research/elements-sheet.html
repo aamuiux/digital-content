@@ -1,0 +1,49 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Meghla & Shuvo — Elements Sheet</title>
+<script src="chars.js"></script><script src="elements.js"></script><script src="../production/video/s01p1/scenes.js"></script>
+<style>
+body{margin:0;background:#efe5d2;font-family:Helvetica,Arial,sans-serif;color:#3a2a22;width:1400px}
+h1{margin:34px 0 4px;text-align:center;font-size:34px}h2{margin:30px 40px 10px;font-size:20px;border-bottom:2px solid #d8c9ad;padding-bottom:6px}
+.sub{text-align:center;color:#7a6455;margin:0 60px;line-height:1.5}
+.row{display:flex;gap:18px;padding:0 40px;flex-wrap:wrap}
+.card{background:#fbf6ec;border-radius:16px;padding:12px;box-shadow:0 2px 8px #0001;text-align:center;width:282px}
+.card svg{width:282px;height:250px;background:#f1ead9;border-radius:10px}
+.card b{display:block;font-size:18px;margin-top:6px}.card code{display:block;font-size:13px;color:#2f6f8a;margin-top:2px}
+.card i{display:block;font-size:13px;color:#7a6455;line-height:1.45;font-style:normal;margin-top:4px}
+</style></head><body>
+<h1>মেঘলা ও শুভ — Elements Sheet (জিনিসপত্র)</h1>
+<p class="sub">সব ভিডিওর জিনিসপত্রের একমাত্র সোর্স: <b>research/elements.js</b>। এখানে যেমন দেখা যাচ্ছে, ভিডিওতেও ঠিক তেমন (ব্যাকগ্রাউন্ডের হালকা রঙে, liftBg)। নতুন দৃশ্যে আগে এখান থেকে জিনিস নাও; নতুন জিনিস বানালে elements.js-এ যোগ করে এই শিটে দেখাও।</p>
+<h2>১. দেয়ালের জিনিস (দেয়ালের উঁচুতে টানাবে, মাথার অনেক ওপরে)</h2><div class="row" id="wall"></div>
+<h2>২. আসবাব</h2><div class="row" id="furn"></div>
+<h2>৩. রঙিন সাজের জিনিস (ফাঁকা বা ম্যাড়মেড়ে দৃশ্যে অন্তত একটা)</h2><div class="row" id="deco"></div>
+<h2>৪. ছোট জিনিস ও মোটিফ</h2><div class="row" id="small"></div>
+<script>
+const NS='http://www.w3.org/2000/svg';
+const L=[
+ ['wall',()=>weddingPhoto(300,500,.78),'বিয়ের ছবি','weddingPhoto(cx,cy,sc)','বেনারসিতে মেঘলা, টোপরে শুভ, ফুলের মালা। শোবার ঘর, খাটের ওপরের দেয়ালে।'],
+ ['wall',()=>artFrame(),'ফ্রেমে বাঁধানো ছবি','artFrame()','সূর্য আর নীল চৌকো। বাবার ঘর।'],
+ ['wall',()=>wallPlate(300,620,100),'দেয়ালের প্লেট','wallPlate(x,y,r)','কমলা-হলুদ-সবুজাভ নীল গোল চাকতি। মেঘলার ঘর (ভাবনার শট)।'],
+ ['wall',()=>wallClock(630,500,62),'দেয়ালঘড়ি','wallClock(cx,cy,cr)','গোল সাদা ঘড়ি। বারান্দা (শুভ, ডালের দৃশ্য), একই উঁচু জায়গায়।'],
+ ['wall',()=>jarShelf(170,640),'আচারের বয়ামের তাক','jarShelf(x,y)','চারটে রঙিন বয়াম। মেঘলার ঘর (ফোনের শট)।'],
+ ['wall',()=>bookshelf(),'বইয়ের তাক','bookshelf()','কাঠের তাক, রঙিন বই, খাম। বাবার ঘর।'],
+ ['furn',()=>bed(200,1290),'কাঠের খাট','bed(x,y)','নকশিকাঁথার সবুজ চাদর, লাল পাড়, ফুল-সেলাই বালিশ। শোবার ঘর।'],
+ ['furn',()=>oldTV(),'পুরোনো টিভি','oldTV()','লেসের ঢাকনা। বাবার ঘর (বন্ধ টিভি)।'],
+ ['furn',()=>lampTable(130,940),'ল্যাম্প-টেবিল','lampTable(x,y)','সরু টেবিল, হলুদ শেড। মেঘলার ঘর।'],
+ ['furn',()=>grandClock(110,560),'দাঁড়ানো বড় ঘড়ি','grandClock(x,y)','পেন্ডুলাম ঘড়ি, মেঝেতে দাঁড়ানো। বাবার ঘর (ফোনের শট)।'],
+ ['deco',()=>flowerVase(190,1236),'সবুজাভ নীল ফুলদানি','flowerVase(x,y)','৫টা ফুল। মেঘলার ঘর (ফোনের শট)।'],
+ ['deco',()=>floorVase(880,1300),'নীল লম্বা ফুলদানি','floorVase(x,y)','অল্প ফুল (৩টা)। মেঝেতে। মেঘলার ঘর (ভাবনার শট)।'],
+ ['deco',()=>tablePot(910,900),'লাল টব, সূর্যমুখী','tablePot(x,y)','২টা সূর্যমুখী। টেবিল/আলমারির ওপর। বাবার ঘর (টিভির পাশে, ×১.৩)।'],
+ ['deco',()=>rug(600,1690),'ডোরাকাটা মাদুর','rug(cx,cy)','লাল, হলুদ, সবুজাভ নীল। শোবার ঘরের মেঝে।'],
+ ['deco',()=>plantBasket(110,1170),'বেতের ঝুড়িতে গাছ','plantBasket(x,y)','শোবার ঘরে মানায় না। বারান্দা বা বসার ঘরের জন্য।'],
+ ['small',()=>phone(540,900,0),'মোবাইল ফোন','phone(x,y,rot)','কালো ফোন, আলো-জ্বলা স্ক্রিন।'],
+ ['small',()=>chessBoard(330,1090,420,120),'দাবার বোর্ড','chessBoard(x,y,w,h)','S01-এর বোর্ড।'],
+ ['small',()=>knight(540,900,1),'কাঠের ঘোড়া (দাবা)','knight(cx,cy,s)','S01-এর মূল জিনিস। চরিত্রের মতো, রং বদলায় না। scenes.js-এ।'],
+ ['small',()=>`<rect x="560" y="840" width="160" height="130" fill="#9a6a3e"/>${steam(600,860,3)}`,'ধোঁয়া/ভাপ','steam(x,y,n)','গরম খাবার বা চায়ের ভাপ।'],
+];
+for(const [sec,fn,name,code,desc] of L){
+  const c=document.createElement('div');c.className='card';
+  c.innerHTML=`<svg xmlns="${NS}"><g>${liftBg(fn())}</g></svg><b>${name}</b><code>${code}</code><i>${desc}</i>`;
+  document.getElementById(sec).appendChild(c);
+  const g=c.querySelector('svg g'),b=g.getBBox(),p=Math.max(b.width,b.height)*.08+10;
+  c.querySelector('svg').setAttribute('viewBox',`${b.x-p} ${b.y-p} ${b.width+2*p} ${b.height+2*p}`);
+}
+</script></body></html>
