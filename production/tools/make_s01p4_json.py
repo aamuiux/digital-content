@@ -81,7 +81,7 @@ if __name__ == '__main__':
         print('Dryness নম্বর:', score(rep, final=True, tl_ids=[o['id'] for o in out]))
         sys.exit()
     d = dict(series="S01", episode=4, title="বৃহস্পতিবারের দাবা — শেষ পর্ব (মেঘলার কাঁটা) · ভয়েসওভার স্ক্রিপ্ট",
-             note="One line = one ElevenLabs generation (eleven_v4, generations_count 1). Paste tags+text. Text is verbatim from the approved story file (after the approved Dryness proposals: hook P4-01/01b, P4-06b, P4-11b). est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: script awaiting user approval.",
+             note="One line = one ElevenLabs generation (eleven_v4, generations_count 1). Paste tags+text. Text is verbatim from the approved story file (after the approved Dryness proposals: hook P4-01/01b, P4-06b, P4-11b). est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: approved v2 (2026-12-15); audio pending.",
              lines=out)
     json.dump(d, open(os.path.join(ROOT, 'production/S01P4-script.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     tv = sum(o['est_seconds'] for o in out); tp = sum(o['pause_after'] for o in out)
