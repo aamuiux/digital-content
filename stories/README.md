@@ -16,7 +16,7 @@
 | # | গল্প | পর্ব | স্ট্যাটাস | ফাইল |
 |---|---|---|---|---|
 | S01 | বৃহস্পতিবারের দাবা | ৪ | ✅ অ্যাপ্রুভড (সংস্করণ ২) · 🎬 পর্ব ১ ভিডিও অ্যাপ্রুভড (v12, নড়াচড়াসহ, ২০২৬-১২-১৫) · 🎬 পর্ব ২ ভিডিও অ্যাপ্রুভড (২০২৬-১২-১৫, v7) · ✍️ পর্ব ৩ স্ক্রিপ্ট সংস্করণ ৩ অ্যাপ্রুভড (২০২৬-১২-১৫), অডিও বাকি | [S01-brihoshpotibarer-daba--APPROVED.md](series/S01-brihoshpotibarer-daba--APPROVED.md) |
-| S02 | খুঁত ধরা থালা | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ২) | [S02-khut-dhora-thala--APPROVED.md](series/S02-khut-dhora-thala--APPROVED.md) |
+| S02 | খুঁত ধরা থালা | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ২) · সংস্করণ ৩ প্রস্তাব (কড়া ক্রিটিক) অ্যাপ্রুভের অপেক্ষায় | [S02-khut-dhora-thala--APPROVED.md](series/S02-khut-dhora-thala--APPROVED.md) |
 | S03 | দরজার নিচের ছবি | ৩ | ✍️ রিভিউ চলছে (সংস্করণ ২) | [S03-dorjar-nicher-chobi.md](series/S03-dorjar-nicher-chobi.md) |
 | S04 | অয়নের ফোন রিচার্জ | ৩ | 💡 আইডিয়া | [S04-ayoner-phone-recharge.md](series/S04-ayoner-phone-recharge.md) |
 | S05 | একুশটা দরখাস্ত | ৪ | 💡 আইডিয়া | [S05-ekushta-dorkhasto.md](series/S05-ekushta-dorkhasto.md) |
