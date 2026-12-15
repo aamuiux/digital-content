@@ -68,6 +68,7 @@ function holdArm(blouse,cuff,skin,pose){
 }
 function meghla(expr='neutral', outfit='daily', pose=''){
   if(outfit==='young') return meghlaYoung(expr);
+  if(outfit==='child') return meghlaChild(expr);
   const c=P.meghla, k=P.ink, bridal=outfit==='bridal';
   const hold = !!ARM_POSES[pose]; const HOLD = hold ? holdArm(c.blouse,bridal?'#e2b43c':c.border,c.skin,pose) : null;
   const sari = bridal?'#b51f32':c.sari, sariSh = bridal?'#8f1726':c.sariSh, bd = bridal?'#e2b43c':c.border;
@@ -219,6 +220,60 @@ function meghlaYoung(expr='neutral'){
   <path d="M144 106 q-3 9 0 12" stroke="${c.skinSh}" stroke-width="2.4" fill="none" stroke-linecap="round"/>
   ${blush(112,176,118,expr==='teary'||expr==='sad'?.62:.5)}
   ${mouth(144,130,expr,c.lip)}
+  </g>`;
+}
+// ---------- MEGHLA, CHILD (~5, first school year; S06 flashback) ----------
+// বাচ্চার অনুপাত girl()-এর মাপে (মাথা y≈300, পা y≈506)। মুখ, মাঝখানে সিঁথি, বেণি আর লাল ফিতে বড় মেঘলার মতো, যাতে দর্শক চেনে।
+// স্কুলের পোশাক: সাদা হাফহাতা শার্ট, পিটার-প্যান কলারে লাল ফিতের ছোট বো, নেভি-নীল পিনাফোর, সাদা মোজা, কালো জুতো, পিঠে লাল ব্যাগ।
+// মিমির (girl) আকাশি ফ্রক আর ববকাট থেকে স্পষ্ট আলাদা। নাকফুল, চুড়ি, কানের দুল নেই।
+const MC = { shirt:'#f7f3ea', shirtSh:'#ddd6c6', pina:'#2f4a7a', pinaSh:'#24395f', sock:'#f7f3ea', shoe:'#2a2420', bag:'#c63c36', bagSh:'#9e2c28', ribbon:'#c63c36' };
+function meghlaChild(expr='neutral'){
+  const c=P.meghla, m=MC, k=P.ink;
+  return `<g>
+  <!-- school bag behind (peeks on the right) -->
+  <rect x="160" y="356" width="38" height="66" rx="9" fill="${m.bag}"/><rect x="164" y="388" width="30" height="20" rx="5" fill="${m.bagSh}"/>
+  <!-- braid behind, down the right shoulder, red ribbon -->
+  <path d="M168 312 Q194 330 197 366 Q199 388 200 404" stroke="${c.hair}" stroke-width="13" fill="none" stroke-linecap="round"/>
+  <path d="M181 326 l8 7M190 344 l9 4M192 362 l9 4M193 380 l9 4" stroke="#4a302a" stroke-width="2"/>
+  <!-- legs, socks, shoes -->
+  <rect x="130" y="456" width="13" height="46" fill="${c.skin}"/><rect x="147" y="456" width="13" height="46" fill="${c.skin}"/>
+  <rect x="129" y="478" width="15" height="24" rx="2" fill="${m.sock}"/><rect x="146" y="478" width="15" height="24" rx="2" fill="${m.sock}"/>
+  <path d="M124 507 h24 v-8 q-12 -5 -24 0Z M142 507 h24 v-8 q-12 -5 -24 0Z" fill="${m.shoe}"/>
+  <!-- white shirt (torso) -->
+  <path d="M118 350 Q145 340 172 350 L176 402 L114 402Z" fill="${m.shirt}"/>
+  <!-- navy pinafore: skirt + bib + straps -->
+  <path d="M114 394 L176 394 L196 464 L94 464Z" fill="${m.pina}"/>
+  <path d="M130 398 L122 462M145 398 L145 462M160 398 L168 462" stroke="${m.pinaSh}" stroke-width="3" opacity=".8"/>
+  <path d="M94 464 L196 464 L194 457 L96 457Z" fill="${m.pinaSh}"/>
+  <rect x="129" y="364" width="32" height="34" rx="3" fill="${m.pina}"/>
+  <path d="M123 350 L131 366M167 350 L159 366" stroke="${m.pina}" stroke-width="7" stroke-linecap="round"/>
+  <!-- bag straps over the shoulders -->
+  <path d="M121 352 Q116 372 118 394M169 352 Q174 372 172 394" stroke="${m.bag}" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+  <!-- bare arms, then short puff sleeves on top -->
+  <path d="M112 362 Q104 390 106 420" stroke="${c.skin}" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M178 362 Q186 390 184 420" stroke="${c.skin}" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M124 347 Q104 344 101 364 Q102 375 117 373 Q124 362 128 352Z" fill="${m.shirt}"/>
+  <path d="M166 347 Q186 344 189 364 Q188 375 173 373 Q166 362 162 352Z" fill="${m.shirt}"/>
+  <path d="M102 368 Q110 374 117 371M188 368 Q180 374 173 371" stroke="${m.shirtSh}" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  <circle cx="106" cy="424" r="6.5" fill="${c.skin}"/><circle cx="184" cy="424" r="6.5" fill="${c.skin}"/>
+  <!-- braid tail + red ribbon, outside the arm so it always shows -->
+  <path d="M196 386 Q199 398 200 406" stroke="${c.hair}" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <rect x="192" y="404" width="16" height="7" rx="3" fill="${m.ribbon}"/>
+  <path d="M196 410 l-5 17M200 410 l0 19M204 410 l5 17" stroke="${m.ribbon}" stroke-width="3.4" stroke-linecap="round"/>
+  <!-- neck, peter-pan collar, red ribbon bow -->
+  <path d="M139 330 h12 v22 h-12Z" fill="${c.skinSh}"/>
+  <path d="M124 350 Q135 366 145 354 Q155 366 166 350 Q155 346 145 350 Q135 346 124 350Z" fill="${m.shirt}"/>
+  <path d="M124 350 Q135 366 145 354 Q155 366 166 350" stroke="${m.shirtSh}" stroke-width="1.6" fill="none"/>
+  <path d="M145 356 l-9 -5 v10Z M145 356 l9 -5 v10Z" fill="${m.ribbon}"/><circle cx="145" cy="356" r="2.6" fill="${m.bagSh}"/>
+  <!-- head (same face as adult Meghla, child proportions) -->
+  <ellipse cx="145" cy="300" rx="37" ry="39" fill="${c.skin}"/>
+  <ellipse cx="108" cy="304" rx="5" ry="8" fill="${c.skinSh}"/><ellipse cx="182" cy="304" rx="5" ry="8" fill="${c.skinSh}"/>
+  <!-- hair: adult's middle-parting shape, scaled to the child head -->
+  <g transform="translate(145 300) scale(.8 .76) translate(-144 -100)"><path d="M96 104 Q90 44 144 42 Q198 44 192 104 Q186 74 150 62 L144 58 L138 62 Q102 74 96 104Z" fill="${c.hair}"/></g>
+  ${brows(131,159,287,expr,c.hair)}
+  ${eyes(131,159,302,expr,k)}
+  <path d="M145 307 q-2 6 0 8" stroke="${c.skinSh}" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  ${blush(119,171,316,expr==='teary'||expr==='sad'?.62:.5)}
+  ${mouth(145,323,expr,c.lip)}
   </g>`;
 }
 function shuvoYoung(expr='neutral'){
