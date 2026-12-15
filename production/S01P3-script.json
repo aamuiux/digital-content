@@ -1,8 +1,8 @@
 {
  "series": "S01",
  "episode": 3,
- "title": "বৃহস্পতিবারের দাবা — পর্ব ৩ (ফাঁকা চেয়ার) · প্রস্তাবিত সংস্করণ ৩",
- "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1). Paste tags+text. est_seconds is an estimate (NAR 2.1 w/s with 5% tempo, others 2.3); replace with measured seconds after audio. STATUS: awaiting user approval; story file not yet changed.",
+ "title": "বৃহস্পতিবারের দাবা — পর্ব ৩ (ফাঁকা চেয়ার) · সংস্করণ ৩.১",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1). Paste tags+text. est_seconds is an estimate (NAR 2.1 w/s with 5% tempo, others 2.3); replace with measured seconds after audio. STATUS: approved v3 (2026-12-15); v3.1 adds P3-05b (Meghla whisper, Dryness Check proposal ক, approved).",
  "lines": [
   {
    "id": "P3-01",
@@ -52,12 +52,23 @@
    "id": "P3-05",
    "speaker": "NAR",
    "tags": "[nostalgic, warm]",
-   "text": "সন্ধে সাতটায় গলির মোড়ে সেই মুদির দোকান। প্রতি বৃহস্পতিবার এখান থেকেই বাবা দুটো লজেন্স আনতেন। একটা খেলার আগে, একটা হারার পরে।",
-   "direction": "স্মৃতির উষ্ণতা, গতি একটু ধীর। 'একটা খেলার আগে, একটা হারার পরে' হাসিমুখে।",
-   "pause_after": 0.3,
-   "words": 21,
+   "text": "সন্ধে সাতটায় গলির মোড়ে সেই মুদির দোকান। প্রতি বৃহস্পতিবার এখান থেকেই বাবা দুটো লজেন্স আনতেন।",
+   "direction": "স্মৃতির উষ্ণতা, গতি একটু ধীর। শেষে থামা, মেঘলার ফিসফিসের জন্য জায়গা।",
+   "pause_after": 0.2,
+   "words": 15,
    "file": "S01P3-05_NAR.wav",
-   "est_seconds": 10.0
+   "est_seconds": 7.1
+  },
+  {
+   "id": "P3-05b",
+   "speaker": "MEGHLA",
+   "tags": "[whisper to herself, a small sad smile]",
+   "text": "একটা খেলার আগে, একটা হারার পরে।",
+   "direction": "দোকানের সামনে দাঁড়িয়ে নিজের মনে, ফিসফিস। হাসিমুখে কিন্তু গলা একটু ভারী। (Dryness Check প্রস্তাব ক, ২০২৬-১২-১৫: কথকের ৩১ সে. টানা অংশ ভাঙতে, শব্দ না বাড়িয়ে)",
+   "pause_after": 0.3,
+   "words": 6,
+   "file": "S01P3-05b_MEGHLA.wav",
+   "est_seconds": 2.6
   },
   {
    "id": "P3-06",

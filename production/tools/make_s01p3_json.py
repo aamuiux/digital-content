@@ -35,8 +35,10 @@ L = [
   "নরম। ভেতরে একটু স্বস্তি (আজ ওকেও লুকোতে সুবিধে)। শান্ত কণ্ঠে এটা মানায়।",0.3),
  ("P3-04","NAR","[wry, then quiet]","বিয়ের পর মেঘলার প্রথম মিথ্যে। আর শুভ জিজ্ঞেসও করল না, কখন ফিরবে। যে নিজে লুকোয়, সে হিসেব চায় না।",
   "প্রথম বাক্যে হালকা বিদ্রূপ। শেষ বাক্য ধীরে, প্রবাদের মতো।",0.5),
- ("P3-05","NAR","[nostalgic, warm]","সন্ধে সাতটায় গলির মোড়ে সেই মুদির দোকান। প্রতি বৃহস্পতিবার এখান থেকেই বাবা দুটো লজেন্স আনতেন। একটা খেলার আগে, একটা হারার পরে।",
-  "স্মৃতির উষ্ণতা, গতি একটু ধীর। 'একটা খেলার আগে, একটা হারার পরে' হাসিমুখে।",0.3),
+ ("P3-05","NAR","[nostalgic, warm]","সন্ধে সাতটায় গলির মোড়ে সেই মুদির দোকান। প্রতি বৃহস্পতিবার এখান থেকেই বাবা দুটো লজেন্স আনতেন।",
+  "স্মৃতির উষ্ণতা, গতি একটু ধীর। শেষে থামা, মেঘলার ফিসফিসের জন্য জায়গা।",0.2),
+ ("P3-05b","MEGHLA","[whisper to herself, a small sad smile]","একটা খেলার আগে, একটা হারার পরে।",
+  "দোকানের সামনে দাঁড়িয়ে নিজের মনে, ফিসফিস। হাসিমুখে কিন্তু গলা একটু ভারী। (Dryness Check প্রস্তাব ক, ২০২৬-১২-১৫: কথকের ৩১ সে. টানা অংশ ভাঙতে, শব্দ না বাড়িয়ে)",0.3),
  ("P3-06","NAR","[tense again, hushed]","দরজায় শুভর জুতো। বাবার ঘরে আলো জ্বলছে। বৃহস্পতিবার রাত হলেই জ্বলে, পাড়ার সবাই জানে। আজও ব্যাগে রাখা পুরোনো চাবিটা ঘুরিয়ে মেঘলা চুপচাপ ঢুকল।",
   "আবার টান। 'বৃহস্পতিবার রাত হলেই জ্বলে'-তে কাকিমার অসমাপ্ত কথাটা শেষ হওয়ার সুর। 'পুরোনো চাবিটা'-য় নরম।",0.5),
  ("P3-07","BABA","[laughing, patient teacher, slightly off-room]","আবার! ঘোড়া সোজা চলে না শুভ। দুই ঘর সোজা, তারপর এক ঘর বেঁকে।",
@@ -76,8 +78,8 @@ for id_,sp,tag,text,dirn,p in L:
     w=words(text)
     out.append(dict(id=id_,speaker=sp,tags=tag,text=text,direction=dirn,pause_after=p,words=w,
                     file=f"S01{id_}_{sp}.wav",est_seconds=est(sp,w)))
-d=dict(series="S01",episode=3,title="বৃহস্পতিবারের দাবা — পর্ব ৩ (ফাঁকা চেয়ার) · প্রস্তাবিত সংস্করণ ৩",
-       note="One line = one ElevenLabs generation (eleven_v4, generations_count 1). Paste tags+text. est_seconds is an estimate (NAR 2.1 w/s with 5% tempo, others 2.3); replace with measured seconds after audio. STATUS: awaiting user approval; story file not yet changed.",
+d=dict(series="S01",episode=3,title="বৃহস্পতিবারের দাবা — পর্ব ৩ (ফাঁকা চেয়ার) · সংস্করণ ৩.১",
+       note="One line = one ElevenLabs generation (eleven_v4, generations_count 1). Paste tags+text. est_seconds is an estimate (NAR 2.1 w/s with 5% tempo, others 2.3); replace with measured seconds after audio. STATUS: approved v3 (2026-12-15); v3.1 adds P3-05b (Meghla whisper, Dryness Check proposal ক, approved).",
        lines=out)
 json.dump(d,open(os.path.join(root,'production/S01P3-script.json'),'w',encoding='utf-8'),ensure_ascii=False,indent=1)
 
