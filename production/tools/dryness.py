@@ -12,16 +12,18 @@ import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from story_stats import words
 
-def timeline(lines):
+def timeline(lines, durs=None):
+    """durs: {id: (সেকেন্ড, পরের বিরতি)} দিলে মাপা অডিওর সময়, না দিলে আনুমানিক।"""
     t = 0.0; out = []
     for i, sp, text in lines:
-        d = max(1.0, words(text) / (2.1 if sp == 'কথক' else 2.3))
-        out.append((i, sp, t, d)); t += d + 0.35
+        if durs and i in durs: d, gap = durs[i]
+        else: d, gap = max(1.0, words(text) / (2.1 if sp == 'কথক' else 2.3)), 0.35
+        out.append((i, sp, t, d)); t += d + gap
     return out, t
 
-def audit(title, lines, beats, loops, win=15.0, quiet=False):
+def audit(title, lines, beats, loops, win=15.0, quiet=False, durs=None):
     """lines: [(id, বক্তার নাম, লেখা)], beats: {id: [ধরন,...]}, loops: [(নাম, খোলে id, বন্ধ id)]"""
-    tl, total = timeline(lines)
+    tl, total = timeline(lines, durs)
     start = {i: t for i, _, t, _ in tl}
     idx = {i: k for k, (i, _, _, _) in enumerate(tl)}
     rep = {'title': title, 'total': total}
