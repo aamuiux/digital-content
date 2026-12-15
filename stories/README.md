@@ -17,7 +17,7 @@
 |---|---|---|---|---|
 | S01 | বৃহস্পতিবারের দাবা | ৪ | ✅ অ্যাপ্রুভড (সংস্করণ ২) · 🎬 পর্ব ১ ভিডিও অ্যাপ্রুভড (v12, নড়াচড়াসহ, ২০২৬-১২-১৫) · 🎬 পর্ব ২ ভিডিও অ্যাপ্রুভড (২০২৬-১২-১৫, v7) · ✍️ পর্ব ৩ স্ক্রিপ্ট সংস্করণ ৩ অ্যাপ্রুভড (২০২৬-১২-১৫), অডিও বাকি | [S01-brihoshpotibarer-daba--APPROVED.md](series/S01-brihoshpotibarer-daba--APPROVED.md) |
 | S02 | খুঁত ধরা থালা | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ৩, ২০২৬-১২-১৫, কড়া ক্রিটিকের পর) · ভিডিও S01 শেষ হওয়ার পরে | [S02-khut-dhora-thala--APPROVED.md](series/S02-khut-dhora-thala--APPROVED.md) |
-| S03 | দরজার নিচের ছবি | ৩ | ✍️ সংস্করণ ২ · কড়া ক্রিটিক (২০২৬-১২-১৫, `production/S03-critique.md`): সামগ্রিক ৬.৫/১০ · **প্রস্তাবিত সংস্করণ ৩ (৮.১/১০) অ্যাপ্রুভের অপেক্ষায়** | [S03-dorjar-nicher-chobi.md](series/S03-dorjar-nicher-chobi.md) |
+| S03 | দরজার নিচের ছবি | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ৩, ২০২৬-১২-১৫, কড়া ক্রিটিকের পর, ৮.১/১০) · ভিডিও S01 আর S02-এর পরে | [S03-dorjar-nicher-chobi--APPROVED.md](series/S03-dorjar-nicher-chobi--APPROVED.md) |
 | S04 | অয়নের ফোন রিচার্জ | ৩ | 💡 আইডিয়া | [S04-ayoner-phone-recharge.md](series/S04-ayoner-phone-recharge.md) |
 | S05 | একুশটা দরখাস্ত | ৪ | 💡 আইডিয়া | [S05-ekushta-dorkhasto.md](series/S05-ekushta-dorkhasto.md) |
 | S06 | বাবার ঘড়ির দশ মিনিট | ৩ | 💡 আইডিয়া | [S06-babar-ghorir-dosh-minit.md](series/S06-babar-ghorir-dosh-minit.md) |
