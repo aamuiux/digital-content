@@ -28,7 +28,7 @@ Object.assign(SHOTS,{
  teaWide:st=>teaScene(st,st.k?1:0),
  teaTwo:st=>teaScene(st,2),
  fourFaces:st=>{const card=(cx,cy,fn,show,label,ring)=>`<g opacity="${show?1:0}">${bust(cx,cy,150,fn,ring)}<text x="${cx}" y="${cy+204}" font-size="46" text-anchor="middle" fill="#3a2a22" font-weight="700">${label}</text></g>`;
-  return `${roomDay()}<g transform="translate(200 1560) scale(.72) translate(-200 -1560)">${plantBasketRed(200,1560)}</g>`
+  return `${roomDay()}<g transform="translate(925 1225) scale(.5) translate(-925 -1225)">${plantBasket(925,1225)}</g>`
   +card(250,600,()=>C('shuvo','smile',{talk:null,blink:false}),st.k>=1,'শুভ')
   +card(830,600,()=>C('ma','smile',{talk:null,blink:false}),st.k>=2,'মা')
   +card(250,1010,()=>C('baba','smile',{talk:null,blink:false}),st.k>=3,'বাবা')
