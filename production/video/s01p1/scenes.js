@@ -3,8 +3,17 @@ let _mo=false,_bl=false;
 const _mouth=mouth,_eyes=eyes;
 window.mouth=function(x,y,expr,lip){ if(_mo) return `<ellipse cx="${x}" cy="${y+3}" rx="6.5" ry="7" fill="${lip}"/><ellipse cx="${x}" cy="${y+6}" rx="4" ry="2.6" fill="#7a2a2a" opacity=".7"/>`; return _mouth(x,y,expr,lip)};
 window.eyes=function(x1,x2,y,expr,ink){ return _eyes(x1,x2,y,_bl?'closed':expr,ink)};
-const GEN={meghla:e=>meghla(e),shuvo:e=>shuvo(e),baba:e=>baba(e),ma:e=>ma(e),girl:e=>girl(e),boy:e=>boy(e)};
-function C(name,expr,st){ _mo=(st.talk===name); _bl=!!st.blink; const s=GEN[name](expr); _mo=false;_bl=false; return s; }
+const GEN={meghla:(e,st)=>meghla(e,'daily',st&&st.pose),shuvo:e=>shuvo(e),baba:e=>baba(e),ma:e=>ma(e),girl:e=>girl(e),boy:e=>boy(e)};
+// মাথার নড়া (২০২৬-১২-১৫, পর্ব ২-এর পদ্ধতি): fk() = মাথার স্তরের ওপরে থাকবে এমন জিনিস (ফোন, তোলা হাত), HEADCLIP==='key' হলে ম্যাজেন্টায় আঁকা, gen2.py মাস্ক নেয়
+function fk(svg){ return window.HEADCLIP==='key'?`<g class="fk"><style>.fk *{fill:#ff00ff!important;stroke:#ff00ff!important;opacity:1!important}</style>${svg}</g>`:svg; }
+const NECKY={girl:345};  // ঘাড়ের রেখা (চরিত্রের নিজের মাপে); বড়দের ১৮৬
+function C(name,expr,st){ _mo=(st.talk===name); _bl=!!st.blink; const s=GEN[name](expr,st); _mo=false;_bl=false;
+  // hc='out': ঘাড়ের ওপরের অংশ বাদ, মাথা আলাদা ছবিতে নড়ে (gen2.py)। hc নেই: পুরো চরিত্র।
+  // ঘাড়ের ওপরে তোলা হাত (ফোন) মাথার স্তরে পড়লে বাক্সের কিনারায় কাটা যেত, তাই হাত বডি স্তরে আলাদা (পর্ব ২-এর মতো)
+  const top=(name==='meghla'&&(st.pose==='phone'||st.pose==='chin'))?(()=>{const H=holdArm(P.meghla.blouse,P.meghla.border,P.meghla.skin,st.pose);return fk(`<g>${H.skin}${H.sleeve}${H.hand}</g>`)})():'';
+  const ny=NECKY[name]||186;
+  if(st.hc==='out') return `<defs><clipPath id="hcut${name}"><rect x="-300" y="${ny}" width="700" height="1400"/></clipPath></defs><g clip-path="url(#hcut${name})">${s}</g>${top}`;
+  return s+top; }
 // place a character: x=centre, feet=baseline y, sc=scale
 const at=(svg,x,feet,sc,flip)=>`<!--CH--><g filter="url(#chf)">${flip?`<g transform="translate(${x+145*sc} ${feet-506*sc}) scale(${-sc} ${sc})">${svg}</g>`:`<g transform="translate(${x-145*sc} ${feet-506*sc}) scale(${sc})">${svg}</g>`}</g><!--/CH-->`;
 const knightPathRaw=`
@@ -23,9 +32,12 @@ const knight=(cx,cy,s,rot=0)=>`<g transform="translate(${cx} ${cy}) rotate(${rot
 const SKIN={meghla:'#dba27c',shuvo:'#c48b62',baba:'#c99570',ma:'#c99570'};
 // arm raised to ear holding phone (local coords of the character)
 const ARMCFG={meghla:{x0:186,skin:'#dba27c',sleeve:'#7b1e3e',short:true,patch:'#e3a62a'},baba:{x0:196,skin:'#c99570',sleeve:'#5e7a94',short:false,patch:'#5e7a94'},ma:{x0:198,skin:'#c99570',sleeve:'#ece4d2',short:true,patch:'#9293bd'}};
-function phoneChar(name,expr,st,caller){ const c=ARMCFG[name]; const body=C(name,expr,st); const av=caller?`<g transform="translate(214 112) rotate(14)"><clipPath id="avc"><circle cx="0" cy="-5" r="8.6"/></clipPath><circle cx="0" cy="-5" r="8.6" fill="#e8d9bd"/><g clip-path="url(#avc)"><g transform="translate(0 -5) scale(.17) translate(-136 -104)">${C(caller,'smile',{talk:null,blink:false})}</g></g><circle cx="0" cy="-5" r="8.6" fill="none" stroke="#1f1713" stroke-width=".8"/><circle cx="0" cy="13" r="3.2" fill="#3fae5a"/></g>`:'';
+function phoneChar(name,expr,st,caller){ const c=ARMCFG[name]; const av=caller?`<g transform="translate(214 112) rotate(14)"><clipPath id="avc"><circle cx="0" cy="-5" r="8.6"/></clipPath><circle cx="0" cy="-5" r="8.6" fill="#e8d9bd"/><g clip-path="url(#avc)"><g transform="translate(0 -5) scale(.17) translate(-136 -104)">${C(caller,'smile',{talk:null,blink:false})}</g></g><circle cx="0" cy="-5" r="8.6" fill="none" stroke="#1f1713" stroke-width=".8"/><circle cx="0" cy="13" r="3.2" fill="#3fae5a"/></g>`:'';
   const arm=`<path d="M${c.x0+14} 198 L236 256" stroke="${c.sleeve}" stroke-width="27" stroke-linecap="round"/><path d="M236 256 L208 134" stroke="${c.short?c.skin:c.sleeve}" stroke-width="22" stroke-linecap="round"/>${c.short?'':`<path d="M214 160 L208 134" stroke="${c.skin}" stroke-width="20" stroke-linecap="round"/>`}<circle cx="206" cy="128" r="12" fill="${c.skin}"/>${phone(214,112,14)}${av}`;
-  return `<g clip-path="url(#noarm${name})">${body}</g><polygon points="${c.x0},300 ${c.x0+28},338 ${c.x0},338" fill="${c.patch}"/>${arm}`; }
+  // মেঘলা: ডান হাত কাঁধের আসল জোড় থেকে বের হয়ে ফোন ধরে (কাপড়/শরীর কাটা নয়, chars.js ARM_POSES.phone), পর্ব ২-এর মতো
+  if(name==='meghla') return `${C(name,expr,Object.assign({},st,{pose:'phone'}))}${fk(phone(214,112,14)+av)}`;
+  const body=C(name,expr,st);
+  return `<g clip-path="url(#noarm${name})">${body}</g><polygon points="${c.x0},300 ${c.x0+28},338 ${c.x0},338" fill="${c.patch}"/>${fk(arm)}`; }
 function vignette(o=.5){return `<rect width="1080" height="1920" fill="url(#vg)" opacity="${o}"/>`}
 const bn=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
 

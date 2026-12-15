@@ -20,7 +20,75 @@ def comp(img,o):
     out[y0:y1,x0:x1]=img[y0:y1,x0:x1]*(1-al)+a[:,:,:3]*al;return out
 
 from PIL import ImageDraw
-import math
+import math,os
+# ---- মাথার মসৃণ নড়া (২০২৬-১২-১৫, পর্ব ২-এর gen2.py থেকে): মাথা আলাদা স্তর, প্রতি ফ্রেমে ধারাবাহিক কোণে ঘোরে ----
+from plan import HEADS, talker, state, key
+from collections import OrderedDict
+from scipy import ndimage as _ndi
+NECKY={'girl':345}           # চরিত্রের নিজের মাপে ঘাড়ের রেখা (বড়দের ১৮৬), scenes.js-এর NECKY-র সঙ্গে মেলে
+KSC={'meghlaNight2':2.0}     # এই শটের পিএনজি ২.০ গুণে রেন্ডার (build.sh jobs_b), বাকি ১.২
+_HC=OrderedDict()
+def _headinfo(base):
+    if base in _HC:
+        _HC.move_to_end(base); return _HC[base]
+    A=np.asarray(Image.open(base.replace('.png','__A.png')).convert('RGB'))
+    B=np.asarray(Image.open(base.replace('.png','__B.png')).convert('RGB'))
+    d=np.abs(B.astype(np.int16)-A.astype(np.int16)).sum(axis=2)>6
+    d=_ndi.binary_dilation(d,iterations=2)
+    fm=None
+    cp=base.replace('.png','__C.png')
+    if os.path.exists(cp):
+        Cc=np.asarray(Image.open(cp).convert('RGB')).astype(np.int16)
+        fm=((Cc[:,:,0]-Cc[:,:,1])>60)&((Cc[:,:,2]-Cc[:,:,1])>60)
+        fm=_ndi.binary_dilation(fm,iterations=3)
+        d=d&~fm
+    rgba=np.dstack([B,(d*255).astype(np.uint8)])
+    _HC[base]=(A,B,rgba,fm)
+    if len(_HC)>8: _HC.popitem(last=False)
+    return _HC[base]
+def _talk_env(name,t):
+    v=0.0
+    for dt in (-0.15,-0.05,0.05,0.15): v+= 1.0 if talker(t+dt)==name else 0.0
+    return v/4.0
+def _head_angle(name,t):
+    a=0.9+0.9*_talk_env(name,t)
+    return a*math.sin(2*math.pi*t/3.0+{'meghla':0.0,'shuvo':1.7,'baba':3.1,'ma':4.4,'girl':5.2}.get(name,0.0))
+def _compose(si,t,st):
+    s=S[si]; base=key(si,st)
+    A,B,rgba,fm=_headinfo(base)
+    heads=HEADS.get(s['n'])
+    if not heads: return B.astype(np.float32)
+    out=A.astype(np.float32)
+    k=KSC.get(s['n'],1.2)
+    for name,x,feet,sc,flip in heads:
+        ang=_head_angle(name,t)
+        ny=NECKY.get(name,186)
+        px=(x+sc if flip else x-sc)*k; py=(feet-(506-ny)*sc)*k
+        hw=int(130*sc*k); up=int(200*sc*k); dn=int(40*sc*k)
+        x0=int(round(px-hw)); y0=int(round(py-up)); x1=int(round(px+hw)); y1=int(round(py+dn))
+        x0=max(0,x0); y0=max(0,y0); x1=min(out.shape[1],x1); y1=min(out.shape[0],y1)
+        crop=Image.fromarray(rgba[y0:y1,x0:x1],'RGBA')
+        r=crop.rotate(-ang,center=(px-x0,py-y0),resample=Image.BICUBIC)
+        ra=np.asarray(r).astype(np.float32); al=ra[:,:,3:4]/255.0
+        # ঘাড়-কাঁধের জোড় মসৃণ (২০২৬-১২-১৫): ঘাড়ের রেখার ওপরে R উচ্চতায় ঘোরা ধীরে শূন্যে নামে, নিচে না-ঘোরা B
+        # (আগে কাট-রেখায় বুক বরাবর হালকা সেলাইয়ের দাগ দেখা যেত)
+        R=30*sc*k; yy=np.arange(y0,y1,dtype=np.float32)[:,None,None]
+        w=np.clip((py-yy)/R,0,1)
+        band=(yy>py-R)[:,:,0] & (rgba[y0:y1,x0:x1,3]>0)
+        seg=out[y0:y1,x0:x1]; seg[band]=B[y0:y1,x0:x1][band]
+        al=al*w
+        out[y0:y1,x0:x1]=seg*(1-al)+ra[:,:,:3]*al
+    if fm is not None: out[fm]=B[fm]
+    return out
+def shot_frame(si,t):
+    st=state(si,t)
+    im=Image.fromarray(np.clip(_compose(si,t,st),0,255).astype(np.uint8))
+    z0,z1,x0,y0,x1,y1=S[si]['cam'];s_=S[si];u=ease((t-s_['t'])/max(0.01,s_['te']-s_['t']))
+    z=z0+(z1-z0)*u;px=x0+(x1-x0)*u;py=y0+(y1-y0)*u
+    iw,ih=im.size;sc=iw/W
+    w=iw/z;h=ih/z;cx=iw/2+px*sc;cy=ih/2+py*sc
+    l=min(max(cx-w/2,0),iw-w);tp=min(max(cy-h/2,0),ih-h)
+    return np.asarray(im.resize((W,H),Image.BICUBIC,box=(l,tp,l+w,tp+h))).astype(np.float32)
 def smell(img,t,s):
     # animated scent dots drifting from Shuvo's shirt to Meghla's nose (orig coords -> screen via spec2.proj)
     fade=min(1,max(0,(t-s['t'])/0.8))*min(1,max(0,(s['te']-t)/0.6))

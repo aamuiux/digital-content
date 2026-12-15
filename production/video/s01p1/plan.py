@@ -62,6 +62,18 @@ def shot_at(t):
     for i,s in enumerate(S):
         if s['t']<=t<s['te']:return i
     return len(S)-1
+# মাথার নড়া (২০২৬-১২-১৫, পর্ব ২-এর পদ্ধতি): শটে কোন চরিত্রের মাথা কোথায় (চরিত্র, x, পা, স্কেল, উল্টো কিনা)। scenes.js-এর at() ডাকের সঙ্গে হুবহু মেলে
+HEADS={'bedKnight':[('meghla',600,1700,2.0,False)],
+ 'flashTable':[('baba',270,1580,1.75,False),('girl',810,1600,2.5,True)],
+ 'meghlaPhone':[('meghla',540,2060,3.3,False)],'babaPhone':[('baba',540,2060,3.3,False)],
+ 'meghlaThink':[('meghla',600,1740,2.1,False)],'hallShuvo':[('shuvo',600,1740,2.05,False)],
+ 'meghlaNight':[('meghla',560,1740,2.15,False)],'meghlaNight2':[('meghla',560,1740,2.15,False)],
+ 'nightCall':[('meghla',540,2060,3.3,False)],'kitchenMa':[('ma',500,2060,3.3,False)],
+ 'dalSmell':[('meghla',300,1740,1.95,False),('shuvo',790,1740,1.95,True)],
+ 'flashCouple':[('meghla',300,1700,2.0,False),('shuvo',790,1700,2.0,True)],
+ 'duel':[('baba',230,1580,1.6,False),('shuvo',850,1580,1.6,True)]}
+# ফোনের শট: তৃতীয় ছবি __C (ফোন/তোলা হাত ম্যাজেন্টায়), মাথার স্তরের ওপরে রাখার মাস্ক
+FRONT={'meghlaPhone','babaPhone','nightCall','kitchenMa'}
 def state(si,t):
     s=S[si];k=kat(s,t);tk=talker(t)
     if tk not in s['ch']:tk=None
@@ -76,6 +88,9 @@ if __name__=='__main__':
             st=state(si,t);need[key(si,st)]=(S[si]['n'],st,S[si]['flash'])
     # also states for xf-overlap of prev shot beyond its end are covered by max(...)
     os.makedirs('st',exist_ok=True)
-    jobs=[dict(file=f,shot=v[0],st=dict(k=v[1][0],talk=v[1][1],blink=v[1][2]),flash=v[2]) for f,v in need.items()]
+    jobs=[]
+    for f,v in need.items():
+        for hc,suf in (('out','__A'),('in','__B'))+((('key','__C'),) if v[0] in FRONT else ()):
+            jobs.append(dict(file=f.replace('.png',suf+'.png'),shot=v[0],st=dict(k=v[1][0],talk=v[1][1],blink=v[1][2],hc=hc),flash=v[2]))
     json.dump(jobs,open('jobs.json','w'));print(len(jobs),'states;',N,'frames')
     for s in S:print(f"{s['n']:12s} {s['t']:7.2f}-{s['te']:7.2f}")
