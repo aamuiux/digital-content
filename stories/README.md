@@ -19,7 +19,7 @@
 | S02 | খুঁত ধরা থালা | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ৩, ২০২৬-১২-১৫, কড়া ক্রিটিকের পর) · ভিডিও S01 শেষ হওয়ার পরে | [S02-khut-dhora-thala--APPROVED.md](series/S02-khut-dhora-thala--APPROVED.md) |
 | S03 | দরজার নিচের ছবি | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ৩, ২০২৬-১২-১৫, কড়া ক্রিটিকের পর, ৮.১/১০) · ভিডিও S01 আর S02-এর পরে | [S03-dorjar-nicher-chobi--APPROVED.md](series/S03-dorjar-nicher-chobi--APPROVED.md) |
 | S04 | অয়নের ফোন রিচার্জ | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ১.১, ২০২৬-১২-১৫; Smoke ৮, পর্বের Smoke ৯.৩, Dryness ১০) · ভিডিও S01–S03-এর পরে | [S04-ayoner-phone-recharge--APPROVED.md](series/S04-ayoner-phone-recharge--APPROVED.md) |
-| S05 | একুশটা দরখাস্ত | ৩ | ✍️ রিভিউ চলছে (সংস্করণ ১, ২০২৬-১২-১৫; Smoke ৮.৫, Dryness ১০/১০/১০; নিজের নম্বর ~৮.৩) | [S05-ekushta-dorkhasto.md](series/S05-ekushta-dorkhasto.md) |
+| S05 | একুশটা দরখাস্ত | ৩ | ✍️ রিভিউ চলছে (সংস্করণ ১.১, ২০২৬-১২-১৫; Smoke ৯, Dryness ১০/১০/১০; নিজের নম্বর ~৮.৫) | [S05-ekushta-dorkhasto.md](series/S05-ekushta-dorkhasto.md) |
 | S06 | বাবার ঘড়ির দশ মিনিট | ৩ | 💡 আইডিয়া | [S06-babar-ghorir-dosh-minit.md](series/S06-babar-ghorir-dosh-minit.md) |
 | S07 | হাসপাতালের করিডোর | ৪ | 💡 আইডিয়া | [S07-haspataler-coridor.md](series/S07-haspataler-coridor.md) |
 
