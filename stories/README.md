@@ -20,7 +20,7 @@
 | S03 | দরজার নিচের ছবি | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ৩, ২০২৬-১২-১৫, কড়া ক্রিটিকের পর, ৮.১/১০) · ভিডিও S01 আর S02-এর পরে | [S03-dorjar-nicher-chobi--APPROVED.md](series/S03-dorjar-nicher-chobi--APPROVED.md) |
 | S04 | অয়নের ফোন রিচার্জ | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ১.১, ২০২৬-১২-১৫; Smoke ৮, পর্বের Smoke ৯.৩, Dryness ১০) · ভিডিও S01–S03-এর পরে | [S04-ayoner-phone-recharge--APPROVED.md](series/S04-ayoner-phone-recharge--APPROVED.md) |
 | S05 | একুশটা দরখাস্ত | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ১.১, ২০২৬-১২-১৫; Smoke ৯, Dryness ১০/১০/১০, নিজের নম্বর ~৮.৫) · ভিডিও আগের সিরিজগুলোর পরে | [S05-ekushta-dorkhasto--APPROVED.md](series/S05-ekushta-dorkhasto--APPROVED.md) |
-| S06 | বাবার ঘড়ির দশ মিনিট | ৩ | ✍️ রিভিউ চলছে (সংস্করণ ১.১, ২০২৬-১২-১৫; ~২:৩৫ / ~২:৩৬ / ~২:২৪; Smoke ৮.৫, পর্বে ১০/৯.৫/১০; Dryness ১০/১০/১০; নিজের নম্বর ~৮.৫; ছোট্ট মেঘলার ডিজাইন তৈরি) | [S06-babar-ghorir-dosh-minit.md](series/S06-babar-ghorir-dosh-minit.md) |
+| S06 | বাবার ঘড়ির দশ মিনিট | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ১.১, ২০২৬-১২-১৫; ~২:৩৫ / ~২:৩৬ / ~২:২৪; Smoke ৮.৫, পর্বে ১০/৯.৫/১০; Dryness ১০/১০/১০; নিজের নম্বর ~৮.৫; ছোট্ট মেঘলার ডিজাইন তৈরি) | [S06-babar-ghorir-dosh-minit--APPROVED.md](series/S06-babar-ghorir-dosh-minit--APPROVED.md) |
 | S07 | হাসপাতালের করিডোর | ৪ | 💡 আইডিয়া | [S07-haspataler-coridor.md](series/S07-haspataler-coridor.md) |
 
 **ক্রম:** গল্প লেখা আর ভিডিও তৈরি হবে শুধু ক্রমিক নম্বর অনুযায়ী: S01 → S02 → S03 → … কোনো নম্বর বাদ যাবে না।
