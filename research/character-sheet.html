@@ -23,7 +23,7 @@ h1{margin:34px 0 4px;text-align:center;font-size:34px}h2{margin:30px 40px 10px;f
 <h2>৭. নতুন ক্যারেক্টারের এক্সপ্রেশন</h2><div id="exp2"></div>
 <h2>৮. ফ্ল্যাশব্যাক — বিয়ের আগে (কলেজের দিন, তরুণ মেঘলা ও শুভ)</h2><div class="row" id="young"></div><div id="youngExp"></div>
 <h2>৯. ফ্ল্যাশব্যাক — ছোট্ট মেঘলা (~৫ বছর, স্কুলের প্রথম বছর; S06)</h2><div class="row" id="child"></div><div id="childExp"></div>
-<h2>১০. সিকুয়েল ২ "মা-বাবার ঘর" — M01 "বিক্রি হবে"-র নতুন চরিত্র (ক্রেতা পরিবার, ✅ অনুমোদিত ২০২৬-১২-১৬) ও কণ্ঠের প্রস্তাব</h2><div class="row" id="m01"></div><div id="m01Exp"></div><div id="sheetEnd" style="height:60px"></div>
+<h2>১০. সিকুয়েল ২ "মা-বাবার ঘর" — M01 "বিক্রি হবে"-র নতুন চরিত্র (ক্রেতা পরিবার, ✅ অনুমোদিত ২০২৬-১২-১৬) ও কণ্ঠ (✅ চূড়ান্ত)</h2><div class="row" id="m01"></div><div id="m01Exp"></div><div id="sheetEnd" style="height:60px"></div>
 <script>
 const box=(inner,vb='60 -10 170 530',w=250,ht=420)=>`<svg class="tex" viewBox="${vb}" width="${w}" height="${ht}" preserveAspectRatio="xMidYMax meet">${inner}</svg>`;
 const head=(inner)=>`<svg class="tex" viewBox="88 20 114 130" width="130" height="148">${inner}</svg>`;
@@ -93,10 +93,10 @@ const ex4=[['neutral','স্বাভাবিক'],['smile','হাসি'],['
 document.getElementById('exp2').innerHTML=E2.map(([k,n])=>`<div class="row" style="margin-bottom:10px;align-items:center"><b style="width:70px;font-size:16px">${n}</b>${ex4.map(([e,l])=>`<div class="card ex" style="width:120px">${`<svg class="tex" viewBox="84 14 122 140" width="104" height="120">${CAST[k](e)}</svg>`}<small>${l}</small></div>`).join('')}</div>`).join('');
 
 document.getElementById('m01').innerHTML=[
- [CAST.buyer('smile'),'ক্রেতা (~৩৫)','গেটের কাগজ দেখে ফোন করেন, ভদ্র আর আগ্রহী। ছোট করে ছাঁটা চুল, পরিপাটি গোঁফ, গোলাপি ফুলহাতা শার্ট, নেভি প্যান্ট, হাতঘড়ি। শুভ (জলপাই-সবুজ, চশমা) আর রাশেদ (নীল চেক, দাড়ি) থেকে স্পষ্ট আলাদা। কণ্ঠ (প্রস্তাব, শোনার অপেক্ষায়): Ahasan, বিকল্প Rafiq।',['#d99a9a','#33405a']],
- [CAST.buyerW('smile'),'ক্রেতার স্ত্রী (~৩২)','"গেটেও দেখলাম লেখা!" ভিতু মেয়ের মা, পরে চৌকাঠ নিতে রাজি। পুদিনা-সবুজ সালোয়ার-কামিজ, প্রবাল পাড়, পীচ ওড়না, নিচু খোঁপা, নাকফুল। রুম্পার গোলাপি আর ডাক্তারের নীল থেকে আলাদা। কণ্ঠ (প্রস্তাব): Israt, বিকল্প Soniya।',['#86bb9c','#c8574a','#f2b183']],
+ [CAST.buyer('smile'),'ক্রেতা (~৩৫)','গেটের কাগজ দেখে ফোন করেন, ভদ্র আর আগ্রহী। ছোট করে ছাঁটা চুল, পরিপাটি গোঁফ, গোলাপি ফুলহাতা শার্ট, নেভি প্যান্ট, হাতঘড়ি। শুভ (জলপাই-সবুজ, চশমা) আর রাশেদ (নীল চেক, দাড়ি) থেকে স্পষ্ট আলাদা। কণ্ঠ ✅ চূড়ান্ত: Ahasan।',['#d99a9a','#33405a']],
+ [CAST.buyerW('smile'),'ক্রেতার স্ত্রী (~৩২)','"গেটেও দেখলাম লেখা!" ভিতু মেয়ের মা, পরে চৌকাঠ নিতে রাজি। পুদিনা-সবুজ সালোয়ার-কামিজ, প্রবাল পাড়, পীচ ওড়না, নিচু খোঁপা, নাকফুল। রুম্পার গোলাপি আর ডাক্তারের নীল থেকে আলাদা। কণ্ঠ ✅ চূড়ান্ত: Israt।',['#86bb9c','#c8574a','#f2b183']],
  [CAST.buyerKid('smile'),'ক্রেতার মেয়ে (~৫)','ভূতের গল্পে ভয় পেয়ে মায়ের ওড়না ধরে; শেষে "নতুন দরজায় আমার মেয়ের দাগ"। মিমির মাপেই, কিন্তু গোলাপি ফ্রক, দুপাশে দুটো ছোট ঝুঁটি আর লাল ফিতে, সাদা ক্লিপ। কোনো সংলাপ নেই, কণ্ঠ লাগবে না।',['#f3a6bb','#d9435a']],
- [CAST.aunty('smile'),'রেখা কাকিমা (~৪৮, আগের ডিজাইন)','ডিজাইন আগে থেকেই চূড়ান্ত (অংশ ৫)। M01-এর প্রথম খবর তাঁর ফোনে। কণ্ঠ (প্রস্তাব, শোনার অপেক্ষায়): Shapla (রসিক, নাটুকে মাঝবয়সী), বিকল্প Tarini।',['#2f7f86','#f0c23b']],
+ [CAST.aunty('smile'),'রেখা কাকিমা (~৪৮, আগের ডিজাইন)','ডিজাইন আগে থেকেই চূড়ান্ত (অংশ ৫)। M01-এর প্রথম খবর তাঁর ফোনে। কণ্ঠ ✅ চূড়ান্ত: Shapla (রসিক, নাটুকে মাঝবয়সী)।',['#2f7f86','#f0c23b']],
  [`<g transform="translate(-75 0)">${CAST.buyer('smile')}</g><g transform="translate(55 0)">${CAST.buyerW('smile')}</g><g transform="translate(185 0)">${CAST.buyerKid('smile')}</g>`,'তুলনা: ক্রেতা পরিবার একসঙ্গে','উচ্চতার মাপ বাকি সবার মতো; মেয়ে মিমির সমান।',null]
 ].map(([s,n,d,c],i)=>`<div class="card" style="width:${i<4?290:460}px">${box(s,i<4?(i==2?'78 236 136 280':'60 -20 170 540'):'-20 -20 400 540',i<4?240:440,420)}<b>${n}</b><i>${d}</i>${c?sw(c):''}</div>`).join('');
 document.getElementById('m01Exp').innerHTML=[['buyer','ক্রেতা','84 14 122 140'],['buyerW','ক্রেতার স্ত্রী','84 14 122 140'],['buyerKid','মেয়ে','78 236 134 122']].map(([k,n,vb])=>`<div class="row" style="margin:10px 0;align-items:center"><b style="width:110px;font-size:16px">${n}</b>${[['neutral','স্বাভাবিক'],['smile','হাসি'],['sad','মন খারাপ'],['surprised','অবাক / ভয়'],['closed','মৃদু হাসি']].map(([e,l])=>`<div class="card ex" style="width:120px"><svg class="tex" viewBox="${vb}" width="104" height="120">${CAST[k](e)}</svg><small>${l}</small></div>`).join('')}</div>`).join('');
