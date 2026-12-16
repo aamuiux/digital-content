@@ -16,10 +16,10 @@
 | # | গল্প | পর্ব | স্ট্যাটাস | ফাইল |
 |---|---|---|---|---|
 | S01 | বৃহস্পতিবারের দাবা | ৪ | ✅ অ্যাপ্রুভড (সংস্করণ ২) · 🎬 পর্ব ১ ভিডিও অ্যাপ্রুভড (v12, নড়াচড়াসহ, ২০২৬-১২-১৫) · 🎬 পর্ব ২ ভিডিও অ্যাপ্রুভড (২০২৬-১২-১৫, v7) · ✍️ পর্ব ৩ স্ক্রিপ্ট সংস্করণ ৩ অ্যাপ্রুভড (২০২৬-১২-১৫), অডিও বাকি · ✍️ শেষ পর্বের স্ক্রিপ্ট সংস্করণ ২ অ্যাপ্রুভড (২০২৬-১২-১৫), অডিও বাকি | [S01-brihoshpotibarer-daba--APPROVED.md](series/S01-brihoshpotibarer-daba--APPROVED.md) |
-| S02 | খুঁত ধরা থালা | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ৩, ২০২৬-১২-১৫, কড়া ক্রিটিকের পর) · ভিডিও S01 শেষ হওয়ার পরে | [S02-khut-dhora-thala--APPROVED.md](series/S02-khut-dhora-thala--APPROVED.md) |
-| S03 | দরজার নিচের ছবি | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ৩, ২০২৬-১২-১৫, কড়া ক্রিটিকের পর, ৮.১/১০) · ভিডিও S01 আর S02-এর পরে | [S03-dorjar-nicher-chobi--APPROVED.md](series/S03-dorjar-nicher-chobi--APPROVED.md) |
-| S04 | অয়নের ফোন রিচার্জ | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ১.১, ২০২৬-১২-১৫; Smoke ৮, পর্বের Smoke ৯.৩, Dryness ১০) · ভিডিও S01–S03-এর পরে | [S04-ayoner-phone-recharge--APPROVED.md](series/S04-ayoner-phone-recharge--APPROVED.md) |
-| S05 | একুশটা দরখাস্ত | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ১.১, ২০২৬-১২-১৫; Smoke ৯, Dryness ১০/১০/১০, নিজের নম্বর ~৮.৫) · ভিডিও আগের সিরিজগুলোর পরে | [S05-ekushta-dorkhasto--APPROVED.md](series/S05-ekushta-dorkhasto--APPROVED.md) |
+| S02 | খুঁত ধরা থালা | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ৩.২, ২০২৬-১২-১৬: ভয়েসওভার রিভিউর ছোট বদল; সংস্করণ ৩, ২০২৬-১২-১৫, কড়া ক্রিটিকের পর) · ভিডিও S01 শেষ হওয়ার পরে | [S02-khut-dhora-thala--APPROVED.md](series/S02-khut-dhora-thala--APPROVED.md) |
+| S03 | দরজার নিচের ছবি | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ৩.২, ২০২৬-১২-১৬: ভয়েসওভার রিভিউর ছোট বদল; সংস্করণ ৩, ২০২৬-১২-১৫, কড়া ক্রিটিকের পর, ৮.১/১০) · ভিডিও S01 আর S02-এর পরে | [S03-dorjar-nicher-chobi--APPROVED.md](series/S03-dorjar-nicher-chobi--APPROVED.md) |
+| S04 | অয়নের ফোন রিচার্জ | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ১.২, ২০২৬-১২-১৬: "message" বানান; সংস্করণ ১.১, ২০২৬-১২-১৫; Smoke ৮, পর্বের Smoke ৯.৩, Dryness ১০) · ভিডিও S01–S03-এর পরে | [S04-ayoner-phone-recharge--APPROVED.md](series/S04-ayoner-phone-recharge--APPROVED.md) |
+| S05 | একুশটা দরখাস্ত | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ১.২, ২০২৬-১২-১৬: পর্ব ২-এ ছাঁট আর ট্যাগ; সংস্করণ ১.১, ২০২৬-১২-১৫; Smoke ৯, Dryness ১০/১০/১০, নিজের নম্বর ~৮.৫) · ভিডিও আগের সিরিজগুলোর পরে | [S05-ekushta-dorkhasto--APPROVED.md](series/S05-ekushta-dorkhasto--APPROVED.md) |
 | S06 | বাবার ঘড়ির দশ মিনিট | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ১.১, ২০২৬-১২-১৫; ~২:৩৫ / ~২:৩৬ / ~২:২৪; Smoke ৮.৫, পর্বে ১০/৯.৫/১০; Dryness ১০/১০/১০; নিজের নম্বর ~৮.৫; ছোট্ট মেঘলার ডিজাইন তৈরি) | [S06-babar-ghorir-dosh-minit--APPROVED.md](series/S06-babar-ghorir-dosh-minit--APPROVED.md) |
 | S07 | হাসপাতালের করিডোর | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ১.১, ২০২৬-১২-১৬; ~২:২৩ / ~২:৩১ / ~২:৪১; Smoke ৮.৫, পর্বে ১০/১০/১০; Dryness ১০/১০/১০, ধীর হারেও; নিজের নম্বর ~৮.৮) · ভিডিও আগের সিরিজগুলোর পরে | [S07-haspataler-coridor--APPROVED.md](series/S07-haspataler-coridor--APPROVED.md) |
 

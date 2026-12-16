@@ -7,8 +7,8 @@
  "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-16); audio pending.",
  "voices": {
   "NAR": "Antorjoyi (Literary Bangla Narrator)",
-  "MEGHLA": "Swati S (Young Sweet Bengali female)",
   "NUSRAT": "প্রস্তাব: **Nusrat (Easygoing and Friendly)**, মধ্যবয়সী, নরম, উষ্ণ, ক্লান্ত সুর মানায় (নামটাও মিলে যায়, কাকতালীয়)। বিকল্প: Israt (Female Bangla Storyteller)। S07-এও লাগবে। শুনে চূড়ান্ত",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
   "RAFI": "**বাছাই বাকি।** বাংলা লাইব্রেরিতে ৮ বছরের ছেলের কণ্ঠ নেই। প্রস্তাব: ElevenLabs Voice Design-এ বর্ণনা দিয়ে নতুন কণ্ঠ (৮ বছরের বাঙালি ছেলে, চঞ্চল, সরল), তার আগে আপনার অনুমতি (ক্রেডিট লাগতে পারে)"
  },
  "lines": [
@@ -49,12 +49,12 @@
    "id": "P2-04",
    "speaker": "NAR",
    "tags": "[observant]",
-   "text": "তিনতলার জানলায় একটা ছোট্ট মুখ ঝলকে সরে গেল। একটু পরে নেমে এলেন এক মহিলা। বেইজ হিজাব, চোখে রাতজাগা ক্লান্তি।",
+   "text": "তিনতলার জানলায় একটা ছোট্ট মুখ ঝলকে সরে গেল। নেমে এলেন এক মহিলা। বেইজ হিজাব, চোখে রাতজাগা ক্লান্তি।",
    "direction": "পর্যবেক্ষণ, \"ছোট্ট মুখ ঝলকে সরে গেল\" দ্রুত। নুসরাতের বর্ণনা নরম।",
    "pause_after": 0.3,
-   "words": 19,
+   "words": 17,
    "file": "S03P2-04_NAR.wav",
-   "est_seconds": 9.0
+   "est_seconds": 8.1
   },
   {
    "id": "P2-05",
@@ -154,6 +154,17 @@
    "words": 25,
    "file": "S03P2-13_NAR.wav",
    "est_seconds": 11.9
+  },
+  {
+   "id": "P2-13b",
+   "speaker": "NUSRAT",
+   "tags": "[soft, tired]",
+   "text": "রাতে ওরা দুজন এখানেই বসে, আপনার জানলার দিকে তাকিয়ে।",
+   "direction": "নুসরাত, পাশ থেকে নরম ক্লান্ত গলায়। \"আপনার জানলার দিকে\" ধীরে।",
+   "pause_after": 0.3,
+   "words": 9,
+   "file": "S03P2-13b_NUSRAT.wav",
+   "est_seconds": 3.9
   },
   {
    "id": "P2-14",
