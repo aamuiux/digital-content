@@ -21,7 +21,7 @@
 | S04 | অয়নের ফোন রিচার্জ | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ১.১, ২০২৬-১২-১৫; Smoke ৮, পর্বের Smoke ৯.৩, Dryness ১০) · ভিডিও S01–S03-এর পরে | [S04-ayoner-phone-recharge--APPROVED.md](series/S04-ayoner-phone-recharge--APPROVED.md) |
 | S05 | একুশটা দরখাস্ত | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ১.১, ২০২৬-১২-১৫; Smoke ৯, Dryness ১০/১০/১০, নিজের নম্বর ~৮.৫) · ভিডিও আগের সিরিজগুলোর পরে | [S05-ekushta-dorkhasto--APPROVED.md](series/S05-ekushta-dorkhasto--APPROVED.md) |
 | S06 | বাবার ঘড়ির দশ মিনিট | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ১.১, ২০২৬-১২-১৫; ~২:৩৫ / ~২:৩৬ / ~২:২৪; Smoke ৮.৫, পর্বে ১০/৯.৫/১০; Dryness ১০/১০/১০; নিজের নম্বর ~৮.৫; ছোট্ট মেঘলার ডিজাইন তৈরি) | [S06-babar-ghorir-dosh-minit--APPROVED.md](series/S06-babar-ghorir-dosh-minit--APPROVED.md) |
-| S07 | হাসপাতালের করিডোর | ৩ | ✍️ রিভিউ চলছে (সংস্করণ ১.১, ২০২৬-১২-১৫; ~২:২৩ / ~২:৩১ / ~২:৪১; Smoke ৮.৫, পর্বে ১০/১০/১০; Dryness ১০/১০/১০, ধীর হারেও; নিজের নম্বর ~৮.৮; আপনার অনুমোদনের অপেক্ষায়) | [S07-haspataler-coridor.md](series/S07-haspataler-coridor.md) |
+| S07 | হাসপাতালের করিডোর | ৩ | ✅ অ্যাপ্রুভড (সংস্করণ ১.১, ২০২৬-১২-১৬; ~২:২৩ / ~২:৩১ / ~২:৪১; Smoke ৮.৫, পর্বে ১০/১০/১০; Dryness ১০/১০/১০, ধীর হারেও; নিজের নম্বর ~৮.৮) · ভিডিও আগের সিরিজগুলোর পরে | [S07-haspataler-coridor--APPROVED.md](series/S07-haspataler-coridor--APPROVED.md) |
 
 **ক্রম:** গল্প লেখা আর ভিডিও তৈরি হবে শুধু ক্রমিক নম্বর অনুযায়ী: S01 → S02 → S03 → … কোনো নম্বর বাদ যাবে না।
 
