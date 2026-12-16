@@ -2,7 +2,7 @@
 # low under the voices, EQ-carved for speech clarity and ducked while anyone speaks. Usage: python3 mix_bgm.py [music_db_below_voice]
 import json,subprocess,re,os,sys
 MUSIC='../../../audio/music/River_of_Memory.mp3'
-BELOW=float(sys.argv[1]) if len(sys.argv)>1 else 20.0
+BELOW=float(sys.argv[1]) if len(sys.argv)>1 else 15.0
 from plan import S,T,TL,L
 TOT=TL['total']
 def sh(c): return subprocess.run(c,capture_output=True,text=True)
