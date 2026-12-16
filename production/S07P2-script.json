@@ -1,0 +1,281 @@
+{
+ "series": "S07",
+ "episode": 2,
+ "title": "পর্ব ২ — অর্ধেক কাঁথা · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "Her Mother-in-Law Took Out a Half-Stitched Quilt After One Year. Who Told Her? | পর্ব ২",
+ "end_card": "কী হলো? জানতে চোখ রাখুন, শেষ পর্ব",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-16); audio pending.",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
+  "MIL": "S02-এর একই প্রস্তাব: **Shirin (Bold and Assured)**; বিকল্প Farzana। S02-এ চূড়ান্ত হলে সেটাই",
+  "NUSRAT": "S03-এর একই প্রস্তাব: **Nusrat (Easygoing and Friendly)**; বিকল্প Israt। S03-এ চূড়ান্ত হলে সেটাই",
+  "SHUVO": "Mehedi (Calm Bangla Narrator)"
+ },
+ "lines": [
+  {
+   "id": "P2-01",
+   "speaker": "NAR",
+   "tags": "[hook, low]",
+   "text": "এক বছর ট্রাঙ্কে থাকা কাঁথায় আজ নতুন সেলাই।",
+   "direction": "হুক, নিচু। \"এক বছর\" আর \"আজ নতুন সেলাই\" দুটো ভার।",
+   "pause_after": 0.2,
+   "words": 8,
+   "file": "S07P2-01_NAR.wav",
+   "est_seconds": 3.8
+  },
+  {
+   "id": "P2-02",
+   "speaker": "NAR",
+   "tags": "[brisk]",
+   "text": "সেই সন্ধেয় মেঘলা সোজা নুসরাত ভাবির কাছে গেল।",
+   "direction": "দ্রুত, সিদ্ধান্ত।",
+   "pause_after": 0.2,
+   "words": 8,
+   "file": "S07P2-02_NAR.wav",
+   "est_seconds": 3.8
+  },
+  {
+   "id": "P2-03",
+   "speaker": "MEGHLA",
+   "tags": "[hurt, accusing, low]",
+   "text": "আপনি কথা রাখেননি, ভাবি! শাশুড়িমা কাঁথা বের করেছেন। আপনি ছাড়া তো কেউ জানত না।",
+   "direction": "আহত, অভিযোগ, নিচু। চিৎকার নয়।",
+   "pause_after": 0.3,
+   "words": 14,
+   "file": "S07P2-03_MEGHLA.wav",
+   "est_seconds": 6.1
+  },
+  {
+   "id": "P2-04",
+   "speaker": "NUSRAT",
+   "tags": "[hurt, then steady]",
+   "text": "বারো বছর নার্সের চাকরি করছি, মেঘলা। কারও কথা কাউকে বলিনি। তোমারটাও না।",
+   "direction": "আহত, তারপর স্থির, মর্যাদায়। \"তোমারটাও না।\" নরম।",
+   "pause_after": 0.3,
+   "words": 12,
+   "file": "S07P2-04_NUSRAT.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P2-05",
+   "speaker": "NAR",
+   "tags": "[a beat, shame]",
+   "text": "মেঘলার মুখ নেমে গেল। ভাবি পাশে এসে বসলেন।",
+   "direction": "ছোট বিরতি, লজ্জা।",
+   "pause_after": 0.3,
+   "words": 8,
+   "file": "S07P2-05_NAR.wav",
+   "est_seconds": 3.8
+  },
+  {
+   "id": "P2-06",
+   "speaker": "NUSRAT",
+   "tags": "[soft]",
+   "text": "গতবার আমি ডিউটিতে ছিলাম, মনে আছে? এবার এত চুপ কেন, বলবে?",
+   "direction": "নরম, কাছে টানা।",
+   "pause_after": 0.4,
+   "words": 11,
+   "file": "S07P2-06_NUSRAT.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P2-07",
+   "speaker": "NAR",
+   "tags": "[flashback opens, slow]",
+   "text": "এক বছর আগে। প্রথম যেদিন খবরটা এল, সেদিনই সবাই জেনেছিল।",
+   "direction": "ফ্ল্যাশব্যাক শুরু, ধীর।",
+   "pause_after": 0.3,
+   "words": 10,
+   "file": "S07P2-07_NAR.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P2-08",
+   "speaker": "MEGHLA",
+   "tags": "[remembering, a sad smile]",
+   "text": "শাশুড়িমা সেদিনই পুরো গলিতে মিষ্টি বিলিয়েছিলেন। রাতেই কাঁথা সেলাই শুরু। শুভ নাম খুঁজছিল, দুটো ছেলের, দুটো মেয়ের।",
+   "direction": "স্মৃতি, বিষণ্ণ হাসি। \"দুটো ছেলের, দুটো মেয়ের\" হাসিতে, তারপর থামা।",
+   "pause_after": 0.4,
+   "words": 17,
+   "file": "S07P2-08_MEGHLA.wav",
+   "est_seconds": 7.4
+  },
+  {
+   "id": "P2-09",
+   "speaker": "NAR",
+   "tags": "[heavy, slow]",
+   "text": "নয় সপ্তাহে আলট্রাসনোগ্রাফির ঘর, দুজনে একসঙ্গে। ডাক্তার অনেকক্ষণ স্ক্রিনের দিকে তাকিয়ে রইলেন। তারপর আস্তে মাথা নাড়লেন।",
+   "direction": "ভারী, ধীর, সংযত। \"তারপর আস্তে মাথা নাড়লেন।\" সবচেয়ে ধীরে; কোনো নাটক নয় (সংবেদনশীলতা)।",
+   "pause_after": 0.7,
+   "words": 16,
+   "file": "S07P2-09_NAR.wav",
+   "est_seconds": 7.6
+  },
+  {
+   "id": "P2-10",
+   "speaker": "MEGHLA",
+   "tags": "[breaking, quiet]",
+   "text": "শুভ ফোনের অজুহাতে বেরিয়ে গেল। পরে খুঁজে দেখি, জানলার পাশের তৃতীয় চেয়ারে বসে, মুখ জানলার দিকে। কাঁদছিল, ভাবি। কোনো শব্দ নেই।",
+   "direction": "ভেঙে আসা, নিচু। \"কাঁদছিল, ভাবি।\" থেমে। \"কোনো শব্দ নেই।\" প্রায় ফিসফিস।",
+   "pause_after": 0.5,
+   "words": 21,
+   "file": "S07P2-10_MEGHLA.wav",
+   "est_seconds": 9.1
+  },
+  {
+   "id": "P2-11",
+   "speaker": "MEGHLA",
+   "tags": "[teary]",
+   "text": "ওকে আগে কোনোদিন কাঁদতে দেখিনি। আমি যে দেখেছি, ও জানে না। ফিরে এল হাসিমুখে, যেন কিছুই হয়নি।",
+   "direction": "চোখে জল। \"ফিরে এল হাসিমুখে, যেন কিছুই হয়নি।\" সবচেয়ে নরম।",
+   "pause_after": 0.5,
+   "words": 17,
+   "file": "S07P2-11_MEGHLA.wav",
+   "est_seconds": 7.4
+  },
+  {
+   "id": "P2-12",
+   "speaker": "NAR",
+   "tags": "[aching]",
+   "text": "মিষ্টি খাওয়া প্রতিবেশীরা মাসের পর মাস খবর জানতে চাইত। প্রতিবার মেঘলাকে নতুন করে বলতে হতো।",
+   "direction": "ব্যথা।",
+   "pause_after": 0.3,
+   "words": 15,
+   "file": "S07P2-12_NAR.wav",
+   "est_seconds": 7.1
+  },
+  {
+   "id": "P2-13",
+   "speaker": "MEGHLA",
+   "tags": "[firm, tearful]",
+   "text": "তাই এবার ঠিক করেছি, বারো সপ্তাহ কাউকে বলব না। শুভকেও না। ওকে আর একবার ওই চেয়ারে বসতে দেব না।",
+   "direction": "দৃঢ়, চোখে জল। \"শুভকেও না।\" জোর। শেষ বাক্য সংকল্প।",
+   "pause_after": 0.4,
+   "words": 19,
+   "file": "S07P2-13_MEGHLA.wav",
+   "est_seconds": 8.3
+  },
+  {
+   "id": "P2-14",
+   "speaker": "NUSRAT",
+   "tags": "[gentle, a nurse's honesty]",
+   "text": "ভয় একা বইলে অর্ধেক হয় না, মেঘলা, দ্বিগুণ হয়।",
+   "direction": "কোমল, নার্সের সততা। \"দ্বিগুণ হয়।\" ধীরে।",
+   "pause_after": 0.5,
+   "words": 9,
+   "file": "S07P2-14_NUSRAT.wav",
+   "est_seconds": 3.9
+  },
+  {
+   "id": "P2-15",
+   "speaker": "NAR",
+   "tags": "[the question returns]",
+   "text": "তাহলে শাশুড়ি জানলেন কী করে? উত্তর এল বুধবার সকাল নটায়। দরজায় শাশুড়ি, হাতে কাপড়ের থলে।",
+   "direction": "প্রশ্ন ফেরে। \"উত্তর এল বুধবার সকাল নটায়।\" টানটান।",
+   "pause_after": 0.3,
+   "words": 15,
+   "file": "S07P2-15_NAR.wav",
+   "est_seconds": 7.1
+  },
+  {
+   "id": "P2-16",
+   "speaker": "MIL",
+   "tags": "[brusque, hiding tenderness]",
+   "text": "হাসপাতালে একা যাচ্ছ তো? জানি। দশটায়, দুশো চোদ্দো।",
+   "direction": "রুক্ষ ভান, ভেতরে নরম। \"জানি।\" ছোট। \"দশটায়, দুশো চোদ্দো।\" শুকনো।",
+   "pause_after": 0.3,
+   "words": 8,
+   "file": "S07P2-16_MIL.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P2-17",
+   "speaker": "MEGHLA",
+   "tags": "[stunned]",
+   "text": "আপনি জানলেন কী করে, মা? কে বলেছে আপনাকে?",
+   "direction": "স্তম্ভিত।",
+   "pause_after": 0.3,
+   "words": 8,
+   "file": "S07P2-17_MEGHLA.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P2-18",
+   "speaker": "MIL",
+   "tags": "[dry, a touch of humor]",
+   "text": "কে আবার! শুভ ফোনে বলল, পাঁচ কাপ চা খাওয়া মেয়ে চা ছোঁয় না। আর কার্ডে দুশো চোদ্দো। গতবার ওই ঘরের সামনে আমিও বসে ছিলাম।",
+   "direction": "শুকনো রসিকতা \"কে আবার!\", তারপর যুক্তি। শেষ বাক্য নরম, গতবারের স্মৃতি।",
+   "pause_after": 0.4,
+   "words": 24,
+   "file": "S07P2-18_MIL.wav",
+   "est_seconds": 10.4
+  },
+  {
+   "id": "P2-19",
+   "speaker": "MIL",
+   "tags": "[lower, guilty]",
+   "text": "এবার আমি কাউকে বলিনি, মিষ্টিও বিলোইনি। গতবার ঢাক পিটিয়েছিলাম। মনে হয়, নজরটা আমিই লাগিয়েছিলাম।",
+   "direction": "নিচু, অপরাধবোধ। \"নজরটা আমিই লাগিয়েছিলাম।\" ভারী।",
+   "pause_after": 0.4,
+   "words": 14,
+   "file": "S07P2-19_MIL.wav",
+   "est_seconds": 6.1
+  },
+  {
+   "id": "P2-20",
+   "speaker": "MEGHLA",
+   "tags": "[soft, firm]",
+   "text": "অমন বলবেন না, মা। কারও দোষ ছিল না। ডাক্তারও বলেছিলেন।",
+   "direction": "নরম, দৃঢ়, সম্মানে।",
+   "pause_after": 0.4,
+   "words": 10,
+   "file": "S07P2-20_MEGHLA.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P2-21",
+   "speaker": "MIL",
+   "tags": "[the turn, worried]",
+   "text": "কাল রাতে শুভ ফোনে কাঁদছিল, ভাবছে তোমার কঠিন অসুখ। তাই এসেছি। আজ তুমি নিজের মুখে ওকে বলবে, নইলে আমি বলব।",
+   "direction": "চিন্তিত মা, তারপর রাশভারী হুকুম। \"নইলে আমি বলব।\" দৃঢ়।",
+   "pause_after": 0.3,
+   "words": 20,
+   "file": "S07P2-21_MIL.wav",
+   "est_seconds": 8.7
+  },
+  {
+   "id": "P2-22",
+   "speaker": "NAR",
+   "tags": "[tense]",
+   "text": "ঠিক তখন মেঘলার ফোনে শুভর message এল, এক লাইনের।",
+   "direction": "টানটান। \"এক লাইনের।\" ঝুলিয়ে।",
+   "pause_after": 0.2,
+   "words": 9,
+   "file": "S07P2-22_NAR.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P2-23",
+   "speaker": "SHUVO",
+   "tags": "[message, quiet]",
+   "text": "আমি হাসপাতালে, জানলার পাশের তৃতীয় চেয়ারে। এবার একা এসো না।",
+   "direction": "message পড়ার সুর, শুভর নিচু গলা (এডিটে হালকা ভেতরের ভাব)। \"এবার একা এসো না।\" নরম।",
+   "pause_after": 0.4,
+   "words": 10,
+   "file": "S07P2-23_SHUVO.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P2-24",
+   "speaker": "NAR",
+   "tags": "[cliffhanger, slow]",
+   "text": "এক বছর আগে যে চেয়ারে শুভ লুকিয়ে কেঁদেছিল। আজ ও ঠিক ওখানেই বসল কেন?",
+   "direction": "ক্লিফহ্যাঙ্গার, ধীর। শেষ প্রশ্ন ঝুলে।",
+   "pause_after": 0.0,
+   "words": 14,
+   "file": "S07P2-24_NAR.wav",
+   "est_seconds": 6.7
+  }
+ ]
+}
