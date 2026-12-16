@@ -1,0 +1,302 @@
+{
+ "series": "S06",
+ "episode": 1,
+ "title": "পর্ব ১ — ঠিক ছটা · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "For 20 Years Her Father's Watch Ran 10 Minutes Fast. After Her Wedding, It Didn't. | পর্ব ১",
+ "end_card": "কী হলো? জানতে চোখ রাখুন, পর্ব ২",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-16); audio pending.",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
+  "BABA": "Habib (Mellow and Grounded)",
+  "MA": "Sharmin (Soft and Easygoing)"
+ },
+ "lines": [
+  {
+   "id": "P1-01",
+   "speaker": "NAR",
+   "tags": "[hook, low, uneasy]",
+   "text": "কুড়ি বছরে প্রথমবার বাবার ঘড়ি ঠিক সময় দিচ্ছে।",
+   "direction": "হুক, নিচু, অস্বস্তি, শান্ত নয়। \"ঠিক সময় দিচ্ছে\" ধীরে, শেষে থামা (ঠিক হওয়াটাই অদ্ভুত)।",
+   "pause_after": 0.2,
+   "words": 8,
+   "file": "S06P1-01_NAR.wav",
+   "est_seconds": 3.8
+  },
+  {
+   "id": "P1-02",
+   "speaker": "NAR",
+   "tags": "[setting the scene]",
+   "text": "শনিবার সন্ধে। গলিতে রাস্তা খোঁড়া, তাই মেঘলা রিকশা থেকে নামল মোড়ে।",
+   "direction": "দৃশ্য বসানো, স্বাভাবিক।",
+   "pause_after": 0.2,
+   "words": 11,
+   "file": "S06P1-02_NAR.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P1-03",
+   "speaker": "NAR",
+   "tags": "[quiet, a small clue]",
+   "text": "আজ ঘরের দেয়ালঘড়ি দেখে জীবনে প্রথম ও সময়ে বেরিয়েছিল। অথচ মোড়ে বাবা নেই।",
+   "direction": "নিচু, ছোট সূত্র। \"জীবনে প্রথম ও সময়ে বেরিয়েছিল\" কানে বসাতে একটু থেমে (দেয়ালঘড়ির সূত্র)। \"অথচ মোড়ে বাবা নেই।\" টানটান।",
+   "pause_after": 0.3,
+   "words": 13,
+   "file": "S06P1-03_NAR.wav",
+   "est_seconds": 6.2
+  },
+  {
+   "id": "P1-04",
+   "speaker": "MEGHLA",
+   "tags": "[whisper, uneasy]",
+   "text": "বাবা তো কোনোদিন দেরি করে না। আজ কী হলো?",
+   "direction": "ফিসফিস, অস্বস্তি।",
+   "pause_after": 0.3,
+   "words": 9,
+   "file": "S06P1-04_MEGHLA.wav",
+   "est_seconds": 3.9
+  },
+  {
+   "id": "P1-05",
+   "speaker": "NAR",
+   "tags": "[slow, an old fear]",
+   "text": "দশ মিনিট কেটে গেল। আলো কমছে। বুকের ভেতর একটা অচেনা ভয়।",
+   "direction": "ধীর, পুরোনো ভয়। \"আলো কমছে।\" আলাদা।",
+   "pause_after": 0.3,
+   "words": 11,
+   "file": "S06P1-05_NAR.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P1-05b",
+   "speaker": "MEGHLA",
+   "tags": "[whisper to herself, a blurred memory]",
+   "text": "এভাবে একা কোথায় যেন দাঁড়িয়েছিলাম… একটা ভেজা গেটের সামনে। কবে?",
+   "direction": "নিজের মনে ফিসফিস, ঝাপসা স্মৃতি। \"একটা ভেজা গেটের সামনে।\" স্বপ্নের মতো। \"কবে?\" প্রায় নিঃশব্দ।",
+   "pause_after": 0.4,
+   "words": 10,
+   "file": "S06P1-05b_MEGHLA.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P1-06",
+   "speaker": "NAR",
+   "tags": "[relief, then puzzled]",
+   "text": "ঠিক তখন বাবা এলেন। ধীর পায়ে, একটুও তাড়া নেই।",
+   "direction": "স্বস্তি, তারপর ধাঁধা। \"একটুও তাড়া নেই\" ধীরে।",
+   "pause_after": 0.3,
+   "words": 9,
+   "file": "S06P1-06_NAR.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P1-07",
+   "speaker": "MEGHLA",
+   "tags": "[half hurt, half teasing]",
+   "text": "দশ মিনিট দাঁড় করিয়ে রাখলে বাবা! তুমি তো কোনোদিন দেরি করো না।",
+   "direction": "আধা অভিমান, আধা খুনসুটি।",
+   "pause_after": 0.3,
+   "words": 12,
+   "file": "S06P1-07_MEGHLA.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P1-08",
+   "speaker": "BABA",
+   "tags": "[puzzled, calm]",
+   "text": "দেরি কোথায় রে? এই দেখ, ঘড়িতে ঠিক ছটা।",
+   "direction": "ধাঁধায়, শান্ত। \"ঠিক ছটা।\" সরল।",
+   "pause_after": 0.4,
+   "words": 8,
+   "file": "S06P1-08_BABA.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P1-09",
+   "speaker": "NAR",
+   "tags": "[the turn, slow]",
+   "text": "মেঘলা ফোন বের করল। ফোনে ছটা। বাবার ঘড়িতেও ঠিক ছটা।",
+   "direction": "মোড়, ধীর। \"ফোনে ছটা। বাবার ঘড়িতেও ঠিক ছটা।\" দুটো আলাদা, দ্বিতীয়টায় ভার।",
+   "pause_after": 0.4,
+   "words": 10,
+   "file": "S06P1-09_NAR.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P1-09b",
+   "speaker": "MEGHLA",
+   "tags": "[stunned]",
+   "text": "বাবা, তোমার ঘড়ি তো কুড়ি বছর ধরে দশ মিনিট এগিয়ে চলে! আজ ঠিক হলো কী করে?",
+   "direction": "স্তম্ভিত। \"কুড়ি বছর ধরে দশ মিনিট এগিয়ে চলে!\" অবিশ্বাস। প্রশ্নে তোলা।",
+   "pause_after": 0.3,
+   "words": 16,
+   "file": "S06P1-09b_MEGHLA.wav",
+   "est_seconds": 7.0
+  },
+  {
+   "id": "P1-09c",
+   "speaker": "BABA",
+   "tags": "[a little too quick, changing the subject]",
+   "text": "চলত। এখন আর চলে না। চল, তোর মা বসে আছে।",
+   "direction": "একটু বেশি তাড়াতাড়ি, প্রসঙ্গ বদল। \"চলত। এখন আর চলে না।\" এড়িয়ে যাওয়া। \"চল, তোর মা বসে আছে।\" হাঁটা দেওয়ার সুরে।",
+   "pause_after": 0.4,
+   "words": 10,
+   "file": "S06P1-09c_BABA.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P1-10",
+   "speaker": "NAR",
+   "tags": "[warm memory, a little faster]",
+   "text": "বাবার ঘড়ি ছিল এ বাড়ির পুরোনো ঠাট্টা। মা বলতেন,",
+   "direction": "উষ্ণ স্মৃতি, একটু দ্রুত। শেষে \"মা বলতেন,\" নিচু।",
+   "pause_after": 0.15,
+   "words": 9,
+   "file": "S06P1-10_NAR.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P1-11",
+   "speaker": "MA",
+   "tags": "[flashback, teasing]",
+   "text": "তোর বাবার ঘড়ি দেখে সময় বলিস না। আগে দশ মিনিট বাদ দিবি।",
+   "direction": "ফ্ল্যাশব্যাক, খুনসুটি, হাসি।",
+   "pause_after": 0.3,
+   "words": 12,
+   "file": "S06P1-11_MA.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P1-12",
+   "speaker": "BABA",
+   "tags": "[flashback, mock-stubborn, smiling]",
+   "text": "এ ঘড়ি যেমন চলছে, তেমনই চলবে। দোকানদার হোক আর তুমি, কেউ হাত দেবে না।",
+   "direction": "ফ্ল্যাশব্যাক, জেদের ভান, হাসিমুখে।",
+   "pause_after": 0.4,
+   "words": 14,
+   "file": "S06P1-12_BABA.wav",
+   "est_seconds": 6.1
+  },
+  {
+   "id": "P1-13",
+   "speaker": "NAR",
+   "tags": "[quiet]",
+   "text": "রাতে খাওয়ার পর বাবা খবর দেখছিলেন। রান্নাঘরে মেঘলা মাকে ধরল।",
+   "direction": "নিচু, স্বাভাবিক।",
+   "pause_after": 0.2,
+   "words": 10,
+   "file": "S06P1-13_NAR.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P1-14",
+   "speaker": "MEGHLA",
+   "tags": "[low, urgent]",
+   "text": "মা, বাবার ঘড়ি ঠিক হলো কবে? কুড়ি বছর তো কাউকে ছুঁতে দেয়নি।",
+   "direction": "নিচু, জরুরি।",
+   "pause_after": 0.3,
+   "words": 12,
+   "file": "S06P1-14_MEGHLA.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P1-15",
+   "speaker": "MA",
+   "tags": "[casual, then catching herself]",
+   "text": "সে তো তোর বিয়ের পরের সপ্তাহেই। নিজে দোকানে গিয়ে পেছিয়ে এল। জিজ্ঞেস করলাম, বলল, এখন আর দরকার নেই।",
+   "direction": "সাধারণ সুরে শুরু, তারপর থেমে যাওয়া (বেশি বলে ফেলেছেন)। \"দরকার নেই।\" শেষে আস্তে।",
+   "pause_after": 0.3,
+   "words": 18,
+   "file": "S06P1-15_MA.wav",
+   "est_seconds": 7.8
+  },
+  {
+   "id": "P1-16",
+   "speaker": "MEGHLA",
+   "tags": "[puzzled, a little hurt]",
+   "text": "দরকার নেই? কুড়ি বছর কীসের দরকার ছিল, মা?",
+   "direction": "ধাঁধায়, একটু আহত।",
+   "pause_after": 0.3,
+   "words": 8,
+   "file": "S06P1-16_MEGHLA.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P1-17",
+   "speaker": "NAR",
+   "tags": "[a beat, suspicious]",
+   "text": "মা হঠাৎ বাসন মাজতে বসে গেলেন। যে মায়ের পেটে কোনো কথা থাকে না, সেই মা আজ চুপ।",
+   "direction": "ছোট বিরতি, সন্দেহ। \"সেই মা আজ চুপ।\" শেষে থামা।",
+   "pause_after": 0.4,
+   "words": 17,
+   "file": "S06P1-17_NAR.wav",
+   "est_seconds": 8.1
+  },
+  {
+   "id": "P1-18",
+   "speaker": "NAR",
+   "tags": "[hurt, slow]",
+   "text": "ফেরার সময় আরও একটা জিনিস। বিয়ের আগে বাবা রিকশা মিলিয়ে না যাওয়া পর্যন্ত মোড়ে দাঁড়িয়ে থাকতেন। আজ শুভ নেই, তবু দরজা থেকেই বললেন,",
+   "direction": "আহত, ধীর। \"বাবা দরজা থেকেই বিদায় দিলেন\" ব্যথায়।",
+   "pause_after": 0.3,
+   "words": 23,
+   "file": "S06P1-18_NAR.wav",
+   "est_seconds": 11.0
+  },
+  {
+   "id": "P1-19",
+   "speaker": "BABA",
+   "tags": "[mild, warm, from the doorway]",
+   "text": "সাবধানে যাস। পৌঁছে একটা ফোন করিস, কেমন?",
+   "direction": "মৃদু, উষ্ণ, দরজা থেকে (একটু দূরের শব্দ)।",
+   "pause_after": 0.4,
+   "words": 7,
+   "file": "S06P1-19_BABA.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P1-20",
+   "speaker": "MEGHLA",
+   "tags": "[whisper, hurt, in the rickshaw]",
+   "text": "বিয়ের পর কি আমি এ বাড়ির অতিথি হয়ে গেলাম?",
+   "direction": "রিকশায় ফিসফিস, আহত।",
+   "pause_after": 0.4,
+   "words": 9,
+   "file": "S06P1-20_MEGHLA.wav",
+   "est_seconds": 3.9
+  },
+  {
+   "id": "P1-21",
+   "speaker": "NAR",
+   "tags": "[quiet, then sharp]",
+   "text": "রাতে শুভ ঘুমিয়ে। সন্ধের খটকাটা মাথায় ঘুরছিল, তাই মেঘলা শুভর হাতঘড়িটা ফোনের পাশে রাখল। ফোনে সাড়ে দশটা। শুভর ঘড়িতে দশটা চল্লিশ।",
+   "direction": "নিচু, তারপর ধারালো। ঘড়ি আর ফোন মেলানোর মুহূর্ত দ্রুত।",
+   "pause_after": 0.2,
+   "words": 21,
+   "file": "S06P1-21_NAR.wav",
+   "est_seconds": 10.0
+  },
+  {
+   "id": "P1-22",
+   "speaker": "MEGHLA",
+   "tags": "[whisper, stunned]",
+   "text": "দশ মিনিট এগোনো! দেয়ালেরটাও। তাই আজ আমি আগে পৌঁছেছিলাম।",
+   "direction": "ফিসফিস, স্তম্ভিত। \"দশ মিনিট এগোনো!\" ধারালো। \"তাই আজ আমি আগে পৌঁছেছিলাম।\" বুঝে নেওয়া।",
+   "pause_after": 0.4,
+   "words": 9,
+   "file": "S06P1-22_MEGHLA.wav",
+   "est_seconds": 3.9
+  },
+  {
+   "id": "P1-23",
+   "speaker": "NAR",
+   "tags": "[cliffhanger, slow]",
+   "text": "বাবার ঘড়ি থেকে যে দশ মিনিট হারাল, সেটা এখন শুভর কব্জিতে। কুড়ি বছর ওই দশ মিনিট কার জন্য ছিল? আর এখন কার জন্য?",
+   "direction": "ক্লিফহ্যাঙ্গার, ধীর। শেষ প্রশ্ন ঝুলে।",
+   "pause_after": 0.0,
+   "words": 23,
+   "file": "S06P1-23_NAR.wav",
+   "est_seconds": 11.0
+  }
+ ]
+}

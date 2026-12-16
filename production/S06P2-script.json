@@ -1,0 +1,280 @@
+{
+ "series": "S06",
+ "episode": 2,
+ "title": "পর্ব ২ — ভেজা গেট · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "Every Clock in Her House Ran 10 Minutes Fast. Her Mother Finally Told Her Why. | পর্ব ২",
+ "end_card": "কী হলো? জানতে চোখ রাখুন, শেষ পর্ব",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-16); audio pending.",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "MA": "Sharmin (Soft and Easygoing)",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
+  "SHUVO": "Mehedi (Calm Bangla Narrator)"
+ },
+ "lines": [
+  {
+   "id": "P2-01",
+   "speaker": "NAR",
+   "tags": "[hook, low, intrigued]",
+   "text": "বাবার হারানো দশ মিনিট এখন শুভর কব্জিতে।",
+   "direction": "হুক, নিচু, কৌতূহল। \"শুভর কব্জিতে\" শেষে।",
+   "pause_after": 0.2,
+   "words": 7,
+   "file": "S06P2-01_NAR.wav",
+   "est_seconds": 3.3
+  },
+  {
+   "id": "P2-02",
+   "speaker": "NAR",
+   "tags": "[light]",
+   "text": "সকালে চা দিতে দিতে মেঘলা খুব সাধারণ গলায় বলল,",
+   "direction": "হালকা, শেষে \"বলল,\" নিচু।",
+   "pause_after": 0.15,
+   "words": 9,
+   "file": "S06P2-02_NAR.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P2-03",
+   "speaker": "MEGHLA",
+   "tags": "[casual, testing]",
+   "text": "তোমার ঘড়িটা দশ মিনিট ফাস্ট যাচ্ছে। দাও, ঠিক করে দিই।",
+   "direction": "সাধারণ ভান, পরীক্ষা।",
+   "pause_after": 0.3,
+   "words": 10,
+   "file": "S06P2-03_MEGHLA.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P2-04",
+   "speaker": "SHUVO",
+   "tags": "[too quick, panicky]",
+   "text": "না না! মানে, থাক। ফাস্ট থাকলে অফিসে দেরি হয় না।",
+   "direction": "খুব তাড়াতাড়ি, ভয়। \"না না!\" ধরা পড়া। অজুহাত দুর্বল।",
+   "pause_after": 0.3,
+   "words": 10,
+   "file": "S06P2-04_SHUVO.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P2-05",
+   "speaker": "NAR",
+   "tags": "[dry, amused]",
+   "text": "শুভ মিথ্যে বলতে কাঁচা। অফিসে ও রোজই দেরি করে। শুধু একটা জায়গায় কোনোদিন করেনি।",
+   "direction": "শুকনো রসিকতা। \"শুধু একটা জায়গায় কোনোদিন করেনি।\" রহস্যে।",
+   "pause_after": 0.3,
+   "words": 14,
+   "file": "S06P2-05_NAR.wav",
+   "est_seconds": 6.7
+  },
+  {
+   "id": "P2-06",
+   "speaker": "NAR",
+   "tags": "[montage, warm]",
+   "text": "ডাক্তারের চেম্বার থেকে বেরোলে গেটে শুভ। মায়ের বাড়ি থেকে নামলে রিকশার পাশে শুভ। সবসময় আগে।",
+   "direction": "মন্টাজ, উষ্ণ। প্রতিটা দৃশ্য ছোট, \"শুভ\" শব্দে শেষ।",
+   "pause_after": 0.3,
+   "words": 15,
+   "file": "S06P2-06_NAR.wav",
+   "est_seconds": 7.1
+  },
+  {
+   "id": "P2-07",
+   "speaker": "MEGHLA",
+   "tags": "[slow realization]",
+   "text": "আমি সারাজীবন সব জায়গায় দেরি করেছি। অথচ একদিনও একা দাঁড়াতে হয়নি। আগে বাবা, এখন শুভ।",
+   "direction": "ধীরে উপলব্ধি। \"আগে বাবা, এখন শুভ।\" নরম।",
+   "pause_after": 0.3,
+   "words": 15,
+   "file": "S06P2-07_MEGHLA.wav",
+   "est_seconds": 6.5
+  },
+  {
+   "id": "P2-07b",
+   "speaker": "MEGHLA",
+   "tags": "[laughing at herself]",
+   "text": "আর আমি ভাবতাম, বিয়ের পর আমার দেরির রোগ সেরে গেছে!",
+   "direction": "নিজের ওপর হাসি।",
+   "pause_after": 0.4,
+   "words": 10,
+   "file": "S06P2-07b_MEGHLA.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P2-08",
+   "speaker": "NAR",
+   "tags": "[question]",
+   "text": "দুজনের ঘড়িই দশ মিনিট এগোনো। কেন? দুপুরে মেঘলা মাকে ফোন করল।",
+   "direction": "প্রশ্ন। \"কেন?\" একা।",
+   "pause_after": 0.2,
+   "words": 11,
+   "file": "S06P2-08_NAR.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P2-09",
+   "speaker": "MEGHLA",
+   "tags": "[firm, on the phone]",
+   "text": "মা, কাল তুমি চুপ করে গেলে কেন? বাবার ঘড়ি কার জন্য এগোনো ছিল?",
+   "direction": "দৃঢ়, ফোনে।",
+   "pause_after": 0.3,
+   "words": 13,
+   "file": "S06P2-09_MEGHLA.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P2-10",
+   "speaker": "MA",
+   "tags": "[hesitant, then giving in]",
+   "text": "তোর জন্য রে। তুই তখন পাঁচ বছরের, সবে স্কুলে ভর্তি হয়েছিস।",
+   "direction": "দ্বিধা, তারপর বলে ফেলা। \"তোর জন্য রে।\" নরম।",
+   "pause_after": 0.3,
+   "words": 11,
+   "file": "S06P2-10_MA.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P2-11",
+   "speaker": "NAR",
+   "tags": "[flashback, soft, rain]",
+   "text": "সেদিন খুব বৃষ্টি। অফিস থেকে বাবার পৌঁছতে দশ মিনিট দেরি হয়েছিল। স্কুলের গেটের বাইরে সবাই চলে গেছে। ছোট্ট মেঘলা একা দাঁড়িয়ে ভিজছে।",
+   "direction": "ফ্ল্যাশব্যাক, নরম, বৃষ্টির সুর। \"একা দাঁড়িয়ে ভিজছিলি\" ব্যথায়।",
+   "pause_after": 0.3,
+   "words": 22,
+   "file": "S06P2-11_NAR.wav",
+   "est_seconds": 10.5
+  },
+  {
+   "id": "P2-12",
+   "speaker": "MA",
+   "tags": "[voice catching]",
+   "text": "তোর বাবাকে দেখে কাঁদতে কাঁদতে বলেছিলি, তুমি আর কোনোদিন দেরি করবে না তো? সেই রাতেই তোর বাবা ঘড়িটা দশ মিনিট এগিয়ে দিল। কুড়ি বছর আর পেছায়নি।",
+   "direction": "গলা ধরে আসে। ছোট্ট মেঘলার প্রশ্ন মায়ের মুখে, কাঁপা। শেষ বাক্য ধীরে।",
+   "pause_after": 0.5,
+   "words": 26,
+   "file": "S06P2-12_MA.wav",
+   "est_seconds": 11.3
+  },
+  {
+   "id": "P2-13",
+   "speaker": "MEGHLA",
+   "tags": "[stunned, soft]",
+   "text": "আমার তো এসবের কিছুই মনে নেই, মা।",
+   "direction": "স্তম্ভিত, নরম।",
+   "pause_after": 0.3,
+   "words": 7,
+   "file": "S06P2-13_MEGHLA.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P2-14",
+   "speaker": "MA",
+   "tags": "[gentle]",
+   "text": "মনে না থাকাটাই তো তোর বাবা চেয়েছিল। ভয়টা যেন আর কোনোদিন না ফেরে।",
+   "direction": "কোমল।",
+   "pause_after": 0.4,
+   "words": 13,
+   "file": "S06P2-14_MA.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P2-15",
+   "speaker": "NAR",
+   "tags": "[quiet]",
+   "text": "কাল মোড়ে সেই ভয়টা ফিরে এসেছিল। কুড়ি বছর পরে।",
+   "direction": "নিচু। \"কুড়ি বছর পরে।\" আলাদা।",
+   "pause_after": 0.3,
+   "words": 9,
+   "file": "S06P2-15_NAR.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P2-16",
+   "speaker": "MEGHLA",
+   "tags": "[suspicious, a little teasing]",
+   "text": "আর শুভ? ও জানল কী করে, মা? সত্যি করে বলো।",
+   "direction": "সন্দেহ, একটু খুনসুটি।",
+   "pause_after": 0.3,
+   "words": 10,
+   "file": "S06P2-16_MEGHLA.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P2-17",
+   "speaker": "MA",
+   "tags": "[guilty, comic]",
+   "text": "বিয়ের দিন বিদায়ের সময় আমিই বলে ফেলেছিলাম। জানিসই তো, আমার পেটে কথা থাকে না।",
+   "direction": "অপরাধী, কমিক। \"আমার পেটে কথা থাকে না\" নিজের ওপর হাসি।",
+   "pause_after": 0.3,
+   "words": 14,
+   "file": "S06P2-17_MA.wav",
+   "est_seconds": 6.1
+  },
+  {
+   "id": "P2-18",
+   "speaker": "MA",
+   "tags": "[lower, guilty]",
+   "text": "কিন্তু তারপর যা হলো, সেটাও আমার জন্যই। বিয়ের পরের সপ্তাহে তোরা এলি। জামাই বারবার ঘড়ি দেখছিল। তোর বাবা দেখল, জামাইয়ের ঘড়ি আর ওর নিজের ঘড়ি একই সময় দেখাচ্ছে।",
+   "direction": "নিচু, অপরাধী। শেষ বাক্য ধীরে, বোঝানোর সুরে।",
+   "pause_after": 0.3,
+   "words": 28,
+   "file": "S06P2-18_MA.wav",
+   "est_seconds": 12.2
+  },
+  {
+   "id": "P2-19",
+   "speaker": "NAR",
+   "tags": "[the turn, piecing it together]",
+   "text": "মানে, শুভর ঘড়িও দশ মিনিট এগোনো। পরদিন সকালেই বাবা নিজেরটা পেছিয়ে আনলেন।",
+   "direction": "মোড়, টুকরো জোড়া লাগানো।",
+   "pause_after": 0.3,
+   "words": 12,
+   "file": "S06P2-19_NAR.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P2-20",
+   "speaker": "MA",
+   "tags": "[quoting him, aching]",
+   "text": "বলল, এখন ওর জন্য আগে পৌঁছনোর লোক আছে। আমার ছুটি।",
+   "direction": "বাবার কথা মায়ের মুখে, ব্যথায়। \"আমার ছুটি।\" ভারী।",
+   "pause_after": 0.4,
+   "words": 10,
+   "file": "S06P2-20_MA.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P2-21",
+   "speaker": "NAR",
+   "tags": "[aching]",
+   "text": "মেঘলার তো খুশি হওয়ার কথা। কিন্তু কাল দরজায় দাঁড়ানো বাবার মুখটা মনে পড়ল।",
+   "direction": "ব্যথা।",
+   "pause_after": 0.3,
+   "words": 13,
+   "file": "S06P2-21_NAR.wav",
+   "est_seconds": 6.2
+  },
+  {
+   "id": "P2-22",
+   "speaker": "MA",
+   "tags": "[low, sad]",
+   "text": "এখন সকালে উঠে ঘড়িটার দিকে তাকিয়ে বসে থাকে। কোথাও তো আগে পৌঁছনোর নেই।",
+   "direction": "নিচু, দুঃখ।",
+   "pause_after": 0.4,
+   "words": 13,
+   "file": "S06P2-22_MA.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P2-23",
+   "speaker": "NAR",
+   "tags": "[cliffhanger, slow]",
+   "text": "ফোন রেখে মেঘলা অনেকক্ষণ বসে রইল। তারপর একটা ভাবনা এল। কিন্তু তার জন্য বাবার ঘড়িটা হাতে চাই। যে ঘড়ি বাবা কুড়ি বছর কাউকে ছুঁতে দেননি।",
+   "direction": "ক্লিফহ্যাঙ্গার, ধীর। শেষ বাক্য টানটান।",
+   "pause_after": 0.0,
+   "words": 25,
+   "file": "S06P2-23_NAR.wav",
+   "est_seconds": 11.9
+  }
+ ]
+}

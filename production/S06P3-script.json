@@ -1,0 +1,270 @@
+{
+ "series": "S06",
+ "episode": 3,
+ "title": "শেষ পর্ব — দশ মিনিট আগে · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "She Secretly Set Her Father's Watch 10 Minutes Fast Again. Would He Notice? | শেষ পর্ব",
+ "end_card": "সমাপ্ত",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-16); audio pending.",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
+  "BABA": "Habib (Mellow and Grounded)",
+  "SHUVO": "Mehedi (Calm Bangla Narrator)",
+  "MA": "Sharmin (Soft and Easygoing)"
+ },
+ "lines": [
+  {
+   "id": "P3-01",
+   "speaker": "NAR",
+   "tags": "[hook, hushed, tense]",
+   "text": "শনিবার দুপুর দুটো। বাবা স্নানে, ঘড়ি টেবিলে।",
+   "direction": "হুক, চাপা, টানটান। \"বাবা স্নানে, ঘড়ি টেবিলে।\" ছোট দুটো টুকরো।",
+   "pause_after": 0.2,
+   "words": 7,
+   "file": "S06P3-01_NAR.wav",
+   "est_seconds": 3.3
+  },
+  {
+   "id": "P3-02",
+   "speaker": "NAR",
+   "tags": "[tense, slow]",
+   "text": "মেঘলা আজ খবর না দিয়ে এসেছে। বাথরুমে জল পড়ার শব্দ। ঘড়িটা হাতে নিতেই আঙুল কাঁপল। কুড়ি বছর কেউ এটা ছোঁয়নি।",
+   "direction": "টানটান, ধীর। \"আঙুল কাঁপল।\" থেমে।",
+   "pause_after": 0.3,
+   "words": 20,
+   "file": "S06P3-02_NAR.wav",
+   "est_seconds": 9.5
+  },
+  {
+   "id": "P3-03",
+   "speaker": "NAR",
+   "tags": "[a smile]",
+   "text": "রান্নাঘরের দরজায় মা। মুখে আঁচল চাপা, চোখে হাসি।",
+   "direction": "হাসি। \"চোখে হাসি।\" নরম।",
+   "pause_after": 0.2,
+   "words": 8,
+   "file": "S06P3-03_NAR.wav",
+   "est_seconds": 3.8
+  },
+  {
+   "id": "P3-04",
+   "speaker": "MA",
+   "tags": "[whisper, conspiratorial, delighted]",
+   "text": "তাড়াতাড়ি কর। তোর বাবার স্নান সাত মিনিটের বেশি নয়।",
+   "direction": "ষড়যন্ত্রের ফিসফিস, খুশি। \"সাত মিনিটের বেশি নয়\" দ্রুত।",
+   "pause_after": 0.3,
+   "words": 9,
+   "file": "S06P3-04_MA.wav",
+   "est_seconds": 3.9
+  },
+  {
+   "id": "P3-05",
+   "speaker": "NAR",
+   "tags": "[tense, precise]",
+   "text": "মেঘলা দম আটকে কাঁটা ঘোরাল। এক, দুই, তিন… দশ মিনিট সামনে।",
+   "direction": "টানটান, নিখুঁত। \"এক, দুই, তিন…\" গুনে, তারপর \"দশ মিনিট সামনে।\"",
+   "pause_after": 0.3,
+   "words": 11,
+   "file": "S06P3-05_NAR.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P3-06",
+   "speaker": "MEGHLA",
+   "tags": "[whisper, tender]",
+   "text": "তোমার দশ মিনিট তোমাকে ফেরত দিলাম, বাবা।",
+   "direction": "ফিসফিস, কোমল।",
+   "pause_after": 0.3,
+   "words": 7,
+   "file": "S06P3-06_MEGHLA.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P3-07",
+   "speaker": "NAR",
+   "tags": "[quick, comic]",
+   "text": "বাথরুমের দরজা খোলার আগেই ঘড়ি টেবিলে, মা চুলোর সামনে, মেঘলা সোফায়। যেন কিছুই হয়নি।",
+   "direction": "দ্রুত, কমিক। তিনটে জায়গা ঝটপট। \"যেন কিছুই হয়নি।\" হাসি চেপে।",
+   "pause_after": 0.3,
+   "words": 14,
+   "file": "S06P3-07_NAR.wav",
+   "est_seconds": 6.7
+  },
+  {
+   "id": "P3-08",
+   "speaker": "BABA",
+   "tags": "[surprised, pleased, hiding it]",
+   "text": "আরে, তুই? খবর না দিয়ে? তোর মা কিছু রেঁধেছে কিনা দেখি দাঁড়া।",
+   "direction": "অবাক, খুশি, লুকোনো।",
+   "pause_after": 0.3,
+   "words": 12,
+   "file": "S06P3-08_BABA.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P3-09",
+   "speaker": "MEGHLA",
+   "tags": "[casual, carefully]",
+   "text": "সামনের শনিবার একা আসব বাবা। সন্ধে ছটায় মোড়ে নামব। তুমি থাকবে তো?",
+   "direction": "সাধারণ ভান, সাবধানে।",
+   "pause_after": 0.3,
+   "words": 12,
+   "file": "S06P3-09_MEGHLA.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P3-10",
+   "speaker": "BABA",
+   "tags": "[a beat, then soft]",
+   "text": "থাকব রে। ঠিক ছটায় মোড়ে থাকব।",
+   "direction": "ছোট থামা, তারপর নরম।",
+   "pause_after": 0.4,
+   "words": 6,
+   "file": "S06P3-10_BABA.wav",
+   "est_seconds": 2.6
+  },
+  {
+   "id": "P3-11",
+   "speaker": "NAR",
+   "tags": "[a beat, uneasy]",
+   "text": "বাবা ঘড়িটা হাতে পরলেন। একবার তাকালেনও। কিছু বললেন না।",
+   "direction": "ছোট বিরতি, অস্বস্তি। \"কিছু বললেন না।\" ঝুলিয়ে।",
+   "pause_after": 0.4,
+   "words": 9,
+   "file": "S06P3-11_NAR.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P3-12",
+   "speaker": "NAR",
+   "tags": "[night, soft]",
+   "text": "রাতে মেঘলা শুভকে সব বলল। শুভ অনেকক্ষণ চুপ। তারপর ধরা-পড়া ছাত্রের মতো বলল,",
+   "direction": "রাত, নরম। শেষে \"বলল,\" নিচু।",
+   "pause_after": 0.15,
+   "words": 13,
+   "file": "S06P3-12_NAR.wav",
+   "est_seconds": 6.2
+  },
+  {
+   "id": "P3-13",
+   "speaker": "SHUVO",
+   "tags": "[confessing, soft]",
+   "text": "তোমার মা বলেছিলেন, তুমি একা দাঁড়াতে ভয় পাও। তাই বাড়ির সব ঘড়ি দশ মিনিট এগিয়ে রেখেছিলাম। ভেবেছিলাম, তুমি কোনোদিন টের পাবে না।",
+   "direction": "স্বীকারোক্তি, নরম।",
+   "pause_after": 0.4,
+   "words": 22,
+   "file": "S06P3-13_SHUVO.wav",
+   "est_seconds": 9.6
+  },
+  {
+   "id": "P3-14",
+   "speaker": "MEGHLA",
+   "tags": "[teasing, warm]",
+   "text": "টের পেলাম তো। তোমার দেয়ালঘড়ি দেখে জীবনে প্রথম সময়ে বেরোলাম, আর মোড়ে দশ মিনিট একা!",
+   "direction": "খুনসুটি, উষ্ণ।",
+   "pause_after": 0.3,
+   "words": 15,
+   "file": "S06P3-14_MEGHLA.wav",
+   "est_seconds": 6.5
+  },
+  {
+   "id": "P3-15",
+   "speaker": "SHUVO",
+   "tags": "[sheepish laugh]",
+   "text": "তার মানে তুমি সময়ে বেরোলেই আমার সব প্ল্যান মাটি!",
+   "direction": "লাজুক হাসি।",
+   "pause_after": 0.4,
+   "words": 9,
+   "file": "S06P3-15_SHUVO.wav",
+   "est_seconds": 3.9
+  },
+  {
+   "id": "P3-16",
+   "speaker": "NAR",
+   "tags": "[tense, building]",
+   "text": "পরের শনিবার। ঠিক ছটায় মেঘলা রিকশা থেকে নামল। এবার ফোনের ঘড়ি দেখে, এক মিনিটও এদিক-ওদিক নয়।",
+   "direction": "টানটান, জমে ওঠা।",
+   "pause_after": 0.3,
+   "words": 16,
+   "file": "S06P3-16_NAR.wav",
+   "est_seconds": 7.6
+  },
+  {
+   "id": "P3-17",
+   "speaker": "NAR",
+   "tags": "[the payoff, warm]",
+   "text": "মোড়ে বাবা দাঁড়িয়ে। হাতে মিষ্টির প্যাকেট। মুখ দেখে বোঝা যায়, অনেকক্ষণ ধরে আছেন। ঠিক দশ মিনিট।",
+   "direction": "প্রতিদান, উষ্ণ। \"ঠিক দশ মিনিট।\" আলাদা, হাসিমুখে।",
+   "pause_after": 0.4,
+   "words": 16,
+   "file": "S06P3-17_NAR.wav",
+   "est_seconds": 7.6
+  },
+  {
+   "id": "P3-18",
+   "speaker": "BABA",
+   "tags": "[gruff, pretending to scold, warm underneath]",
+   "text": "এক সপ্তাহ ধরে ঘড়িটা দশ মিনিট এগিয়ে চলছে। জানি কে হাত দিয়েছে।",
+   "direction": "রাগী ভান, ভেতরে উষ্ণ।",
+   "pause_after": 0.3,
+   "words": 12,
+   "file": "S06P3-18_BABA.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P3-19",
+   "speaker": "MEGHLA",
+   "tags": "[soft, smiling]",
+   "text": "জানো? তাহলে এক সপ্তাহে একবারও পেছাওনি কেন, বাবা?",
+   "direction": "নরম, হাসিমুখে।",
+   "pause_after": 0.4,
+   "words": 8,
+   "file": "S06P3-19_MEGHLA.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P3-20",
+   "speaker": "BABA",
+   "tags": "[slowly, the truth]",
+   "text": "সেদিন জামাইয়ের ঘড়ি দেখে ভেবেছিলাম, আমার ছুটি হলো। কুড়ি বছরে প্রথম ছুটি। ছুটিটা ভালো লাগেনি রে।",
+   "direction": "ধীরে, সত্যি কথা। \"ছুটিটা ভালো লাগেনি রে।\" সবচেয়ে নরম।",
+   "pause_after": 0.6,
+   "words": 16,
+   "file": "S06P3-20_BABA.wav",
+   "est_seconds": 7.0
+  },
+  {
+   "id": "P3-21",
+   "speaker": "MEGHLA",
+   "tags": "[teary, playful]",
+   "text": "আমি তো এখনো দেরি করি, বাবা। আমার দুজন আগে-আসা লোক লাগে। একজনে হবে না।",
+   "direction": "চোখে জল, খুনসুটি।",
+   "pause_after": 0.4,
+   "words": 14,
+   "file": "S06P3-21_MEGHLA.wav",
+   "est_seconds": 6.1
+  },
+  {
+   "id": "P3-22",
+   "speaker": "BABA",
+   "tags": "[laughing, gruff]",
+   "text": "চল চল, তোর মা চা বসিয়েছে। দেরি করলে আবার বকবে।",
+   "direction": "হাসি, রাগী ভান।",
+   "pause_after": 0.4,
+   "words": 10,
+   "file": "S06P3-22_BABA.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P3-23",
+   "speaker": "NAR",
+   "tags": "[final image, slow, warm]",
+   "text": "এখন শনিবার সন্ধেয় গলির মোড়ে দুটো ঘড়ি দশ মিনিট এগিয়ে চলে। একটা পুরোনো, একটা নতুন। আসার সময় বাবা, ফেরার সময় শুভ। আর মেঘলা? এখনো দেরি করে। কিন্তু আর কোনোদিন একা দাঁড়ায় না।",
+   "direction": "শেষ ছবি, ধীর, উষ্ণ। শেষ বাক্য নামিয়ে থামা। পরে ২ সে. নীরবতা, তারপর \"সমাপ্ত\"।",
+   "pause_after": 0.0,
+   "words": 32,
+   "file": "S06P3-23_NAR.wav",
+   "est_seconds": 15.2
+  }
+ ]
+}
