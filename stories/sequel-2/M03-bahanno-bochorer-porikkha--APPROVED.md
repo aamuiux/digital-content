@@ -291,6 +291,38 @@
 - **নতুন জিনিস (`research/elements.js`-এ যোগ লাগবে):** ঝরনা কলম, অ্যাডমিট কার্ড (নতুন আর পুরোনো), ফোনে অনলাইন ক্লাসের পর্দা, পরীক্ষাকেন্দ্রের গেট আর বেঞ্চ, দেয়ালে ফলের প্রিন্ট।
 - **সংবেদনশীলতা:** কোনো অসুখ নেই, ঝগড়ায় গালাগাল নেই। বাবার কথা কড়া কিন্তু অপমানজনক শব্দ নেই; শেষে নিজের ভুল মানেন। কোনো প্রতিষ্ঠানের আসল নাম নেই ("উন্মুক্ত বিশ্ববিদ্যালয়" সাধারণ নাম, দুই দেশেই আছে)।
 
+## ব্যাকগ্রাউন্ড মিউজিকের প্রম্পট (Google Flow Music)
+
+> নিয়ম ২১ (CLAUDE.md, ২০২৬-১২-১৬): প্রতিটা পর্বের জন্য আলাদা গান, কিন্তু সিরিজজুড়ে একই বাদ্যযন্ত্রের রং আর একটা ছোট চেনা সুর। প্রম্পট ইংরেজিতে। গানের সময়ের নির্দেশ মডেল পুরোপুরি না মানলেও চলবে, ওঠানামা এডিটে মেলানো হবে। মিক্সের মান: গানের নরম অংশ তোলা, কণ্ঠের ~১১ dB নিচে, কথার সময় ~৪ dB নামে (decision-log #৯৯, `production/video/s01p1/mix_bgm.py`)। গান পর্বের চেয়ে একটু লম্বা হলে ভালো। ফাইলের নামে পর্ব লিখবেন, যেমন `M03P1-....mp3`।
+
+**সিরিজের রং:** সিকুয়েল ২-এর রং (M01–M06 সবগুলোতে একই, সিকুয়েল ১ থেকে আলাদা): নরম পিয়ানো, নাইলন-তারের গিটার, উষ্ণ স্ট্রিং, হালকা বাঁশি, মজার অংশে পিৎজিকাটো। চেনা সুর: গিটারের ৪ নোটের সুর, যেন পুরোনো বাড়ির উঠোন।
+
+**বাদ দেওয়ার তালিকা (প্রতিটা প্রম্পটের সঙ্গে, negative prompt থাকলে):**
+```
+vocals, singing, humming, choir, lyrics, drums, percussion, beat, tabla rhythm, electronic synth, EDM, upbeat pop, bright bells, loud climax, distortion, sudden loud hits
+```
+
+### পর্ব ১ — ফোনের তালা
+মেজাজ: বাহান্ন বছরে মায়ের ফোনে পাসওয়ার্ডের মজার রহস্য, অয়নের গোয়েন্দাগিরি, আঙুলে কালি, বাবার গাল ফোলানো, রাতের ফিসফিস নজরদারি, অনলাইন ক্লাসের চমক, শেষে পেছনে কারো গলা।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 30 seconds, 88 BPM, G major with sneaky minor turns, a light-hearted family mystery. Shape: open puzzled and playful, a sneaky pizzicato motif, a mother with a phone password, 15 seconds. At 15 seconds conspiratorial sibling whispers, tiptoeing guitar. At 45 seconds teasing, ink on a finger, small comic stabs. At 1:03 a sulky father behind a newspaper, a grumpy low phrase, funny. At 1:24 a night-time stakeout, hushed suspense. At 1:31 the reveal, a warm surprised phrase, an online class, the 4-note guitar motif softly. At 1:55 a new clue, curious flute. End on a sudden held note, someone behind them. Sequel palette: soft piano, nylon-string guitar, warm strings, a gentle bansuri (bamboo flute), light pizzicato for the comic moments, and a 4-note guitar motif like an old family courtyard. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
+### পর্ব ২ — চায়ের টেবিলের হাসি
+মেজাজ: চায়ের টেবিলে হাসি, তারপর খোঁচা, বাবার আহত অহংকার, মায়ের চুপ করে উঠে যাওয়া, দিদার শুকনো রসিকতা, বাবার মজার প্রস্থান, পুরোনো অ্যাডমিট কার্ডের নস্টালজিয়া, শেষে মায়ের হার মানা।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 40 seconds, 72 BPM, C major souring to A minor, laughter that turns into hurt, then nostalgia. Shape: open with light laughter, a cheerful guitar, 20 seconds. At 24 seconds the sting: the music stops, then cold low strings, wounded pride. At 53 seconds a mother quietly leaves the table, a lonely piano. At 1:01 great-grandmother's dry humour, a cheeky pizzicato. At 1:16 comic, a father storming off with a chessboard, a little bouncy phrase. At 1:24 tender memories, a young woman's unfinished degree, slow strings and flute. At 1:48 nostalgic discovery, a faded admit card, the 4-note guitar motif. At 2:05 defeated, very soft. End unresolved. Sequel palette: soft piano, nylon-string guitar, warm strings, a gentle bansuri (bamboo flute), light pizzicato for the comic moments, and a 4-note guitar motif like an old family courtyard. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
+### শেষ পর্ব — বাবার কলম
+মেজাজ: পরীক্ষার সকালের টান, মেঘলার ক্ষমা চাওয়া, দরজায় বাবার কলম হাতে উষ্ণ চমক, পরীক্ষাকেন্দ্রের গেটে মজা, ঘণ্টা বাজার স্বস্তি, দুই মাস পরে ফলের আনন্দ, শেষে কোমল সমাপ্তি।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 45 seconds, 80 BPM, starts in A minor and resolves to D major, nervous, then warm, funny and proud. Shape: open tense, exam morning, quick restless piano, 10 seconds. At 10 seconds a daughter's apology, soft and sincere strings. At 31 seconds a warm reveal: a father at the door with his old pen, the 4-note guitar motif in major, tender. At 1:08 comic, a father waiting at the exam gate, playful pizzicato and flute. At 1:42 tension and release, a bell, a bright lift. At 2:03 two months later, proud joy, full warm strings. End softly on a gentle major chord. Sequel palette: soft piano, nylon-string guitar, warm strings, a gentle bansuri (bamboo flute), light pizzicato for the comic moments, and a 4-note guitar motif like an old family courtyard. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
 ## নিজের কড়া রিভিউ (জমা দেওয়ার আগে, মাপা)
 
 ### মাপ (`make_m03.py`, `--dry`; কথক ২.১, বাকিরা ২.৩ শব্দ/সে., লাইনের মাঝে ০.৩৫ সে.)

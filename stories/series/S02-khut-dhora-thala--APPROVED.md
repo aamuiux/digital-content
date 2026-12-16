@@ -279,6 +279,38 @@
 
 ---
 
+## ব্যাকগ্রাউন্ড মিউজিকের প্রম্পট (Google Flow Music)
+
+> নিয়ম ২১ (CLAUDE.md, ২০২৬-১২-১৬): প্রতিটা পর্বের জন্য আলাদা গান, কিন্তু সিরিজজুড়ে একই বাদ্যযন্ত্রের রং আর একটা ছোট চেনা সুর। প্রম্পট ইংরেজিতে। গানের সময়ের নির্দেশ মডেল পুরোপুরি না মানলেও চলবে, ওঠানামা এডিটে মেলানো হবে। মিক্সের মান: গানের নরম অংশ তোলা, কণ্ঠের ~১১ dB নিচে, কথার সময় ~৪ dB নামে (decision-log #৯৯, `production/video/s01p1/mix_bgm.py`)। গান পর্বের চেয়ে একটু লম্বা হলে ভালো। ফাইলের নামে পর্ব লিখবেন, যেমন `S02P1-....mp3`।
+
+**সিরিজের রং:** নরম পিয়ানো, উষ্ণ স্ট্রিং, বাঁশির (bansuri) সুর, মজার অংশে পিৎজিকাটো স্ট্রিং। চেনা সুর: বাঁশির ছোট ৩ নোটের ডাক, যেন মায়ের রান্নাঘরের স্মৃতি।
+
+**বাদ দেওয়ার তালিকা (প্রতিটা প্রম্পটের সঙ্গে, negative prompt থাকলে):**
+```
+vocals, singing, humming, choir, lyrics, drums, percussion, beat, tabla rhythm, electronic synth, EDM, upbeat pop, bright bells, loud climax, distortion, sudden loud hits
+```
+
+### পর্ব ১ — বউমার খুঁত
+মেজাজ: টানটান হুক (খুঁতের খাতা), প্রথম রবিবারের উষ্ণতা, সাত রবিবারের খুঁতের মজার ছন্দ, মেঘলার কষ্ট, রহস্য বাড়ে, শেষে ঠান্ডা থামা।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 30 seconds, 72 BPM, E minor, a domestic mystery with a dry comic streak. Shape: open with a tense, low string hold and two careful piano notes, a secret notebook, 7 seconds. Then warm and inviting for 25 seconds, the first family Sunday lunch, the 3-note bansuri motif. At 40 seconds a dry, rhythmic, slightly comic pizzicato pattern that repeats like a list of faults, a little stubborn. At 1:10 soft and hurt, piano alone. At 1:35 curious again, light questioning flute. At 1:50 fear creeps in with low strings. Last 15 seconds: everything stops on a cold, quiet unresolved note. Series palette: soft piano, warm strings, a gentle bansuri (Indian bamboo flute) carrying a short 3-note calling motif like a kitchen memory, and light pizzicato strings for the comic moments. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
+### পর্ব ২ — সোমবারের রান্নাঘর
+মেজাজ: ধরা পড়ার পরের ঠাট্টা, মালতী মাসির ফিসফিস খবরে কৌতূহল, শাশুড়ির লুকোনো রান্নার রহস্য, গলার কাঁপুনিতে নরম মোড়, শেষে চোখের জলের দাগে ভারী থামা।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 40 seconds, 70 BPM, D minor, curious and gossipy, then quietly emotional. Shape: open with a sharp, ironic little piano phrase, 15 seconds. From 15 seconds a whispery, mischievous pizzicato with a playful flute, a secret told by the house help. At 45 seconds uneasy, slower strings, why would she hide this. At 1:15 a determined, gently building line. At 1:40 soft, the 3-note bansuri motif almost trembling, a voice that shakes. At 2:05 very quiet piano and low cello, an old handwritten note with tear stains. End suspended on an unresolved chord, longing for a mother. Series palette: soft piano, warm strings, a gentle bansuri (Indian bamboo flute) carrying a short 3-note calling motif like a kitchen memory, and light pizzicato strings for the comic moments. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
+### শেষ পর্ব — মায়ের মতো
+মেজাজ: দরজার নিচে ধোঁয়ায় জরুরি শুরু, শাশুড়ির স্বীকারোক্তিতে কান্না, মৌরির স্মৃতি, বন্ধ রান্নাঘরে দুজনের উষ্ণতা, শেষে রবিবারের টেবিলে হাসি।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 40 seconds, 70 BPM, starts in D minor and resolves to F major, urgent then tender, ending warm and smiling. Shape: open urgent and low, a quick tremolo, smoke under a kitchen door, 15 seconds. At 18 seconds everything softens to piano and cello, a stern woman finally speaking about her mother; an aching slow melody. At 1:05 a small embarrassed smile in the music, a light flute phrase. At 1:30 the 3-note bansuri motif returns full and tender, a scent remembered. From 1:40 warm, flowing strings, two women cooking together. At 2:00 light, playful pizzicato for a family laughing at the table. End on a warm, open major chord. Series palette: soft piano, warm strings, a gentle bansuri (Indian bamboo flute) carrying a short 3-note calling motif like a kitchen memory, and light pizzicato strings for the comic moments. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
 ## সংস্করণ ৩.২-এর পরিবর্তন (২০২৬-১২-১৬, ✅ ব্যবহারকারীর অনুমোদনে: "তোমার সিদ্ধান্তের ৩টা পয়েন্ট অনুযায়ী এগিয়ে যাও")
 ভয়েসওভার স্ক্রিপ্টের কড়া রিভিউ থেকে প্রস্তাব (`production/voiceover-scripts-S02-S07-summary.md`), লেখার মানে বা সূত্র বদলায়নি। কারণ: ২-৫ শব্দের লাইনে ElevenLabs-এর সুর গোলমাল (নিয়ম ১০), কথক টানা ২১ সে., পর্ব ২-এ জোরালো মুহূর্তের ফাঁক ২০.৫ সে. আর ধীর হিসাবে ২:৫০।
 

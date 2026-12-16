@@ -328,6 +328,38 @@
 
 ---
 
+## ব্যাকগ্রাউন্ড মিউজিকের প্রম্পট (Google Flow Music)
+
+> নিয়ম ২১ (CLAUDE.md, ২০২৬-১২-১৬): প্রতিটা পর্বের জন্য আলাদা গান, কিন্তু সিরিজজুড়ে একই বাদ্যযন্ত্রের রং আর একটা ছোট চেনা সুর। প্রম্পট ইংরেজিতে। গানের সময়ের নির্দেশ মডেল পুরোপুরি না মানলেও চলবে, ওঠানামা এডিটে মেলানো হবে। মিক্সের মান: গানের নরম অংশ তোলা, কণ্ঠের ~১১ dB নিচে, কথার সময় ~৪ dB নামে (decision-log #৯৯, `production/video/s01p1/mix_bgm.py`)। গান পর্বের চেয়ে একটু লম্বা হলে ভালো। ফাইলের নামে পর্ব লিখবেন, যেমন `S06P1-....mp3`।
+
+**সিরিজের রং:** নরম পিয়ানো, সেলো, উষ্ণ স্ট্রিং; ঘড়ির টিকটিকের মতো হালকা পিৎজিকাটো (আসল টিকটিক শব্দ নয়)। চেনা সুর: পিয়ানোর ৪ নোটের সুর, যেন বাবার ঘড়ির কাঁটা।
+
+**বাদ দেওয়ার তালিকা (প্রতিটা প্রম্পটের সঙ্গে, negative prompt থাকলে):**
+```
+vocals, singing, humming, choir, lyrics, drums, percussion, beat, tabla rhythm, electronic synth, EDM, upbeat pop, bright bells, loud climax, distortion, sudden loud hits
+```
+
+### পর্ব ১ — ঠিক ছটা
+মেজাজ: কুড়ি বছরে প্রথম বাবার দেরিতে অস্বস্তি, পুরোনো ভয়, স্বস্তি আর ধাঁধা, ঘড়ি নিয়ে উষ্ণ ঠাট্টার স্মৃতি, মায়ের চুপ করে যাওয়ায় সন্দেহ, অতিথি হয়ে যাওয়ার কষ্ট, শেষে শুভর ঘড়িতে দশ মিনিটের ধাক্কা।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 40 seconds, 66 BPM, D minor, uneasy waiting, gentle nostalgia, and a quiet puzzle. Shape: open with the clock-like pizzicato slightly out of step, uneasy, 15 seconds. At 20 seconds an old fear, a child waiting alone, a thin high string. At 30 seconds relief, then puzzlement, the 4-note watch motif. At 1:01 a warm teasing family memory, light and smiling. At 1:40 suspicion, a mother suddenly busy, hesitant piano. At 1:50 hurt, feeling like a guest in her own home, a soft cello. At 2:15 a sharp realisation, the pizzicato returns ten steps ahead. End on a suspended question. Series palette: soft piano, cello, warm strings, a light clock-like pizzicato pattern (not a real ticking sound), and a 4-note piano motif like the hands of a father's old watch. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
+### পর্ব ২ — ভেজা গেট
+মেজাজ: শুভর ঘড়ি নিয়ে হালকা মজা, প্রতিটা জায়গায় আগে পৌঁছনোর উষ্ণ মন্তাজ, মায়ের ফোনে বৃষ্টির দুপুরের ফ্ল্যাশব্যাক, মায়ের মজার স্বীকারোক্তি, শেষে বাবার একা সকালের ব্যথা।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 40 seconds, 68 BPM, F major turning to D minor, light and amused, then a rainy, aching flashback. Shape: open intrigued and light, playful pizzicato, a husband who cannot lie, 25 seconds. At 25 seconds a warm montage, someone always waiting at the gate, gentle guitar-like piano. At 45 seconds a question. At 1:00 a soft rainy flashback: falling piano notes like raindrops, a small child alone at a school gate, strings swelling gently. At 1:37 a small comic confession, a light flute-like phrase. At 2:05 aching, a father alone with his watch in the morning, a slow cello and the 4-note watch motif. End quiet and unresolved. Series palette: soft piano, cello, warm strings, a light clock-like pizzicato pattern (not a real ticking sound), and a 4-note piano motif like the hands of a father's old watch. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
+### শেষ পর্ব — দশ মিনিট আগে
+মেজাজ: স্নানের সাত মিনিটে ঘড়ির কাঁটা ঘোরানোর টানটান মজা, শুভর স্বীকারোক্তি, পরের শনিবার মোড়ে বাবা, আবেগের শিখর, শেষে মোড়ে দুজনের উষ্ণ ছবি।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 30 seconds, 72 BPM, starts in D minor and resolves to D major, playful tension, then deep warmth. Shape: open hushed and tense, precise clock-like pizzicato, quickly turning the hands of a watch, 30 seconds; a little comic. At 30 seconds a quick comic hide, bouncy strings. At 56 seconds night, soft piano, a husband's confession, tender. At 1:24 building anticipation, the pizzicato steady and on time. At 1:32 the payoff: warm strings, a father already waiting at the corner. At 1:50 teary and playful, cello. End warm and peaceful, the 4-note watch motif in major, soft open chord. Series palette: soft piano, cello, warm strings, a light clock-like pizzicato pattern (not a real ticking sound), and a 4-note piano motif like the hands of a father's old watch. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
 ## নিজের কড়া রিভিউ (জমা দেওয়ার আগে, মাপা)
 মাপ: `python3 production/tools/make_s06.py -v` আর `--dry` (কথক ২.১ শব্দ/সে., বাকিরা ২.৩, প্রতি লাইনের পর ০.৩৫ সে.)।
 

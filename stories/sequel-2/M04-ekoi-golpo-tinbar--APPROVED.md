@@ -296,6 +296,38 @@
 - **নতুন জিনিস (`research/elements.js`-এ যোগ লাগবে):** দাবার বোর্ড আর গুটি (S01-এ থাকলে সেখান থেকে), বাজারের থলে, ওষুধের সাপ্তাহিক বাক্স (দিনের নাম লেখা), রিপোর্টের খাম, ডাক্তারের চেম্বার, ১৯৯০-এর চায়ের দোকান (ফ্ল্যাশব্যাক)।
 - **সংবেদনশীলতা:** রোগের বিবরণ নেই; "পাগল" শব্দটা শুধু বাবার নিজের জেদের মুখে (P1-20), কাউকে অপমান করতে নয়, আর শেষে সেটার উল্টো বার্তা। ডাক্তার নিশ্চয়তা দেন না, "ঠিক হয়ে যাওয়ার কথা"।
 
+## ব্যাকগ্রাউন্ড মিউজিকের প্রম্পট (Google Flow Music)
+
+> নিয়ম ২১ (CLAUDE.md, ২০২৬-১২-১৬): প্রতিটা পর্বের জন্য আলাদা গান, কিন্তু সিরিজজুড়ে একই বাদ্যযন্ত্রের রং আর একটা ছোট চেনা সুর। প্রম্পট ইংরেজিতে। গানের সময়ের নির্দেশ মডেল পুরোপুরি না মানলেও চলবে, ওঠানামা এডিটে মেলানো হবে। মিক্সের মান: গানের নরম অংশ তোলা, কণ্ঠের ~১১ dB নিচে, কথার সময় ~৪ dB নামে (decision-log #৯৯, `production/video/s01p1/mix_bgm.py`)। গান পর্বের চেয়ে একটু লম্বা হলে ভালো। ফাইলের নামে পর্ব লিখবেন, যেমন `M04P1-....mp3`।
+
+**সিরিজের রং:** সিকুয়েল ২-এর রং (M01–M06 সবগুলোতে একই, সিকুয়েল ১ থেকে আলাদা): নরম পিয়ানো, নাইলন-তারের গিটার, উষ্ণ স্ট্রিং, হালকা বাঁশি, মজার অংশে পিৎজিকাটো। চেনা সুর: গিটারের ৪ নোটের সুর, যেন পুরোনো বাড়ির উঠোন।
+
+**বাদ দেওয়ার তালিকা (প্রতিটা প্রম্পটের সঙ্গে, negative prompt থাকলে):**
+```
+vocals, singing, humming, choir, lyrics, drums, percussion, beat, tabla rhythm, electronic synth, EDM, upbeat pop, bright bells, loud climax, distortion, sudden loud hits
+```
+
+### পর্ব ১ — এক সন্ধেয় তিনবার
+মেজাজ: বাবার প্রিয় দাবার গল্পের উষ্ণ নস্টালজিয়া, অয়নের ঠাট্টায় মজা, দ্বিতীয়বার একই গল্পে অস্বস্তি, মা হাসেন না, তৃতীয়বারে ভয়, শেষে "আমি পাগল হইনি"-এর রাগে থামা।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 35 seconds, 70 BPM, G major slowly darkening to E minor, a warm old story that becomes worrying when it repeats. Shape: open with a warm, nostalgic 'story theme' on guitar and flute, an old chess tale from 1990, 30 seconds. At 30 seconds light comedy, a teenage joke, a playful pizzicato. At 55 seconds the same story theme returns exactly, but now a little uneasy, strings hold a dissonant note underneath. At 1:20 a mother does not laugh, the music thins. At 1:40 the story theme a third time, slower and fragile. At 2:00 worry, low cello. End on a sharp, quiet cut: a proud father's anger, an unresolved chord. Sequel palette: soft piano, nylon-string guitar, warm strings, a gentle bansuri (bamboo flute), light pizzicato for the comic moments, and a 4-note guitar motif like an old family courtyard. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
+### পর্ব ২ — কিস্তিমাত
+মেজাজ: তিন দিন ডাক্তারের নাম না শোনা, রাগের নিচে ভয়, ঠাকুরদার শেষ দুবছরের দুঃখ, "শেষ কবে গল্প পুরো শুনেছিস", অয়নের দাবার বাজির টান, অয়নের জয়, বাবা গুটি আবার সাজান।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 35 seconds, 68 BPM, D minor, stubborn fear, an old family sorrow, and a chess game that decides everything. Shape: open stubborn and tense, firm low strings, three days of refusal, 15 seconds. At 20 seconds fear beneath anger, the music softens. At 40 seconds a grandfather who forgot everything in his last years: a slow, aching flute over soft strings. At 1:05 a mother's question, gentle piano, the 4-note guitar motif. At 1:25 a chess bet: a slow, patient pulse of pizzicato, rising tension like a ticking clock, move by move. At 2:05 checkmate, a sudden hush. End with dignity: a father quietly setting up the pieces again, a calm, unresolved chord. Sequel palette: soft piano, nylon-string guitar, warm strings, a gentle bansuri (bamboo flute), light pizzicato for the comic moments, and a 4-note guitar motif like an old family courtyard. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
+### শেষ পর্ব — গল্পের শেষটা
+মেজাজ: রিপোর্টের খাম টেবিলে, অপেক্ষার টান, ভিটামিনের ঘাটতি, স্বস্তি, প্রথমবার গল্পের শেষ লাইন শোনা (আবেগের শিখর), শেষে প্রতি শনিবার একটা গল্পের উষ্ণ নিয়ম।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 35 seconds, 70 BPM, starts in E minor and resolves to G major, anxious waiting, relief, and a story finally heard to the end. Shape: open tense and quiet, a doctor's envelope, sustained strings, 20 seconds. At 25 seconds careful waiting, slow piano. At 45 seconds relief, the music exhales into warm strings, something that can be treated. At 1:10 a family that finally listens: the old 'story theme' on guitar and flute returns, complete for the first time. At 1:40 the emotional peak, the last line of the story, strings swell gently. From 2:05 warm and settled, a new Saturday ritual, the 4-note guitar motif in major. End on a soft, content major chord. Sequel palette: soft piano, nylon-string guitar, warm strings, a gentle bansuri (bamboo flute), light pizzicato for the comic moments, and a 4-note guitar motif like an old family courtyard. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
 ## নিজের কড়া রিভিউ (জমা দেওয়ার আগে, মাপা)
 
 ### মাপ (`make_m04.py`, `--dry`; কথক ২.১, বাকিরা ২.৩ শব্দ/সে., লাইনের মাঝে ০.৩৫ সে.)

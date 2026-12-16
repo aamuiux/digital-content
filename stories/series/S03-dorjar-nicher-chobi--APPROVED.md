@@ -277,6 +277,38 @@
 
 ---
 
+## ব্যাকগ্রাউন্ড মিউজিকের প্রম্পট (Google Flow Music)
+
+> নিয়ম ২১ (CLAUDE.md, ২০২৬-১২-১৬): প্রতিটা পর্বের জন্য আলাদা গান, কিন্তু সিরিজজুড়ে একই বাদ্যযন্ত্রের রং আর একটা ছোট চেনা সুর। প্রম্পট ইংরেজিতে। গানের সময়ের নির্দেশ মডেল পুরোপুরি না মানলেও চলবে, ওঠানামা এডিটে মেলানো হবে। মিক্সের মান: গানের নরম অংশ তোলা, কণ্ঠের ~১১ dB নিচে, কথার সময় ~৪ dB নামে (decision-log #৯৯, `production/video/s01p1/mix_bgm.py`)। গান পর্বের চেয়ে একটু লম্বা হলে ভালো। ফাইলের নামে পর্ব লিখবেন, যেমন `S03P1-....mp3`।
+
+**সিরিজের রং:** সেলেস্তা বা মিউজিক-বক্সের মতো নরম পিয়ানো, উষ্ণ স্ট্রিং, হার্প। রাতের ঘুমপাড়ানি ধাঁচ। চেনা সুর: ৪ নোটের ঘুমপাড়ানি সুর, যেন দূরের জানলার আলো।
+
+**বাদ দেওয়ার তালিকা (প্রতিটা প্রম্পটের সঙ্গে, negative prompt থাকলে):**
+```
+vocals, singing, humming, choir, lyrics, drums, percussion, beat, tabla rhythm, electronic synth, EDM, upbeat pop, bright bells, loud climax, distortion, sudden loud hits
+```
+
+### পর্ব ১ — হলুদ জানলা
+মেজাজ: রহস্যময় হুক (দরজার নিচে ছবি), কৌতূহল, নতুন পাড়ার একা লাগা, ধীরে ভয় (কেউ রাতে দেখে), অপরাধবোধের ঠান্ডা ধাক্কা, শেষে নিস্তব্ধতা।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 30 seconds, 66 BPM, B minor, a gentle night-time mystery that slowly turns uneasy. Shape: open with the 4-note lullaby motif on music box, mysterious and innocent, 5 seconds. Then curious and light for 15 seconds, a child's drawing. At 25 seconds lonely, a slow piano melody, new neighbourhood. At 45 seconds curiosity rising, harp arpeggios. From 1:00 unease grows, low strings, someone is watching at night. At 1:10 a fear peak, quiet but tense, a low held dissonance. At 1:50 a cold chill, the music box slowing down. End in near silence, one fading high note, no drawing came. Series palette: soft celesta or music-box-like piano, warm strings, gentle harp, a night-time lullaby colour, and a simple 4-note lullaby motif like a distant lit window. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
+### পর্ব ২ — আলো আন্টি
+মেজাজ: ভোরে ওত পেতে অপেক্ষার টান, খোঁজ, নুসরাতের সঙ্গে আলাপে অবাক মোড়, ভয় থেকে অপরাধবোধ, বাচ্চাদের ঘরে নরম আবিষ্কার, রাফির অভিমান, শেষে বাবার ছবিতে প্রশ্ন।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 35 seconds, 64 BPM, F-sharp minor turning to A major in the tender moments, suspense melting into tenderness and guilt. Shape: open hushed and waiting before dawn, low string tremolo, 20 seconds of patient tension. At 25 seconds searching, careful piano steps. At 40 seconds a surprised, warm turn, a small smile in the harp. At 1:05 the warmth cools into guilt, slow descending piano. At 1:20 discovery, a children's room by a window, the 4-note lullaby motif on celesta, very tender. At 1:45 a hurt child, a fragile cello line. At 2:05 a quiet question, a framed photo of a father far away; end unresolved. Series palette: soft celesta or music-box-like piano, warm strings, gentle harp, a night-time lullaby colour, and a simple 4-note lullaby motif like a distant lit window. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
+### শেষ পর্ব — দুটো জানলা
+মেজাজ: দূরে যাওয়া ট্যাক্সির স্মৃতি, নুসরাতের ক্লান্ত সত্যি, ঝড়ের রাতের গল্প, মিমির আঁকা প্রথম মানুষ (আবেগের শিখর), টর্চ তিনবার জ্বলা-নেভা, আনন্দ, শেষে ঘুমপাড়ানি।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 55 seconds, 64 BPM, starts in D minor and resolves to D major, emotional and tender, ending in a peaceful lullaby. Shape: open with a soft memory, a taxi light fading, warm strings, 10 seconds. At 10 seconds tired honesty, simple piano. At 30 seconds a stormy night story, the strings build gently with harp, never loud. At 1:05 the emotional peak, a child's first drawing of a person: cello and celesta together, aching and warm. At 1:25 hopeful, a promise of a light at ten o'clock. At 1:57 suspense, three soft piano pulses like a torch blinking, then joy, bright harp. From 2:15 the 4-note lullaby motif in major, sleepy and peaceful; end on a soft open chord. Series palette: soft celesta or music-box-like piano, warm strings, gentle harp, a night-time lullaby colour, and a simple 4-note lullaby motif like a distant lit window. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
 ## সংস্করণ ৩.২-এর পরিবর্তন (২০২৬-১২-১৬, ✅ ব্যবহারকারীর অনুমোদনে: "তোমার সিদ্ধান্তের ৩টা পয়েন্ট অনুযায়ী এগিয়ে যাও")
 ভয়েসওভার স্ক্রিপ্টের কড়া রিভিউ থেকে প্রস্তাব (`production/voiceover-scripts-S02-S07-summary.md`), কারণ: তিন পর্বেই কথক টানা ২১–২৪ সে. (সীমা ২০), শেষ পর্ব ধীর হিসাবে ৩:০৯ (সীমা ৩:০০), "পোড়ো" উচ্চারণের ঝুঁকি।
 

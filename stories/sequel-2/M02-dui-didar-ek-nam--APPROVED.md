@@ -290,6 +290,38 @@
 - **নতুন চরিত্রের ডিজাইন:** লাগবে না। নবজাতক `baby()` (হলুদ কাঁথা) আগে থেকেই আছে। ফ্ল্যাশব্যাকে মুখ দেখানো হয় না।
 - **সংবেদনশীলতা:** শিশুর মৃত্যু শুধু এক বাক্যে, নরমভাবে ("পাঁচ বছর বয়সে জ্বরে চলে গিয়েছিল"), কোনো বিবরণ নেই। ঝগড়ায় গালাগাল নেই। শেষটা হাসির।
 
+## ব্যাকগ্রাউন্ড মিউজিকের প্রম্পট (Google Flow Music)
+
+> নিয়ম ২১ (CLAUDE.md, ২০২৬-১২-১৬): প্রতিটা পর্বের জন্য আলাদা গান, কিন্তু সিরিজজুড়ে একই বাদ্যযন্ত্রের রং আর একটা ছোট চেনা সুর। প্রম্পট ইংরেজিতে। গানের সময়ের নির্দেশ মডেল পুরোপুরি না মানলেও চলবে, ওঠানামা এডিটে মেলানো হবে। মিক্সের মান: গানের নরম অংশ তোলা, কণ্ঠের ~১১ dB নিচে, কথার সময় ~৪ dB নামে (decision-log #৯৯, `production/video/s01p1/mix_bgm.py`)। গান পর্বের চেয়ে একটু লম্বা হলে ভালো। ফাইলের নামে পর্ব লিখবেন, যেমন `M02P1-....mp3`।
+
+**সিরিজের রং:** সিকুয়েল ২-এর রং (M01–M06 সবগুলোতে একই, সিকুয়েল ১ থেকে আলাদা): নরম পিয়ানো, নাইলন-তারের গিটার, উষ্ণ স্ট্রিং, হালকা বাঁশি, মজার অংশে পিৎজিকাটো। চেনা সুর: গিটারের ৪ নোটের সুর, যেন পুরোনো বাড়ির উঠোন।
+
+**বাদ দেওয়ার তালিকা (প্রতিটা প্রম্পটের সঙ্গে, negative prompt থাকলে):**
+```
+vocals, singing, humming, choir, lyrics, drums, percussion, beat, tabla rhythm, electronic synth, EDM, upbeat pop, bright bells, loud climax, distortion, sudden loud hits
+```
+
+### পর্ব ১ — দুটো বালা
+মেজাজ: দুই দিদার মজার রেষারেষি (একটা নাতনি, দুটো বালা), খোঁচাখুঁচির ছন্দ, যুদ্ধের মজার মন্তাজ, শুভর অসহায়তা, দিদার কথায় মোড়, শেষে মায়ের জেদের কারণে প্রশ্ন।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 40 seconds, 92 BPM, F major with comic minor turns, a playful rivalry between two grandmothers. Shape: open crisp and amused, a cheeky pizzicato and guitar figure, 15 seconds. At 15 seconds polite needling: two instruments answering each other, flute versus guitar, a musical duel, light and funny. At 1:00 a nervous son trying to make peace, a clumsy little phrase. At 1:19 a comic montage of the naming war, bouncy and quick. At 1:53 lighter, an afternoon with great-grandmother, warm piano. At 2:07 a soft surprise, a slow cello note. End curious and unresolved. Sequel palette: soft piano, nylon-string guitar, warm strings, a gentle bansuri (bamboo flute), light pizzicato for the comic moments, and a 4-note guitar motif like an old family courtyard. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
+### পর্ব ২ — পারুল কে
+মেজাজ: মায়ের পুরোনো অভিমান, দুই বেয়াইনের টানটান তর্ক, শাশুড়ির গলা ভাঙা, রাতে শ্বশুরের মুখে হারানো বোন পারুলের দুঃখ, শেষে দুই দিকে দুই বেয়াইন।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 40 seconds, 70 BPM, D minor, an old hurt and an argument that hides a deeper grief. Shape: open low and quiet, a name that was never given, soft piano, 15 seconds. At 16 seconds an old wound, a mother's eyes wet, slow strings with the 4-note guitar motif. At 45 seconds tension: a door opens, a cold, controlled argument, firm low strings rising. At 1:07 a voice cracks, the music suddenly thins. At 1:24 upset, unsettled guitar. At 1:42 night, a father-in-law's gentle story: a lost little sister, a very tender, aching bansuri over soft strings. End quiet and unresolved, two families on two sides. Sequel palette: soft piano, nylon-string guitar, warm strings, a gentle bansuri (bamboo flute), light pizzicato for the comic moments, and a 4-note guitar motif like an old family courtyard. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
+### শেষ পর্ব — দুই হাতে দুই বালা
+মেজাজ: ফর্মে এক নামের ঘরের টান, মেঘলার নিজের উপলব্ধি, রবিবারের টেবিলে নাম ঘোষণা, শাশুড়ির ভেঙে পড়া স্মৃতি, দুই বেয়াইনের মিলন, মজার শেষ, শেষে "পারুল, ও পারুল"-এর কোমলতা।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 45 seconds, 76 BPM, starts in D minor and resolves to F major, tense, tearful, then warm and funny. Shape: open tense, one name box on a form, 10 seconds. At 10 seconds a sleepless realisation, soft piano. At 34 seconds building tension at a Sunday table, a careful rising line. At 56 seconds a mother moved to tears, warm strings. At 1:16 the break: a stern grandmother remembers her lost sister, a slow, aching flute. At 1:34 two grandmothers reconcile, tender guitar and strings. At 1:54 light comedy, bouncy pizzicato, everyone laughing at the son's suggestion. End on a soft lullaby, the 4-note guitar motif in major, a baby's name spoken softly. Sequel palette: soft piano, nylon-string guitar, warm strings, a gentle bansuri (bamboo flute), light pizzicato for the comic moments, and a 4-note guitar motif like an old family courtyard. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
 ## নিজের কড়া রিভিউ (জমা দেওয়ার আগে, মাপা)
 
 ### মাপ (`make_m02.py`, `--dry`; কথক ২.১, বাকিরা ২.৩ শব্দ/সে., লাইনের মাঝে ০.৩৫ সে.)

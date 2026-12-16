@@ -299,6 +299,38 @@
 
 ---
 
+## ব্যাকগ্রাউন্ড মিউজিকের প্রম্পট (Google Flow Music)
+
+> নিয়ম ২১ (CLAUDE.md, ২০২৬-১২-১৬): প্রতিটা পর্বের জন্য আলাদা গান, কিন্তু সিরিজজুড়ে একই বাদ্যযন্ত্রের রং আর একটা ছোট চেনা সুর। প্রম্পট ইংরেজিতে। গানের সময়ের নির্দেশ মডেল পুরোপুরি না মানলেও চলবে, ওঠানামা এডিটে মেলানো হবে। মিক্সের মান: গানের নরম অংশ তোলা, কণ্ঠের ~১১ dB নিচে, কথার সময় ~৪ dB নামে (decision-log #৯৯, `production/video/s01p1/mix_bgm.py`)। গান পর্বের চেয়ে একটু লম্বা হলে ভালো। ফাইলের নামে পর্ব লিখবেন, যেমন `S05P1-....mp3`।
+
+**সিরিজের রং:** নরম পিয়ানো, স্ট্রিং, হালকা অ্যাকুস্টিক গিটার, সমুদ্রের মতো খোলা বাতাসি প্যাড (ঢেউয়ের শব্দ নয়)। চেনা সুর: পিয়ানোর ৫ নোটের ঢেউয়ের মতো ওঠানামা।
+
+**বাদ দেওয়ার তালিকা (প্রতিটা প্রম্পটের সঙ্গে, negative prompt থাকলে):**
+```
+vocals, singing, humming, choir, lyrics, drums, percussion, beat, tabla rhythm, electronic synth, EDM, upbeat pop, bright bells, loud climax, distortion, sudden loud hits
+```
+
+### পর্ব ১ — একুশটা ভাঁজ
+মেজাজ: বার্ষিকীর আগের রাতে অস্বস্তিকর আবিষ্কার, স্মৃতির মন্তাজ (জন্মদিন, প্রথম বৃষ্টি, জ্বর) ক্রমে ভারী, সূত্রের টান, সিঁড়িতে পায়ের শব্দে লুকোনো, শেষে একুশ দিনের ধাক্কা।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 35 seconds, 68 BPM, C minor, uneasy and wistful, a marriage full of missed days. Shape: open hushed and uneasy, a drawer of folded papers, low strings, 15 seconds. At 17 seconds a memory montage: a gentle piano melody that grows heavier with each memory, a birthday, the first rain, a fever. At 1:00 hurt and quiet. At 1:07 a clue, tense counting piano notes. At 1:21 sudden footsteps: a short tense hold, then hiding. At 1:45 hurt again, the 5-note wave motif in minor. At 2:05 a shock, a slow low swell. End unresolved, twenty-one days and not one taken. Series palette: soft piano, strings, light acoustic guitar, an airy, open, sea-like pad (not literal wave sounds), and a 5-note piano motif that rises and falls like a wave. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
+### পর্ব ২ — রাশেদ যা লুকোতে পারে না
+মেজাজ: রাত একটায় ভয়, মায়ের ভরসা, বার্ষিকীর সকালে রাশেদের নার্ভাস মজা, সমুদ্রের স্মৃতিতে উপলব্ধি, চাকরি ছাড়ার চিঠিতে ভয় চড়ে, শেষে প্রশ্নে টানটান থামা।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 40 seconds, 72 BPM, A minor with a brief F major memory, anxious, then nervous comedy, then rising fear. Shape: open with night fear, a trembling low string, 20 seconds; a mother's reassurance softens it. At 30 seconds a doorbell: nervous, over-cheerful staccato strings, a friend who cannot lie, light comedy. At 1:09 a turn, a realisation: the airy sea pad and the 5-note wave motif, a wistful memory of never having seen the sea. At 1:32 worry returns and builds: low pulsing piano, a resignation letter. At 2:06 tense, unanswered phone calls, one repeating note. End suspended on a question. Series palette: soft piano, strings, light acoustic guitar, an airy, open, sea-like pad (not literal wave sounds), and a 5-note piano motif that rises and falls like a wave. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
+### শেষ পর্ব — একটা সাধারণ দিন
+মেজাজ: দুপুর বারোটার টান, চিঠি জমা দিতে না পারায় স্বস্তি, শুভর স্বীকারোক্তি, কান্না, ছোট একটা কাজ, চিঠি ছেঁড়ার মজা, ছুটি মঞ্জুরের আনন্দ, শেষে সাধারণ দিনের সুখ।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 40 seconds, 72 BPM, starts in A minor and resolves to C major, relief, tears, then warm ordinary joy. Shape: open tense for 7 seconds, then a breath of relief, the music exhales. At 30 seconds a husband's confession: soft piano and cello, the 5-note wave motif, honest and aching. At 1:00 tears, a quiet string line. At 1:25 a small warm act, a gentle guitar enters. At 1:40 light and comic, playful pizzicato, a letter torn to pieces. At 1:56 bright joy, the guitar and strings lift. From 2:00 warm, ordinary happiness, tea on the roof, the airy sea pad and the wave motif in major. End softly on an open chord, a dream saved for later. Series palette: soft piano, strings, light acoustic guitar, an airy, open, sea-like pad (not literal wave sounds), and a 5-note piano motif that rises and falls like a wave. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
 ## সংস্করণ ১.২-এর পরিবর্তন (২০২৬-১২-১৬, ✅ ব্যবহারকারীর অনুমোদনে: "তোমার সিদ্ধান্তের ৩টা পয়েন্ট অনুযায়ী এগিয়ে যাও")
 ভয়েসওভার স্ক্রিপ্টের কড়া রিভিউ থেকে প্রস্তাব (`production/voiceover-scripts-S02-S07-summary.md`), কারণ: পর্ব ২ ধীর হিসাবে ২:৫৩ (সীমা ২:৪৫), আর পর্বের মাঝখানে "cliffhanger"/"hook" ট্যাগ (ট্যাগ মেনে পড়লে পর্ব ওখানেই শেষ মনে হতে পারত)।
 

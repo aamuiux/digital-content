@@ -334,6 +334,38 @@
 
 ---
 
+## ব্যাকগ্রাউন্ড মিউজিকের প্রম্পট (Google Flow Music)
+
+> নিয়ম ২১ (CLAUDE.md, ২০২৬-১২-১৬): প্রতিটা পর্বের জন্য আলাদা গান, কিন্তু সিরিজজুড়ে একই বাদ্যযন্ত্রের রং আর একটা ছোট চেনা সুর। প্রম্পট ইংরেজিতে। গানের সময়ের নির্দেশ মডেল পুরোপুরি না মানলেও চলবে, ওঠানামা এডিটে মেলানো হবে। মিক্সের মান: গানের নরম অংশ তোলা, কণ্ঠের ~১১ dB নিচে, কথার সময় ~৪ dB নামে (decision-log #৯৯, `production/video/s01p1/mix_bgm.py`)। গান পর্বের চেয়ে একটু লম্বা হলে ভালো। ফাইলের নামে পর্ব লিখবেন, যেমন `S07P1-....mp3`।
+
+**সিরিজের রং:** খুব নরম পিয়ানো, হার্প, উষ্ণ স্ট্রিং, একক সেলো। সংবেদনশীল বিষয়, তাই সংযত আর কোমল। চেনা সুর: হার্পের ৩ নোটের সুর, যেন ছোট্ট হৃৎস্পন্দন (আসল হৃৎস্পন্দনের শব্দ নয়)।
+
+**বাদ দেওয়ার তালিকা (প্রতিটা প্রম্পটের সঙ্গে, negative prompt থাকলে):**
+```
+vocals, singing, humming, choir, lyrics, drums, percussion, beat, tabla rhythm, electronic synth, EDM, upbeat pop, bright bells, loud climax, distortion, sudden loud hits
+```
+
+### পর্ব ১ — সাত দিনের খাম
+মেজাজ: লুকোনো খামের চাপা টান, রবিবার সকালের হালকা ঘরোয়া মেজাজ, হাসপাতালের ফ্ল্যাশব্যাকে চুপচাপ ভয়, খুশির খবরেও না হাসা, শাশুড়ির অদ্ভুত শান্ত ভাব, শেষে কাঁথায় নতুন সেলাইয়ের প্রশ্ন।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 30 seconds, 64 BPM, E minor, secretive and fragile, a happy news held in fear. Shape: open low and secretive, a single sustained string and soft piano, 10 seconds. At 10 seconds a light, ordinary Sunday morning, gentle piano. At 40 seconds a beat of silence. At 45 seconds a hushed hospital flashback: harp and very soft strings, careful and quiet. At 1:15 good news that cannot be celebrated: a tender, fearful phrase, the 3-note harp motif. At 1:33 back to the present, light tension. At 1:57 a discovery, slow descending piano. End on a quiet unresolved question. Series palette: very soft piano, harp, warm strings, solo cello, restrained and gentle for a sensitive subject, and a 3-note harp motif like a tiny heartbeat (not a literal heartbeat sound). No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
+### পর্ব ২ — অর্ধেক কাঁথা
+মেজাজ: নুসরাতের ওপর অভিমান, লজ্জা, এক বছর আগের ফ্ল্যাশব্যাকে গভীর দুঃখ (সংযত), দৃঢ় সিদ্ধান্ত, শাশুড়ির শুকনো রসিকতা আর অপরাধবোধ, শেষে শুভর message-এ টানটান থামা।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 40 seconds, 60 BPM, C minor, hurt and grief handled gently, with a brief dry smile. Shape: open low, an accusation and hurt, 20 seconds. At 20 seconds shame softening into comfort. At 30 seconds a flashback one year ago: very slow, restrained piano and cello, quiet grief, never melodramatic. At 1:15 firm and tearful, the strings steady. At 1:28 the question returns, a soft harp. At 1:43 a mother-in-law's dry humour, a tiny light pizzicato, then guilt, low strings. At 2:14 tense, a message from the hospital, one held note. End unresolved, the third chair by the window. Series palette: very soft piano, harp, warm strings, solo cello, restrained and gentle for a sensitive subject, and a 3-note harp motif like a tiny heartbeat (not a literal heartbeat sound). No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
+### শেষ পর্ব — তৃতীয় চেয়ার
+মেজাজ: বুধবার সকালের চুপচাপ অপেক্ষা, শুভর স্বীকারোক্তি, দশ দিনের খাম, শাশুড়ির মজা, আলট্রাসনোগ্রাফির ঘরে টান (মিউজিক প্রায় থেমে যায়), তারপর উষ্ণ উচ্ছ্বাস, সাত মাস পরে মেয়ের জন্ম, আনন্দের শেষ।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 55 seconds, 64 BPM, starts in A minor and resolves to A major, tense waiting that blooms into joy. Shape: open hushed and tense, a hospital corridor, sustained strings, 15 seconds. At 20 seconds a husband's confession, soft piano and cello. At 45 seconds a small act, an old envelope, the 3-note harp motif. At 1:05 a light, dry comic moment, gentle pizzicato. At 1:25 the ultrasound room: everything drops to near silence, only a faint held note. At 1:35 release: warm strings bloom gently, the harp motif in major, tears of relief. At 1:56 light comedy, a husband who cannot sew. At 2:11 seven months later, gentle anticipation, then joy, a baby girl. End warm and bright, a soft lullaby close. Series palette: very soft piano, harp, warm strings, solo cello, restrained and gentle for a sensitive subject, and a 3-note harp motif like a tiny heartbeat (not a literal heartbeat sound). No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
 ## নিজের কড়া রিভিউ (জমা দেওয়ার আগে, মাপা)
 মাপ: `python3 production/tools/make_s07.py -v` আর `--dry` (কথক ২.১ শব্দ/সে., বাকিরা ২.৩, প্রতি লাইনের পর ০.৩৫ সে.)।
 

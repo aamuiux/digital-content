@@ -272,6 +272,38 @@
 
 ---
 
+## ব্যাকগ্রাউন্ড মিউজিকের প্রম্পট (Google Flow Music)
+
+> নিয়ম ২১ (CLAUDE.md, ২০২৬-১২-১৬): প্রতিটা পর্বের জন্য আলাদা গান, কিন্তু সিরিজজুড়ে একই বাদ্যযন্ত্রের রং আর একটা ছোট চেনা সুর। প্রম্পট ইংরেজিতে। গানের সময়ের নির্দেশ মডেল পুরোপুরি না মানলেও চলবে, ওঠানামা এডিটে মেলানো হবে। মিক্সের মান: গানের নরম অংশ তোলা, কণ্ঠের ~১১ dB নিচে, কথার সময় ~৪ dB নামে (decision-log #৯৯, `production/video/s01p1/mix_bgm.py`)। গান পর্বের চেয়ে একটু লম্বা হলে ভালো। ফাইলের নামে পর্ব লিখবেন, যেমন `S04P1-....mp3`।
+
+**সিরিজের রং:** আঙুলে বাজানো অ্যাকুস্টিক গিটার, নরম পিয়ানো, হালকা পিৎজিকাটো (মজার অংশে), কান্নার জায়গায় উষ্ণ সেলো। চেনা সুর: গিটারের ছোট দুষ্টু ৩ নোটের সুর, ভাই-দিদির খুনসুটির মতো।
+
+**বাদ দেওয়ার তালিকা (প্রতিটা প্রম্পটের সঙ্গে, negative prompt থাকলে):**
+```
+vocals, singing, humming, choir, lyrics, drums, percussion, beat, tabla rhythm, electronic synth, EDM, upbeat pop, bright bells, loud climax, distortion, sudden loud hits
+```
+
+### পর্ব ১ — দুশো নিরানব্বই
+মেজাজ: ভাই-দিদির খুনসুটি (মজা), দুশ্চিন্তা জাগে, ভয় বাড়ে, দিদার ভিডিও কলে মজার মোড়, শুভর আমতা আমতা, অয়নের অভিমান, সাইকেল বেচার ধাক্কা।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 40 seconds, 84 BPM, G major drifting to E minor, playful and teasing, then worried. Shape: open with the cheeky 3-note guitar motif, light and curious, 30 seconds of sibling banter. At 30 seconds a worry begins: the guitar slows, piano enters in minor. At 50 seconds growing fear, low strings. At 1:16 a bright comic turn, bouncy pizzicato for a mischievous grandmother on a video call. At 1:50 a little awkward, a hesitant guitar phrase. At 2:00 hurt and firm, a sad cello. End on a sudden quiet, slow piano notes, a bicycle sold. Series palette: fingerpicked nylon-string acoustic guitar, soft piano, light pizzicato strings for comic moments, a warm cello for the tender moments, and a short cheeky 3-note guitar motif like sibling teasing. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
+### পর্ব ২ — অচেনা নম্বর
+মেজাজ: বারো মাসের রিচার্জের টান, মায়ের নাটুকে সন্দেহে মজা, রাগ, দিদার ফোনে মোড়, ফোনের দাগ চিনে স্তব্ধতা, দিদার শেখার আবেগ, শেষে শুভর মিথ্যেয় প্রশ্ন।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 35 seconds, 80 BPM, E minor with a warm C major turn, tense then comic then tender. Shape: open tense, low strings, a twelve-month mystery, 20 seconds. At 20 seconds a quiet pang, an empty corner, slow guitar. At 25 seconds comic and dramatic, a mother's wild guesses, playful staccato strings. At 47 seconds anger, a firmer rhythm. At 1:00 a twist: everything drops, then a cheerful little guitar phrase for a grandmother's call. At 1:20 stunned recognition, sustained notes. From 1:40 tender, the cello sings, a grandmother learning to video call. At 2:05 suspicion returns, an unresolved guitar chord. Series palette: fingerpicked nylon-string acoustic guitar, soft piano, light pizzicato strings for comic moments, a warm cello for the tender moments, and a short cheeky 3-note guitar motif like sibling teasing. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
+### শেষ পর্ব — নাতজামাইয়ের পক্ষ থেকে
+মেজাজ: দুটো মিথ্যের টান, ছাদে অয়নের স্বীকারোক্তিতে কান্না, দুশো নিরানব্বইয়ের আবেগের শিখর, রিকশায় উষ্ণতা, গেটে মজার চমক, শেষে দিদার গর্বের হাসি।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 40 seconds, 80 BPM, starts in A minor and resolves to C major, tender and warm with a comic ending. Shape: open tense and low, two lies, 15 seconds. At 15 seconds a young boy's confession on a rooftop: soft guitar and cello, voice-breaking tenderness. At 1:18 the emotional peak, strings swell gently, a small sum of money that meant everything. At 1:30 warm and calm, an evening rickshaw ride. At 1:47 a playful surprise, bouncy pizzicato and the cheeky 3-note guitar motif in major. End warm and content, a grandmother proud on a video call, a soft major chord. Series palette: fingerpicked nylon-string acoustic guitar, soft piano, light pizzicato strings for comic moments, a warm cello for the tender moments, and a short cheeky 3-note guitar motif like sibling teasing. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
 ## নিজের কড়া রিভিউ (জমা দেওয়ার আগে, মাপা)
 মাপ: `python3 production/tools/make_s04.py -v` (কথক ২.১ শব্দ/সে., বাকিরা ২.৩, প্রতি লাইনের পর ০.৩৫ সে.)।
 

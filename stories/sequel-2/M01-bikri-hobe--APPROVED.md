@@ -283,6 +283,38 @@
 - **কণ্ঠ (✅ সব চূড়ান্ত, ২০২৬-১২-১৬):** রেখা কাকিমা Shapla (`17xaa7Tct3jRPmp2KQ4S`), ক্রেতা Ahasan (`vk91MhJE73Z3oZlv7LCD`), ক্রেতার স্ত্রী Israt (`bAflOx3qWJ0dSskWpOUH`); নমুনা `audio/voice-tests/M01*`। বাকিরা: কথক Antorjoyi, মেঘলা Swati S, শুভ Mehedi, মা Sharmin, বাবা Habib, অয়ন Huzaifa, দিদা Jahanara।
 - **সংবেদনশীলতা:** হাঁটুর ব্যথা ছাড়া কোনো অসুখ নেই; ঝগড়ায় গালাগাল বা মারধর নেই; শেষটা আশার।
 
+## ব্যাকগ্রাউন্ড মিউজিকের প্রম্পট (Google Flow Music)
+
+> নিয়ম ২১ (CLAUDE.md, ২০২৬-১২-১৬): প্রতিটা পর্বের জন্য আলাদা গান, কিন্তু সিরিজজুড়ে একই বাদ্যযন্ত্রের রং আর একটা ছোট চেনা সুর। প্রম্পট ইংরেজিতে। গানের সময়ের নির্দেশ মডেল পুরোপুরি না মানলেও চলবে, ওঠানামা এডিটে মেলানো হবে। মিক্সের মান: গানের নরম অংশ তোলা, কণ্ঠের ~১১ dB নিচে, কথার সময় ~৪ dB নামে (decision-log #৯৯, `production/video/s01p1/mix_bgm.py`)। গান পর্বের চেয়ে একটু লম্বা হলে ভালো। ফাইলের নামে পর্ব লিখবেন, যেমন `M01P1-....mp3`।
+
+**সিরিজের রং:** সিকুয়েল ২-এর রং (M01–M06 সবগুলোতে একই, সিকুয়েল ১ থেকে আলাদা): নরম পিয়ানো, নাইলন-তারের গিটার, উষ্ণ স্ট্রিং, হালকা বাঁশি, মজার অংশে পিৎজিকাটো। চেনা সুর: গিটারের ৪ নোটের সুর, যেন পুরোনো বাড়ির উঠোন।
+
+**বাদ দেওয়ার তালিকা (প্রতিটা প্রম্পটের সঙ্গে, negative prompt থাকলে):**
+```
+vocals, singing, humming, choir, lyrics, drums, percussion, beat, tabla rhythm, electronic synth, EDM, upbeat pop, bright bells, loud climax, distortion, sudden loud hits
+```
+
+### পর্ব ১ — গেটের কাগজ
+মেজাজ: অবিশ্বাসের হুক (বাড়ি বিক্রি), রিকশায় তাড়াহুড়োর টান, "বাড়িটা তো আমার"-এর আঘাত, মায়ের কথায় ধাঁধা, ভাই-বোনের পরিকল্পনা, ক্রেতার ফোনে শেষে "চলে যাবেন"-এর ভয়।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 30 seconds, 74 BPM, E minor, disbelief, hurt and a family puzzle. Shape: open low and disbelieving, a 'for sale' sign on the family gate, two held string notes, 5 seconds. At 5 seconds hurried tension, a rickshaw that never seems to arrive, restless guitar. At 40 seconds a sting, slow and hurt, piano alone. At 1:00 a small puzzle, curious light flute. At 1:34 dusk on the roof, sibling determination, a firmer guitar rhythm. At 1:54 a phone call from a buyer, polite and uneasy. End on a scared, unresolved note: they are leaving, but where. Sequel palette: soft piano, nylon-string guitar, warm strings, a gentle bansuri (bamboo flute), light pizzicato for the comic moments, and a 4-note guitar motif like an old family courtyard. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
+### পর্ব ২ — ভূতের বাড়ি
+মেজাজ: রাতের ফিসফিস, "ভূতের বাড়ি" সাজিয়ে ক্রেতা তাড়ানোর মজার ভয় দেখানো, বাবার রাগ আর অয়নের চিৎকার, ছাদে নীরবতা, শুভর প্রশ্ন, শেষে "নিজেদের জন্য"-এর মোড়।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 40 seconds, 76 BPM, D minor, sneaky comedy turning into a family clash and a quiet truth. Shape: open with night whispers, a low hum of strings, 15 seconds. At 18 seconds comic and mock-spooky: tiptoeing pizzicato and playful eerie flute, children pretending the house is haunted, 40 seconds of light fun. At 1:00 the fun stops: a father's quiet fury, tense low strings, a son shouting back. At 1:28 silence on the roof, a lonely guitar. At 1:38 a gentle question on the phone, soft piano. At 2:03 a mother's simple answer, warm and slow, the 4-note guitar motif. End on a tender, unresolved chord. Sequel palette: soft piano, nylon-string guitar, warm strings, a gentle bansuri (bamboo flute), light pizzicato for the comic moments, and a 4-note guitar motif like an old family courtyard. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
+### শেষ পর্ব — চৌকাঠের দাগ
+মেজাজ: ছাব্বিশ বছর না-দেখা সমুদ্রের কোমল শুরু, ছোট পরিকল্পনার উষ্ণতা, উপলব্ধি, ভীতু ক্রেতার মজার ফিরে আসা, চৌকাঠে মায়ের উচ্চতার দাগ, শেষে সমুদ্রের ভিডিও কলে আনন্দ।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 55 seconds, 72 BPM, starts in A minor and resolves to C major, tender, a little funny, ending in open-hearted joy. Shape: open tender, an old sea calendar, the 4-note guitar motif, 10 seconds. At 12 seconds warm and shy, a mother remembering, soft piano. At 36 seconds a small plan, a gentle hopeful rhythm. At 1:03 realisation, children who never asked, a slow cello. At 1:30 comic payoff, bouncy pizzicato, the scared buyers return. At 1:47 tender, height marks on a doorframe, flute and guitar. From 2:20 bright joy, the sea at last: open airy strings and the guitar motif in major. End on a wide, warm major chord. Sequel palette: soft piano, nylon-string guitar, warm strings, a gentle bansuri (bamboo flute), light pizzicato for the comic moments, and a 4-note guitar motif like an old family courtyard. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
 ## নিজের কড়া রিভিউ (জমা দেওয়ার আগে, মাপা)
 
 ### মাপ (`make_m01.py`, `--dry`; কথক ২.১, বাকিরা ২.৩ শব্দ/সে., লাইনের মাঝে ০.৩৫ সে.)

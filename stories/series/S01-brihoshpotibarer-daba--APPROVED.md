@@ -401,6 +401,45 @@
 
 ---
 
+## ব্যাকগ্রাউন্ড মিউজিকের প্রম্পট (Google Flow Music)
+
+> নিয়ম ২১ (CLAUDE.md, ২০২৬-১২-১৬): প্রতিটা পর্বের জন্য আলাদা গান, কিন্তু সিরিজজুড়ে একই বাদ্যযন্ত্রের রং আর একটা ছোট চেনা সুর। প্রম্পট ইংরেজিতে। গানের সময়ের নির্দেশ মডেল পুরোপুরি না মানলেও চলবে, ওঠানামা এডিটে মেলানো হবে। মিক্সের মান: গানের নরম অংশ তোলা, কণ্ঠের ~১১ dB নিচে, কথার সময় ~৪ dB নামে (decision-log #৯৯, `production/video/s01p1/mix_bgm.py`)। গান পর্বের চেয়ে একটু লম্বা হলে ভালো। ফাইলের নামে পর্ব লিখবেন, যেমন `S01P1-....mp3`।
+
+**সিরিজের রং:** নরম ফেল্ট পিয়ানো, উষ্ণ স্ট্রিং প্যাড, একক সেলো, হালকা এসরাজ। পিয়ানোর ৪ নোটের চেনা সুর।
+
+**বাদ দেওয়ার তালিকা (প্রতিটা প্রম্পটের সঙ্গে, negative prompt থাকলে):**
+```
+vocals, singing, humming, choir, lyrics, drums, percussion, beat, tabla rhythm, electronic synth, EDM, upbeat pop, bright bells, loud climax, distortion, sudden loud hits
+```
+
+### পর্ব ১ — দাঁতের দাগ
+মেজাজ: ✅ তৈরি: "Faded Memories" (v17 অ্যাপ্রুভড)। চাপা সন্দেহ, স্মৃতি, ভয় জমে ওঠা, শেষে প্রশ্নে থামা।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 50 seconds, slow 66 BPM, A minor with hopeful C major moments, bittersweet and intimate, like a memory you are not sure you want to remember. Shape: open with 5 seconds of near silence and one low sustained note, a held breath of suspicion. Then a curious, questioning 4-note piano motif. Around 25 seconds the strings warm up into tender nostalgia. Near 55 seconds the harmony turns uneasy, one unresolved dissonant note held quietly. From 1:05 a slow, patient build with a soft low cello pulse, never loud. At 2:15 pull back to almost nothing, just piano and air. At 2:35 a quiet swell of tension that stops suddenly. Final 10 seconds: the 4-note motif returns alone and ends unresolved, on a question. Series palette: soft felt piano, warm low string pad, solo cello, a faint esraj (Bengali bowed string), and a simple recurring 4-note piano motif. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
+### পর্ব ২ — সবাই জানে, শুধু ও না
+মেজাজ: চাপা দুষ্টুমি, রাশেদের মুখ ফসকানোয় হালকা মজা, একা লাগা, বাবার অসুখের ভয়, শেষে হঠাৎ থেমে ঝুলে থাকা।
+
+```
+Instrumental background score for a Bengali family drama episode, about 3 minutes, slow 70 BPM, D minor, curious and quietly suspenseful, warm but uneasy. Shape: open with a playful, sly pizzicato-and-piano figure for 15 seconds, a secret being kept. Around 25 seconds a light, slightly comic hesitation, short staccato piano notes. From 50 seconds the mood turns lonely: sustained strings and the 4-note piano motif, the feeling of not belonging. At 1:20 a creeping fear: low cello pulse, slow heartbeat-like low piano notes, tension growing gently. At 2:00 a fragile, trembling quiet, one held high string note. At 2:35 a sudden stop, then a suspended unresolved chord that hangs until the end. Series palette: soft felt piano, warm low string pad, solo cello, a faint esraj (Bengali bowed string), and a simple recurring 4-note piano motif. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
+### পর্ব ৩ — ফাঁকা চেয়ার
+মেজাজ: লুকিয়ে বাপের বাড়ি ঢোকা, লজেন্সের নরম স্মৃতি, দরজার ফাঁকে স্বস্তি আর একটু হাসি, মায়ের মুখে সত্যি, ভারী ক্লিফহ্যাঙ্গার।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 55 seconds, slow 66 BPM, G minor moving to B-flat major in the warm moments, tense at first, then tender and aching. Shape: open tense and hushed, a soft low tremolo and careful single piano notes, like sneaking into a house, 20 seconds. At 25 seconds a short nostalgic music-box-like piano melody, childhood sweets, very gentle. At 45 seconds tension again, holding breath. At 1:00 release into relief and quiet warmth, a light smiling piano phrase, almost playful. From 1:30 deep tenderness: cello carries a slow aching melody, the 4-note motif in the piano. At 2:20 everything thins to one held note. Last 20 seconds: a grave, low, unresolved ending, the weight of an empty chair. Series palette: soft felt piano, warm low string pad, solo cello, a faint esraj (Bengali bowed string), and a simple recurring 4-note piano motif. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
+### শেষ পর্ব — মেঘলার কাঁটা
+মেজাজ: বাবার কারণে ভারী শুরু, মেঘলার দৃঢ় সিদ্ধান্ত, শুভ ধরা পড়ায় মজা, রাতের ক্লাস, আবেগের শিখর, শেষে চেনা সুর আনন্দে মেটে।
+
+```
+Instrumental background score for a Bengali family drama episode, about 2 minutes 50 seconds, 68 BPM, starts in A minor and resolves fully to C major by the end, emotional, warm, hopeful. Shape: open low and heavy with sustained strings, a father's quiet reason, 30 seconds. At 35 seconds a determined, gently rising piano line, a daughter making a decision. At 1:00 a light, playful, slightly comic passage with short plucked notes, a husband caught red-handed and a late-night lesson. At 1:40 build slowly with cello and esraj toward an emotional peak around 2:10, a father recognising his daughter's move. At 2:20 the 4-note piano motif returns in a major key, resolved and warm. End softly on a bright, open major chord, a happy question. Series palette: soft felt piano, warm low string pad, solo cello, a faint esraj (Bengali bowed string), and a simple recurring 4-note piano motif. No vocals, no drums. Keep the mix dark and warm with little treble, leave room in the middle frequencies for a narrator's voice, never busy.
+```
+
 ## রিভিউ নোট — সংস্করণ ১ থেকে ২-এ কী বদলাল আর কেন
 | # | সংস্করণ ১-এর সমস্যা | সংস্করণ ২-এর সমাধান |
 |---|---|---|
