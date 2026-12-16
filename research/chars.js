@@ -433,8 +433,9 @@ function boy(expr='smile'){
   ${mouth(145,316,expr,c.lip)}
   </g>`;
 }
-function girl(expr='smile'){
-  const c=P.girl, k=P.ink;
+// pal: ঐচ্ছিক রং/সাজ বদল (মিমি বদলায় না; M01-এর ক্রেতার মেয়ের জন্য, ২০২৬-১২-১৬)। tufts:true = দুপাশে দুটো ছোট ঝুঁটি + ফিতে
+function girl(expr='smile',pal){
+  const c=Object.assign({},P.girl,pal||{}), k=P.ink;
   return `<g>
   <rect x="130" y="456" width="13" height="48" fill="${c.skin}"/><rect x="147" y="456" width="13" height="48" fill="${c.skin}"/>
   <path d="M124 506 h24 v-9 h-24Z M142 506 h24 v-9 h-24Z" fill="#c0484d"/>
@@ -449,12 +450,12 @@ function girl(expr='smile'){
   <path d="M102 368 Q110 374 117 371M188 368 Q180 374 173 371" stroke="${c.collar}" stroke-width="2.6" fill="none" stroke-linecap="round"/>
   <circle cx="106" cy="424" r="6.5" fill="${c.skin}"/><circle cx="184" cy="424" r="6.5" fill="${c.skin}"/>
   <path d="M139 330 h12 v22 h-12Z" fill="${c.skinSh}"/>
-  <!-- bob haircut back layer -->
+  <!-- bob haircut back layer -->${c.tufts?`<path d="M104 282 Q80 284 82 312 Q90 322 98 310 Q96 296 108 292Z" fill="${c.hair}"/><path d="M186 282 Q210 284 208 312 Q200 322 192 310 Q194 296 182 292Z" fill="${c.hair}"/>`:''}
   <path d="M100 300 Q96 252 145 250 Q194 252 190 300 L192 338 Q178 344 172 330 L118 330 Q112 344 98 338Z" fill="${c.hair}"/>
   <ellipse cx="145" cy="300" rx="37" ry="38" fill="${c.skin}"/>
   <!-- straight bangs -->
   <path d="M106 296 Q104 256 145 256 Q186 256 184 296 Q182 282 176 280 L114 280 Q108 282 106 296Z" fill="${c.hair}"/>
-  <rect x="160" y="268" width="18" height="7" rx="3.5" fill="${c.clip}" transform="rotate(-18 169 271)"/>
+  <rect x="160" y="268" width="18" height="7" rx="3.5" fill="${c.clip}" transform="rotate(-18 169 271)"/>${c.tufts?`<path d="M95 296 l-11 -8 l-1 15Z M95 296 l11 -8 l1 15Z" fill="${c.ribbon}"/><circle cx="95" cy="296" r="3.6" fill="${c.ribbon}"/><path d="M195 296 l-11 -8 l-1 15Z M195 296 l11 -8 l1 15Z" fill="${c.ribbon}"/><circle cx="195" cy="296" r="3.6" fill="${c.ribbon}"/>`:''}
   ${eyes(131,159,304,expr,k)}
   <path d="M120 290 q11 -4 20 0M150 290 q11 -4 20 0" stroke="${c.hair}" stroke-width="2.4" fill="none" stroke-linecap="round"/>
   ${blush(118,172,318,.55)}
@@ -650,5 +651,9 @@ const CAST = {
   doctor: o=>woman({outfit:'salwar',coat:true,skin:'#c99068',skinSh:'#ad764f',hair:'#2a1d18',hairStyle:'lowbun',main:'#6b8fb5',mainSh:'#587aa0',pant:'#3d4f6b',border:'#6b8fb5',dupatta:'#6b8fb5',glasses:'rect',glassesCol:'#2a2a30'},o),
   colleague:o=>man({outfit:'shirt',skin:'#b77d56',skinSh:'#9a6540',hair:'#1c1512',hairStyle:'side',top:'#7fa3c8',topSh:'#6487ad',check:'#f4efe4',lower:'#2f3240',beard:'trim',beardCol:'#3a2b24',beardOp:.22,mustache:'neat',mustCol:'#3a2b24',mustOp:.5,bag:'#2f3240',watch:true},o),
   rickshaw:o=>man({outfit:'lungi',skin:'#9a6640',skinSh:'#7e5130',hair:'#16100d',hairStyle:'short',top:'#e9e3d4',topSh:'#cfc7b4',lower:'#3d5a80',lowerSh:'#2f4a6c',gamchhaShoulder:'#c0392b',mustache:'thin',shoe:'#3b2a22'},o),
+  // সিকুয়েল ২, M01 "বিক্রি হবে": ক্রেতা পরিবার (২০২৬-১২-১৬)
+  buyer:  o=>man({outfit:'shirt',skin:'#bf885f',skinSh:'#a26d46',hair:'#1f1714',hairStyle:'short',top:'#d99a9a',topSh:'#bf7f80',lower:'#33405a',mustache:'neat',watch:true,shoe:'#3b2a22'},o),
+  buyerW: o=>woman({outfit:'salwar',skin:'#cf9a72',skinSh:'#b47f58',hair:'#231512',hairStyle:'lowbun',main:'#86bb9c',mainSh:'#6ea185',print:'#f6efdc',pant:'#f1e6d0',border:'#c8574a',dupatta:'#f2b183',earring:'#e2b43c',bangle:'#c8574a',nosepin:true},o),
+  buyerKid:o=>girl(o,{frock:'#f3a6bb',frockSh:'#dc8aa1',clip:'#ffffff',collar:'#fbf6ec',tufts:true,ribbon:'#d9435a',skin:'#cf9a72',skinSh:'#b47f58'}),
   hijabi: o=>woman({outfit:'salwar',skin:'#d7a37d',skinSh:'#bb8760',hair:'#241613',hairStyle:'hijab',scarf:'#e7c7a0',scarfSh:'#cfac82',main:'#4f6e8f',mainSh:'#405b77',pant:'#f1e6d0',border:'#2f4a6c',dupatta:'#e7c7a0'},o),
 };

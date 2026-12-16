@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# M02 "দুই দিদার এক নাম" (সিকুয়েল ২ "মা-বাবার ঘর"): তিন পর্বের লাইন, মাপ, Dryness Check আর গল্পের ফাইলের পর্ব-অংশ।
+# M02 "এক নাতনি, দুই নাম" (আগের কাজের নাম "দুই দিদার এক নাম"; সিকুয়েল ২ "মা-বাবার ঘর"): তিন পর্বের লাইন, মাপ, Dryness Check আর গল্পের ফাইলের পর্ব-অংশ।
 # চালান: python3 production/tools/make_m02.py [-v]     → মাপ (শব্দ, সময়, টানা কণ্ঠ, কণ্ঠের ভাগ)
 #        python3 production/tools/make_m02.py --dry    → Dryness Check (dryness.py + dryness_score.py)
 #        python3 production/tools/make_m02.py --story  → গল্পের ফাইলে তিন পর্ব বসায় ("## পর্ব ১" থেকে "## নির্দেশকের নোট"-এর আগে পর্যন্ত)
