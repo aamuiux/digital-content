@@ -1,8 +1,11 @@
 # Same mix as mix.py, but the background music is the user's own track (audio/music/River_of_Memory.mp3),
 # low under the voices, EQ-carved for speech clarity and ducked while anyone speaks. Usage: python3 mix_bgm.py [music_db_below_voice]
 import json,subprocess,re,os,sys
-MUSIC='../../../audio/music/River_of_Memory.mp3'
-BELOW=float(sys.argv[1]) if len(sys.argv)>1 else 15.0
+BELOW=float(sys.argv[1]) if len(sys.argv)>1 else 13.0
+MUSIC=sys.argv[2] if len(sys.argv)>2 else '../../../audio/music/A_lingering_memory.mp3'
+# tracks shorter than the episode: one seamless jump back at a spot where the music repeats itself
+# (found by spectral similarity; A_lingering_memory: 32.85 s sounds like 4.50 s, a 28.35 s phrase)
+SEAM={'A_lingering_memory.mp3':(32.85,4.50)}
 from plan import S,T,TL,L
 TOT=TL['total']
 def sh(c): return subprocess.run(c,capture_output=True,text=True)
@@ -67,7 +70,12 @@ for name,a,b in amb:
 vl=lab[:vn]
 sh(['ffmpeg','-y','-v','error']+ins[:2*vn]+['-filter_complex',';'.join(fc[:vn])+';'+''.join(vl)+f'amix=inputs={vn}:normalize=0,aformat=channel_layouts=mono[o]','-map','[o]','-ar','48000','vox_only.wav'])
 Iv,_=meas('vox_only.wav')
-sh(['ffmpeg','-y','-v','error','-i',MUSIC,'-af',f'atrim=0:{TOT},aformat=sample_rates=48000:channel_layouts=mono','music_user.wav'])
+sm=SEAM.get(os.path.basename(MUSIC))
+if sm:
+    a,b=sm
+    sh(['ffmpeg','-y','-v','error','-i',MUSIC,'-i',MUSIC,'-filter_complex',f'[0:a]atrim=0:{a+0.5},asetpts=PTS-STARTPTS[x];[1:a]atrim={b-0.5},asetpts=PTS-STARTPTS[y];[x][y]acrossfade=d=1.0:c1=qsin:c2=qsin,atrim=0:{TOT},aformat=sample_rates=48000:channel_layouts=mono[o]','-map','[o]','music_user.wav'])
+else:
+    sh(['ffmpeg','-y','-v','error','-i',MUSIC,'-af',f'atrim=0:{TOT},aformat=sample_rates=48000:channel_layouts=mono','music_user.wav'])
 Im,pkm=meas('music_user.wav')
 # music bed is continuous, so its loudness reads higher than the gappy voice bus: target its level BELOW dB under the voice bus
 gm=(Iv-BELOW)-Im

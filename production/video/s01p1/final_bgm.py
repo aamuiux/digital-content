@@ -1,4 +1,4 @@
-# v14 (music 15 dB under the voices; v13 was 20 dB): the approved v12 picture unchanged (stream copy) + the new mix with the user's background music (mix_bgm.py).
+# v15 (track A_lingering_memory, 13 dB under the voices; v14: River of Memory 15 dB, v13: 20 dB): the approved v12 picture unchanged (stream copy) + the new mix with the user's background music (mix_bgm.py).
 import subprocess,re
 def sh(c): return subprocess.run(c,capture_output=True,text=True)
 def meas(f):
@@ -8,5 +8,5 @@ sh(['ffmpeg','-y','-v','error','-i','mix_sfx_raw.wav','-af','loudnorm=I=-14:TP=-
 I,pk=meas('mix_ln.wav');g=-14-I
 sh(['ffmpeg','-y','-v','error','-i','mix_ln.wav','-af',f'volume={g:.2f}dB,alimiter=limit=0.84:level=false','mix_bgm.wav'])
 print('final',meas('mix_bgm.wav'))
-r=sh(['ffmpeg','-y','-v','error','-i','../../../deliverables/S01-P1-v12.mp4','-i','mix_bgm.wav','-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','192k','-shortest','../../../deliverables/S01-P1-v14-music.mp4']);print(r.stderr)
-print(sh(['ffprobe','-v','error','-show_entries','stream=codec_name,width,height,r_frame_rate,duration','-of','compact','../../../deliverables/S01-P1-v14-music.mp4']).stdout)
+r=sh(['ffmpeg','-y','-v','error','-i','../../../deliverables/S01-P1-v12.mp4','-i','mix_bgm.wav','-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','192k','-shortest','../../../deliverables/S01-P1-v15-music.mp4']);print(r.stderr)
+print(sh(['ffprobe','-v','error','-show_entries','stream=codec_name,width,height,r_frame_rate,duration','-of','compact','../../../deliverables/S01-P1-v15-music.mp4']).stdout)
