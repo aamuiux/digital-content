@@ -1,6 +1,6 @@
 # S02 পর্ব ২ — সোমবারের রান্নাঘর: ভয়েসওভার স্ক্রিপ্ট · সংস্করণ ১
 
-> **অবস্থা: ✅ অ্যাপ্রুভড (২০২৬-১২-১৬, ব্যবহারকারী: “S2 থেকে S07 এর অডিও স্ক্রিপ্ট অ্যাপ্রুভড”)।** সংস্করণ ১-এর ওপর ১১টা প্রস্তাব বসানো (decision-log #৭৯)। নতুন কণ্ঠ এখনো চূড়ান্ত নয়, নমুনা `audio/voice-tests/`, শিশু কণ্ঠ Voice Design-এর অপেক্ষায়। লেখা অ্যাপ্রুভড গল্পের ফাইল (`stories/series/S02-khut-dhora-thala--APPROVED.md`) থেকে হুবহু, ট্যাগও সেখান থেকে; এখানে শুধু অভিনয়ের নির্দেশ, বিরতি, কাস্টিং আর পরীক্ষা (নিয়ম ৯, ১১)। অডিও বানানো হয়নি।
+> **অবস্থা: ✅ অ্যাপ্রুভড (২০২৬-১২-১৬, ব্যবহারকারী: “S2 থেকে S07 এর অডিও স্ক্রিপ্ট অ্যাপ্রুভড”)।** সংস্করণ ১-এর ওপর ১১টা প্রস্তাব বসানো (decision-log #৭৯)। ৭টা নতুন কণ্ঠ ✅ চূড়ান্ত (২০২৬-১২-১৬, ব্যবহারকারী নমুনা শুনে, `audio/voice-tests/`); শুধু রাফি আর মিমির শিশু কণ্ঠ (Voice Design) বাকি। লেখা অ্যাপ্রুভড গল্পের ফাইল (`stories/series/S02-khut-dhora-thala--APPROVED.md`) থেকে হুবহু, ট্যাগও সেখান থেকে; এখানে শুধু অভিনয়ের নির্দেশ, বিরতি, কাস্টিং আর পরীক্ষা (নিয়ম ৯, ১১)। অডিও বানানো হয়নি।
 > - উৎস আর JSON: `production/tools/make_vo.py S02` + নির্দেশ `production/tools/vo_s02.py` → `production/S02P2-script.json`।
 > - ElevenLabs `eleven_v4`, প্রতি লাইন **১ টেক** (`generations_count: 1`), রিট্রাই নয়, আগে `estimate_only`। ফাইল `audio/S02P2/S02P2-xx_SPEAKER.wav`।
 > - হার: কথক ২.১ শব্দ/সে., বাকিরা ২.৩ (S01 পর্ব ১-২-এর মাপা অডিও থেকে)। ধীর হিসাব: কথক ১.৯, বাকিরা ২.১। অডিও হলে মাপা সেকেন্ড বসবে।
@@ -27,8 +27,8 @@
 | কণ্ঠ | কে | অবস্থা |
 |---|---|---|
 | কথক (`NAR`) | ১০ লাইন | Antorjoyi (Literary Bangla Narrator) |
-| শাশুড়ি (`MIL`) | ৪ লাইন | প্রস্তাব: **Shirin (Bold and Assured)**, মধ্যবয়সী, একটু খসখসে, দৃঢ়। বিকল্প: Farzana (Gentle and Expressive)। শুনে চূড়ান্ত |
-| মালতী মাসি (`MALTI`) | ৩ লাইন | প্রস্তাব: **Indrani K (Energetic & Animated)**, নাটুকে, গল্পবাজ। বিকল্প: Nusrat (Easygoing and Friendly)। Shapla নয় (S01-এ রেখা কাকিমা)। শুনে চূড়ান্ত |
+| শাশুড়ি (`MIL`) | ৪ লাইন | ✅ **চূড়ান্ত** (২০২৬-১২-১৬, ব্যবহারকারী নমুনা শুনে পছন্দ করেছেন, `audio/voice-tests/`): **Shirin (Bold and Assured)** (`LfOfAMiRitn3E5dOWmra`), মধ্যবয়সী, একটু খসখসে, দৃঢ়। বিকল্প: Farzana (Gentle and Expressive)। শুনে চূড়ান্ত |
+| মালতী মাসি (`MALTI`) | ৩ লাইন | ✅ **চূড়ান্ত** (২০২৬-১২-১৬, ব্যবহারকারী নমুনা শুনে পছন্দ করেছেন, `audio/voice-tests/`): **Indrani K (Energetic & Animated)** (`N6PAsaEqAXM8EIxJn9g3`), নাটুকে, গল্পবাজ। বিকল্প: Nusrat (Easygoing and Friendly)। Shapla নয় (S01-এ রেখা কাকিমা)। শুনে চূড়ান্ত |
 | মেঘলা (`MEGHLA`) | ২ লাইন | Swati S (Young Sweet Bengali female) |
 | শুভ (`SHUVO`) | ১ লাইন | Mehedi (Calm Bangla Narrator) |
 

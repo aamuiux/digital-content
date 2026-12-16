@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 # S02 "খুঁত ধরা থালা": ভয়েসওভার নির্দেশ (লেখা গল্পের ফাইল থেকে, এখানে শুধু নির্দেশ আর পরের বিরতি)। make_vo.py পড়ে।
 CAST = {
- 'MIL': 'প্রস্তাব: **Shirin (Bold and Assured)**, মধ্যবয়সী, একটু খসখসে, দৃঢ়। বিকল্প: Farzana (Gentle and Expressive)। শুনে চূড়ান্ত',
- 'FIL': 'প্রস্তাব: **Sabbir (Lively and Upbeat)**, মধ্যবয়সী পুরুষ, হালকা মজার। বিকল্প: Tanvir (Calm and Knowledgeable)। বাবার (Habib) থেকে আলাদা হতে হবে। শুনে চূড়ান্ত',
- 'MALTI': 'প্রস্তাব: **Indrani K (Energetic & Animated)**, নাটুকে, গল্পবাজ। বিকল্প: Nusrat (Easygoing and Friendly)। Shapla নয় (S01-এ রেখা কাকিমা)। শুনে চূড়ান্ত',
+ 'MIL': '✅ **চূড়ান্ত** (২০২৬-১২-১৬, ব্যবহারকারী নমুনা শুনে পছন্দ করেছেন, `audio/voice-tests/`): **Shirin (Bold and Assured)** (`LfOfAMiRitn3E5dOWmra`), মধ্যবয়সী, একটু খসখসে, দৃঢ়। বিকল্প: Farzana (Gentle and Expressive)। শুনে চূড়ান্ত',
+ 'FIL': '✅ **চূড়ান্ত** (২০২৬-১২-১৬, ব্যবহারকারী নমুনা শুনে পছন্দ করেছেন, `audio/voice-tests/`): **Sabbir (Lively and Upbeat)** (`TLwE1OYUyTSnmOedYDK5`), মধ্যবয়সী পুরুষ, হালকা মজার। বিকল্প: Tanvir (Calm and Knowledgeable)। বাবার (Habib) থেকে আলাদা হতে হবে। শুনে চূড়ান্ত',
+ 'MALTI': '✅ **চূড়ান্ত** (২০২৬-১২-১৬, ব্যবহারকারী নমুনা শুনে পছন্দ করেছেন, `audio/voice-tests/`): **Indrani K (Energetic & Animated)** (`N6PAsaEqAXM8EIxJn9g3`), নাটুকে, গল্পবাজ। বিকল্প: Nusrat (Easygoing and Friendly)। Shapla নয় (S01-এ রেখা কাকিমা)। শুনে চূড়ান্ত',
 }
 CAST_NOTE = ("**নতুন কণ্ঠ ৩টা (শাশুড়ি, শ্বশুর, মালতী মাসি)।** লাইব্রেরি (`bn`) থেকে প্রস্তাব, তালিকা দেখতে ক্রেডিট লাগেনি। "
              "সিরিজজুড়ে বড় সিদ্ধান্ত (নিয়ম ১২), তাই অডিওর আগে আপনার কানে চূড়ান্ত: প্রতিটার একটা ছোট লাইন (যেমন শাশুড়ির P1-06) ১ টেকে শুনিয়ে নেব। "

@@ -7,10 +7,10 @@
  "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-16); audio pending.",
  "voices": {
   "NAR": "Antorjoyi (Literary Bangla Narrator)",
-  "AYON": "প্রস্তাব: **Huzaifa (Energetic Bangla Ads)**, তরুণ, প্রাণবন্ত, ১৭ বছরের দুষ্টু ছেলের কাছাকাছি। বিকল্প: Ahasan (Bangla Storyteller)। রাশেদের (Mahtab Sayem) আর শুভর (Mehedi) থেকে আলাদা শোনাতে হবে। শুনে চূড়ান্ত",
+  "AYON": "✅ **চূড়ান্ত** (২০২৬-১২-১৬, ব্যবহারকারী নমুনা শুনে পছন্দ করেছেন, `audio/voice-tests/`): **Huzaifa (Energetic Bangla Ads)** (`weckp3he1bDk1N4Oy6I0`), তরুণ, প্রাণবন্ত, ১৭ বছরের দুষ্টু ছেলের কাছাকাছি। বিকল্প: Ahasan (Bangla Storyteller)। রাশেদের (Mahtab Sayem) আর শুভর (Mehedi) থেকে আলাদা শোনাতে হবে। শুনে চূড়ান্ত",
   "MEGHLA": "Swati S (Young Sweet Bengali female)",
   "SHUVO": "Mehedi (Calm Bangla Narrator)",
-  "DIDA": "প্রস্তাব: **Jahanara (Crafty and Wry)**, বয়স্ক নারী, খসখসে, রসিক, \"অ্যানিমেটেড দিদা\"-র জন্যই তৈরি। বিকল্প লাইব্রেরিতে নেই (বয়স্ক নারী কণ্ঠ এই একটাই)। শুনে চূড়ান্ত"
+  "DIDA": "✅ **চূড়ান্ত** (২০২৬-১২-১৬, ব্যবহারকারী নমুনা শুনে পছন্দ করেছেন, `audio/voice-tests/`): **Jahanara (Crafty and Wry)** (`DCOSBwCoQcrLth8OVv5v`), বয়স্ক নারী, খসখসে, রসিক, \"অ্যানিমেটেড দিদা\"-র জন্যই তৈরি। বিকল্প লাইব্রেরিতে নেই (বয়স্ক নারী কণ্ঠ এই একটাই)। শুনে চূড়ান্ত"
  },
  "lines": [
   {

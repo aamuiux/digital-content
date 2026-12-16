@@ -1,6 +1,6 @@
 # S02 পর্ব ১ — বউমার খুঁত: ভয়েসওভার স্ক্রিপ্ট · সংস্করণ ১
 
-> **অবস্থা: ✅ অ্যাপ্রুভড (২০২৬-১২-১৬, ব্যবহারকারী: “S2 থেকে S07 এর অডিও স্ক্রিপ্ট অ্যাপ্রুভড”)।** সংস্করণ ১-এর ওপর ১১টা প্রস্তাব বসানো (decision-log #৭৯)। নতুন কণ্ঠ এখনো চূড়ান্ত নয়, নমুনা `audio/voice-tests/`, শিশু কণ্ঠ Voice Design-এর অপেক্ষায়। লেখা অ্যাপ্রুভড গল্পের ফাইল (`stories/series/S02-khut-dhora-thala--APPROVED.md`) থেকে হুবহু, ট্যাগও সেখান থেকে; এখানে শুধু অভিনয়ের নির্দেশ, বিরতি, কাস্টিং আর পরীক্ষা (নিয়ম ৯, ১১)। অডিও বানানো হয়নি।
+> **অবস্থা: ✅ অ্যাপ্রুভড (২০২৬-১২-১৬, ব্যবহারকারী: “S2 থেকে S07 এর অডিও স্ক্রিপ্ট অ্যাপ্রুভড”)।** সংস্করণ ১-এর ওপর ১১টা প্রস্তাব বসানো (decision-log #৭৯)। ৭টা নতুন কণ্ঠ ✅ চূড়ান্ত (২০২৬-১২-১৬, ব্যবহারকারী নমুনা শুনে, `audio/voice-tests/`); শুধু রাফি আর মিমির শিশু কণ্ঠ (Voice Design) বাকি। লেখা অ্যাপ্রুভড গল্পের ফাইল (`stories/series/S02-khut-dhora-thala--APPROVED.md`) থেকে হুবহু, ট্যাগও সেখান থেকে; এখানে শুধু অভিনয়ের নির্দেশ, বিরতি, কাস্টিং আর পরীক্ষা (নিয়ম ৯, ১১)। অডিও বানানো হয়নি।
 > - উৎস আর JSON: `production/tools/make_vo.py S02` + নির্দেশ `production/tools/vo_s02.py` → `production/S02P1-script.json`।
 > - ElevenLabs `eleven_v4`, প্রতি লাইন **১ টেক** (`generations_count: 1`), রিট্রাই নয়, আগে `estimate_only`। ফাইল `audio/S02P1/S02P1-xx_SPEAKER.wav`।
 > - হার: কথক ২.১ শব্দ/সে., বাকিরা ২.৩ (S01 পর্ব ১-২-এর মাপা অডিও থেকে)। ধীর হিসাব: কথক ১.৯, বাকিরা ২.১। অডিও হলে মাপা সেকেন্ড বসবে।
@@ -28,8 +28,8 @@
 |---|---|---|
 | কথক (`NAR`) | ১০ লাইন | Antorjoyi (Literary Bangla Narrator) |
 | মেঘলা (`MEGHLA`) | ৪ লাইন | Swati S (Young Sweet Bengali female) |
-| শাশুড়ি (`MIL`) | ৩ লাইন | প্রস্তাব: **Shirin (Bold and Assured)**, মধ্যবয়সী, একটু খসখসে, দৃঢ়। বিকল্প: Farzana (Gentle and Expressive)। শুনে চূড়ান্ত |
-| শ্বশুর (`FIL`) | ২ লাইন | প্রস্তাব: **Sabbir (Lively and Upbeat)**, মধ্যবয়সী পুরুষ, হালকা মজার। বিকল্প: Tanvir (Calm and Knowledgeable)। বাবার (Habib) থেকে আলাদা হতে হবে। শুনে চূড়ান্ত |
+| শাশুড়ি (`MIL`) | ৩ লাইন | ✅ **চূড়ান্ত** (২০২৬-১২-১৬, ব্যবহারকারী নমুনা শুনে পছন্দ করেছেন, `audio/voice-tests/`): **Shirin (Bold and Assured)** (`LfOfAMiRitn3E5dOWmra`), মধ্যবয়সী, একটু খসখসে, দৃঢ়। বিকল্প: Farzana (Gentle and Expressive)। শুনে চূড়ান্ত |
+| শ্বশুর (`FIL`) | ২ লাইন | ✅ **চূড়ান্ত** (২০২৬-১২-১৬, ব্যবহারকারী নমুনা শুনে পছন্দ করেছেন, `audio/voice-tests/`): **Sabbir (Lively and Upbeat)** (`TLwE1OYUyTSnmOedYDK5`), মধ্যবয়সী পুরুষ, হালকা মজার। বিকল্প: Tanvir (Calm and Knowledgeable)। বাবার (Habib) থেকে আলাদা হতে হবে। শুনে চূড়ান্ত |
 | শুভ (`SHUVO`) | ১ লাইন | Mehedi (Calm Bangla Narrator) |
 | মা (`MA`) | ১ লাইন | Sharmin (Soft and Easygoing) |
 

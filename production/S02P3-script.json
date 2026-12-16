@@ -7,9 +7,9 @@
  "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-16); audio pending.",
  "voices": {
   "NAR": "Antorjoyi (Literary Bangla Narrator)",
-  "MIL": "প্রস্তাব: **Shirin (Bold and Assured)**, মধ্যবয়সী, একটু খসখসে, দৃঢ়। বিকল্প: Farzana (Gentle and Expressive)। শুনে চূড়ান্ত",
+  "MIL": "✅ **চূড়ান্ত** (২০২৬-১২-১৬, ব্যবহারকারী নমুনা শুনে পছন্দ করেছেন, `audio/voice-tests/`): **Shirin (Bold and Assured)** (`LfOfAMiRitn3E5dOWmra`), মধ্যবয়সী, একটু খসখসে, দৃঢ়। বিকল্প: Farzana (Gentle and Expressive)। শুনে চূড়ান্ত",
   "MEGHLA": "Swati S (Young Sweet Bengali female)",
-  "FIL": "প্রস্তাব: **Sabbir (Lively and Upbeat)**, মধ্যবয়সী পুরুষ, হালকা মজার। বিকল্প: Tanvir (Calm and Knowledgeable)। বাবার (Habib) থেকে আলাদা হতে হবে। শুনে চূড়ান্ত"
+  "FIL": "✅ **চূড়ান্ত** (২০২৬-১২-১৬, ব্যবহারকারী নমুনা শুনে পছন্দ করেছেন, `audio/voice-tests/`): **Sabbir (Lively and Upbeat)** (`TLwE1OYUyTSnmOedYDK5`), মধ্যবয়সী পুরুষ, হালকা মজার। বিকল্প: Tanvir (Calm and Knowledgeable)। বাবার (Habib) থেকে আলাদা হতে হবে। শুনে চূড়ান্ত"
  },
  "lines": [
   {
