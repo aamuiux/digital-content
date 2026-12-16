@@ -1,0 +1,280 @@
+{
+ "series": "S05",
+ "episode": 2,
+ "title": "পর্ব ২ — রাশেদ যা লুকোতে পারে না · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "On Their Anniversary, Her Husband Went to the Office With a Resignation Letter | পর্ব ২",
+ "end_card": "কী হলো? জানতে চোখ রাখুন, শেষ পর্ব",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-16); audio pending.",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
+  "RASHED": "Mahtab Sayem (S01 পর্ব ২-এ ব্যবহৃত)",
+  "MA": "Sharmin (Soft and Easygoing)"
+ },
+ "lines": [
+  {
+   "id": "P2-01",
+   "speaker": "NAR",
+   "tags": "[hook, tense]",
+   "text": "একুশ দিনের ছুটি, কাল থেকে। বউ জানে না।",
+   "direction": "হুক, টানটান। \"বউ জানে না।\" ছোট, ধারালো।",
+   "pause_after": 0.2,
+   "words": 8,
+   "file": "S05P2-01_NAR.wav",
+   "est_seconds": 3.8
+  },
+  {
+   "id": "P2-02",
+   "speaker": "NAR",
+   "tags": "[fear growing]",
+   "text": "রাত একটায় মেঘলা চুপি চুপি বারান্দায় গিয়ে মাকে ফোন করল। মা ঘুম জড়ানো গলায় সব শুনলেন।",
+   "direction": "ভয় বাড়ছে, রাতের নিচু সুর।",
+   "pause_after": 0.2,
+   "words": 16,
+   "file": "S05P2-02_NAR.wav",
+   "est_seconds": 7.6
+  },
+  {
+   "id": "P2-03",
+   "speaker": "MA",
+   "tags": "[sleepy, then worried, a bit dramatic]",
+   "text": "একুশ দিন? শুনেছি অফিস থেকে বাইরে পাঠায়, ট্রেনিং-টেনিং। তোকে না জানিয়ে? বিয়ের এক বছরেই?",
+   "direction": "ফোনে, ঘুমজড়ানো, তারপর চিন্তিত, একটু নাটুকে। \"ট্রেনিং-টেনিং\" কথ্য।",
+   "pause_after": 0.3,
+   "words": 14,
+   "file": "S05P2-03_MA.wav",
+   "est_seconds": 6.1
+  },
+  {
+   "id": "P2-04",
+   "speaker": "MEGHLA",
+   "tags": "[small voice]",
+   "text": "মা, ও যদি একা কোথাও চলে যেতে চায়?",
+   "direction": "ছোট্ট গলা, ভয়।",
+   "pause_after": 0.3,
+   "words": 8,
+   "file": "S05P2-04_MEGHLA.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P2-05",
+   "speaker": "MA",
+   "tags": "[firm, motherly]",
+   "text": "দূর পাগলি। কাল সকালে মুখোমুখি জিজ্ঞেস করবি। চোখের দিকে তাকিয়ে।",
+   "direction": "দৃঢ়, মায়ের সুর। \"দূর পাগলি\" আদরে। \"চোখের দিকে তাকিয়ে।\" জোর।",
+   "pause_after": 0.4,
+   "words": 10,
+   "file": "S05P2-05_MA.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P2-06",
+   "speaker": "NAR",
+   "tags": "[cliffhanger, very slow]",
+   "text": "সকালে মেঘলার ঘুম ভাঙল দেরিতে। পাশের বালিশ খালি, টেবিলে চিরকুট, এক ঘণ্টায় ফিরছি। আর ব্যাগের খামটা নেই।",
+   "direction": "ট্যাগে \"cliffhanger\", কিন্তু এটা পর্বের মাঝখান (আগের ৪-পর্বের গঠনের ছাপ)। তাই শেষের মতো থামবে না: ধীর, টানটান, \"আর ব্যাগের খামটা নেই।\" ঝুলিয়ে, তারপর দৃশ্য বদল।",
+   "pause_after": 0.5,
+   "words": 17,
+   "file": "S05P2-06_NAR.wav",
+   "est_seconds": 8.1
+  },
+  {
+   "id": "P2-07",
+   "speaker": "NAR",
+   "tags": "[hook, low]",
+   "text": "বার্ষিকীর সকালে কলিং বেল। দরজায় শুভ নয়, রাশেদ।",
+   "direction": "ট্যাগে \"hook\", কিন্তু নতুন দৃশ্যের শুরু, নিচু। \"দরজায় শুভ নয়, রাশেদ।\" ছোট মোড়।",
+   "pause_after": 0.3,
+   "words": 8,
+   "file": "S05P2-07_NAR.wav",
+   "est_seconds": 3.8
+  },
+  {
+   "id": "P2-08",
+   "speaker": "RASHED",
+   "tags": "[nervous, over-cheerful]",
+   "text": "ভাবি, শুভ কেকটা পৌঁছে দিতে বলল। ও… একটু আটকে গেছে। মানে, এক ঘণ্টা। বড়জোর দুই।",
+   "direction": "নার্ভাস, জোর করে খুশি। \"এক ঘণ্টা। বড়জোর দুই।\" মিথ্যে ধরা পড়ার মতো।",
+   "pause_after": 0.3,
+   "words": 15,
+   "file": "S05P2-08_RASHED.wav",
+   "est_seconds": 6.5
+  },
+  {
+   "id": "P2-09",
+   "speaker": "NAR",
+   "tags": "[sharp]",
+   "text": "শুভর অফিসের বন্ধু রাশেদ মিথ্যে বললেই ওর কান লাল হয়। এখন দুটো কানই টকটকে লাল।",
+   "direction": "ধারালো, শুকনো রসিকতা। \"দুটো কানই টকটকে লাল।\" হাসি চেপে।",
+   "pause_after": 0.3,
+   "words": 15,
+   "file": "S05P2-09_NAR.wav",
+   "est_seconds": 7.1
+  },
+  {
+   "id": "P2-10",
+   "speaker": "MEGHLA",
+   "tags": "[calm, piercing]",
+   "text": "রাশেদ ভাই, একুশ দিনের ছুটিটা কীসের?",
+   "direction": "শান্ত, ভেদ করা, কোনো রাগ নেই।",
+   "pause_after": 0.3,
+   "words": 6,
+   "file": "S05P2-10_MEGHLA.wav",
+   "est_seconds": 2.6
+  },
+  {
+   "id": "P2-11",
+   "speaker": "RASHED",
+   "tags": "[panicking, blurting]",
+   "text": "আপনি জানেন? না মানে, কোন ছুটি? ভাবি প্লিজ, ও আমাকে মেরে ফেলবে।",
+   "direction": "আতঙ্কে মুখ ফসকানো, দ্রুত। \"ও আমাকে মেরে ফেলবে\" কমিক।",
+   "pause_after": 0.3,
+   "words": 12,
+   "file": "S05P2-11_RASHED.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P2-12",
+   "speaker": "MEGHLA",
+   "tags": "[quiet, steady]",
+   "text": "আমি কাউকে বলব না। শুধু আমাকে বলুন।",
+   "direction": "শান্ত, স্থির।",
+   "pause_after": 0.3,
+   "words": 7,
+   "file": "S05P2-12_MEGHLA.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P2-13",
+   "speaker": "RASHED",
+   "tags": "[giving up, softer]",
+   "text": "সারা বছর ও ছুটির দরখাস্ত লিখত, আমাকে দেখাত। তারপর ভাঁজ করে বলত, না রে, এটা জমুক। একটা একটা করে জমিয়েছে।",
+   "direction": "হাল ছেড়ে, নরম। \"না রে, এটা জমুক\" শুভর কথা নকল করে নরম সুরে।",
+   "pause_after": 0.4,
+   "words": 20,
+   "file": "S05P2-13_RASHED.wav",
+   "est_seconds": 8.7
+  },
+  {
+   "id": "P2-14",
+   "speaker": "NAR",
+   "tags": "[the turn]",
+   "text": "জমুক। মেঘলা ভেবেছিল দিনগুলো হারিয়ে গেছে। আসলে শুভ দিনগুলো জমাচ্ছিল। আর তখনই মেঘলার মনে পড়ল বিয়ের প্রথম সপ্তাহের একটা সন্ধে। কোথাও যাওয়া হয়নি। বারান্দায় বসে ও হেসে বলেছিল,",
+   "direction": "মোড়। \"জমুক।\" একা, থেমে। তারপর স্মৃতিতে নামা। শেষে \"বলেছিল,\" নিচু।",
+   "pause_after": 0.15,
+   "words": 28,
+   "file": "S05P2-14_NAR.wav",
+   "est_seconds": 13.3
+  },
+  {
+   "id": "P2-15",
+   "speaker": "MEGHLA",
+   "tags": "[light, wistful, flashback]",
+   "text": "আমি জানো, কোনোদিন সমুদ্রই দেখিনি। একদিন দেখাবে?",
+   "direction": "ফ্ল্যাশব্যাক, হালকা, স্বপ্নালু।",
+   "pause_after": 0.4,
+   "words": 7,
+   "file": "S05P2-15_MEGHLA.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P2-16",
+   "speaker": "NAR",
+   "tags": "[slow, a realization dawning]",
+   "text": "শুভ কিছু বলেনি। শুধু অনেকক্ষণ তাকিয়ে ছিল। একুশটা দিন। কোথাও কি নিয়ে যেতে চেয়েছিল?",
+   "direction": "ধীরে উপলব্ধি। \"একুশটা দিন।\" থেমে। শেষ প্রশ্ন নরম।",
+   "pause_after": 0.3,
+   "words": 14,
+   "file": "S05P2-16_NAR.wav",
+   "est_seconds": 6.7
+  },
+  {
+   "id": "P2-17",
+   "speaker": "RASHED",
+   "tags": "[lowering voice, worried]",
+   "text": "কাল বসকে বলেছিল, একসঙ্গে একুশ দিন। বস বললেন, অসম্ভব, সাত দিনের বেশি কেউ পায় না। ও কিছু বলল না। রাতে বসে আরেকটা চিঠি লিখল।",
+   "direction": "গলা নামিয়ে, চিন্তিত। \"অসম্ভব\" বসের সুরে একটু। শেষ বাক্য ভারী।",
+   "pause_after": 0.3,
+   "words": 24,
+   "file": "S05P2-17_RASHED.wav",
+   "est_seconds": 10.4
+  },
+  {
+   "id": "P2-18",
+   "speaker": "MEGHLA",
+   "tags": "[afraid]",
+   "text": "আরেকটা চিঠি? কীসের চিঠি, রাশেদ ভাই?",
+   "direction": "ভয়।",
+   "pause_after": 0.3,
+   "words": 6,
+   "file": "S05P2-18_MEGHLA.wav",
+   "est_seconds": 2.6
+  },
+  {
+   "id": "P2-19",
+   "speaker": "RASHED",
+   "tags": "[barely]",
+   "text": "চাকরি ছাড়ার। বলল, চাকরি আবার পাওয়া যায়, বিয়ের প্রথম বছর আর ফিরবে না। আজ সকালে ওটা নিয়েই বসের ঘরে ঢুকেছে।",
+   "direction": "প্রায় নিঃশব্দ। \"চাকরি ছাড়ার।\" একা। শুভর কথা ধীরে।",
+   "pause_after": 0.4,
+   "words": 20,
+   "file": "S05P2-19_RASHED.wav",
+   "est_seconds": 8.7
+  },
+  {
+   "id": "P2-20",
+   "speaker": "NAR",
+   "tags": "[fear, rising]",
+   "text": "মেঘলার হাত থেকে কেকের বাক্সটা টেবিলে নামল। নতুন চাকরি, সংসারের সব খরচ। একুশ দিনের জন্য শুভ চাকরি ছাড়বে?",
+   "direction": "ভয় বাড়ছে। শেষ প্রশ্ন জোরে নয়, অবিশ্বাসে।",
+   "pause_after": 0.3,
+   "words": 18,
+   "file": "S05P2-20_NAR.wav",
+   "est_seconds": 8.6
+  },
+  {
+   "id": "P2-21",
+   "speaker": "MEGHLA",
+   "tags": "[urgent]",
+   "text": "ওকে ফোন করুন। এখনই। ওকে থামাতে হবে।",
+   "direction": "জরুরি, দ্রুত।",
+   "pause_after": 0.2,
+   "words": 7,
+   "file": "S05P2-21_MEGHLA.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P2-22",
+   "speaker": "NAR",
+   "tags": "[tense]",
+   "text": "রাশেদ ফোন করল। একবার। দুবার। বেজে বেজে কেটে গেল। বসের ঘরে ঢোকার আগে শুভ সবসময় ফোন সাইলেন্ট করে।",
+   "direction": "টানটান। \"একবার। দুবার।\" আলাদা।",
+   "pause_after": 0.3,
+   "words": 18,
+   "file": "S05P2-22_NAR.wav",
+   "est_seconds": 8.6
+  },
+  {
+   "id": "P2-23",
+   "speaker": "RASHED",
+   "tags": "[small voice]",
+   "text": "ভাবি, ও কিন্তু খারাপ কিছু করছে না। ও শুধু আপনাকে একটা কথা দিয়েছিল।",
+   "direction": "ছোট্ট গলা, রক্ষা করা।",
+   "pause_after": 0.4,
+   "words": 13,
+   "file": "S05P2-23_RASHED.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P2-24",
+   "speaker": "NAR",
+   "tags": "[cliffhanger, slow]",
+   "text": "কোন কথা? শুভ মেঘলাকে কী কথা দিয়েছিল, যার দাম একটা চাকরি? আর এই মুহূর্তে, বসের টেবিলে, চিঠিটা কি জমা পড়ে গেছে?",
+   "direction": "ক্লিফহ্যাঙ্গার, ধীর। শেষ প্রশ্ন ঝুলে।",
+   "pause_after": 0.0,
+   "words": 21,
+   "file": "S05P2-24_NAR.wav",
+   "est_seconds": 10.0
+  }
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "series": "S05",
+ "episode": 1,
+ "title": "পর্ব ১ — একুশটা ভাঁজ · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "The Night Before Their Anniversary, She Found 21 Leave Letters He Never Submitted | পর্ব ১",
+ "end_card": "কী হলো? জানতে চোখ রাখুন, পর্ব ২",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-16); audio pending.",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
+  "SHUVO": "Mehedi (Calm Bangla Narrator)",
+  "MA": "Sharmin (Soft and Easygoing)"
+ },
+ "lines": [
+  {
+   "id": "P1-01",
+   "speaker": "NAR",
+   "tags": "[hook, hushed, uneasy]",
+   "text": "বার্ষিকীর আগের রাতে বরের ড্রয়ারে একুশটা দরখাস্ত।",
+   "direction": "হুক, চাপা, অস্বস্তি, শান্ত নয়। \"একুশটা দরখাস্ত\" শেষে ধীরে।",
+   "pause_after": 0.2,
+   "words": 7,
+   "file": "S05P1-01_NAR.wav",
+   "est_seconds": 3.3
+  },
+  {
+   "id": "P1-02",
+   "speaker": "NAR",
+   "tags": "[building]",
+   "text": "সবকটা ছুটির দরখাস্ত। সবকটায় শুভর সই। একটাও জমা পড়েনি। মেঘলা খুঁজছিল বিয়ের একটা ছবি। পেল রাবার ব্যান্ডে বাঁধা এই গোছা।",
+   "direction": "জমে ওঠা, তিনটে ছোট বাক্য ঘণ্টার মতো। \"একটাও জমা পড়েনি।\" থেমে।",
+   "pause_after": 0.3,
+   "words": 20,
+   "file": "S05P1-02_NAR.wav",
+   "est_seconds": 9.5
+  },
+  {
+   "id": "P1-03",
+   "speaker": "MEGHLA",
+   "tags": "[whisper, puzzled]",
+   "text": "ছুটির দরখাস্ত? লিখে রেখেছে, অথচ জমা দেয়নি? কেন?",
+   "direction": "ফিসফিস, ধাঁধায়।",
+   "pause_after": 0.3,
+   "words": 8,
+   "file": "S05P1-03_MEGHLA.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P1-04",
+   "speaker": "NAR",
+   "tags": "[slow, a memory surfacing]",
+   "text": "প্রথমটা, মেঘলার জন্মদিন। সেদিন সারাদিন ও সেজেগুজে বসে ছিল। শুভ ফিরেছিল রাত দশটায়, হাতে মেঘলার প্রিয় আমের কেক, মুখে ক্লান্তি।",
+   "direction": "স্মৃতি ভেসে ওঠা, ধীর। \"সেজেগুজে বসে ছিল\" ব্যথায়। শেষ বাক্যে আমের কেক নরম, \"মুখে ক্লান্তি\" নিচু।",
+   "pause_after": 0.3,
+   "words": 20,
+   "file": "S05P1-04_NAR.wav",
+   "est_seconds": 9.5
+  },
+  {
+   "id": "P1-05",
+   "speaker": "SHUVO",
+   "tags": "[tired, apologetic, flashback]",
+   "text": "সরি, অফিসে আটকে গিয়েছিলাম। কাল পুষিয়ে দেব।",
+   "direction": "ফ্ল্যাশব্যাক, ক্লান্ত, সত্যিকারের দুঃখিত।",
+   "pause_after": 0.3,
+   "words": 7,
+   "file": "S05P1-05_SHUVO.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P1-06",
+   "speaker": "NAR",
+   "tags": "[montage, a little faster]",
+   "text": "পরেরটা, বর্ষার প্রথম বৃষ্টির দিন। মেঘলা ফোন করেছিল।",
+   "direction": "মন্টাজ, একটু দ্রুত।",
+   "pause_after": 0.15,
+   "words": 8,
+   "file": "S05P1-06_NAR.wav",
+   "est_seconds": 3.8
+  },
+  {
+   "id": "P1-07",
+   "speaker": "MEGHLA",
+   "tags": "[excited, flashback, on the phone]",
+   "text": "চলো না, আজ ছাদে ভিজি। প্রথম বৃষ্টি!",
+   "direction": "ফ্ল্যাশব্যাক, ফোনে, উচ্ছ্বসিত। \"প্রথম বৃষ্টি!\" খুশি।",
+   "pause_after": 0.2,
+   "words": 7,
+   "file": "S05P1-07_MEGHLA.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P1-08",
+   "speaker": "SHUVO",
+   "tags": "[distracted, low, flashback]",
+   "text": "মিটিংয়ে আছি মেঘলা। ভিজো না বেশি, ঠান্ডা লাগবে।",
+   "direction": "ফ্ল্যাশব্যাক, ফোনে, অন্যমনস্ক, নিচু। খারাপ নয়, ব্যস্ত।",
+   "pause_after": 0.3,
+   "words": 8,
+   "file": "S05P1-08_SHUVO.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P1-09",
+   "speaker": "NAR",
+   "tags": "[montage, heavier]",
+   "text": "তারপরেরটা, যেদিন মেঘলার একশো তিন জ্বর। মা এসে জলপট্টি দিতে দিতে বলেছিলেন,",
+   "direction": "মন্টাজ, ভারী। \"একশো তিন জ্বর\" স্পষ্ট। শেষে \"বলেছিলেন,\" নিচু।",
+   "pause_after": 0.15,
+   "words": 12,
+   "file": "S05P1-09_NAR.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P1-10",
+   "speaker": "MA",
+   "tags": "[tender, a little sharp, flashback]",
+   "text": "জামাই আসেনি? থাক, আমি তো আছি।",
+   "direction": "ফ্ল্যাশব্যাক, কোমল, একটু খোঁচা।",
+   "pause_after": 0.3,
+   "words": 6,
+   "file": "S05P1-10_MA.wav",
+   "est_seconds": 2.6
+  },
+  {
+   "id": "P1-11",
+   "speaker": "NAR",
+   "tags": "[quiet, hurt]",
+   "text": "শুভ এসেছিল সন্ধেয়, তারপর সারারাত পাশে জেগে বসে ছিল। এভাবে একুশটা দিন, একুশটা ছোট্ট দাগ।",
+   "direction": "নিচু, আহত। \"সারারাত পাশে জেগে বসে ছিল\" নরম (শুভ ভালোবাসে, সূত্র)। \"একুশটা ছোট্ট দাগ\" ধীরে।",
+   "pause_after": 0.4,
+   "words": 15,
+   "file": "S05P1-11_NAR.wav",
+   "est_seconds": 7.1
+  },
+  {
+   "id": "P1-12",
+   "speaker": "MEGHLA",
+   "tags": "[quiet, then stunned]",
+   "text": "ভেবেছিলাম ও ভুলে যায়। বিয়ের পর ছেলেরা তো এরকমই হয়। কিন্তু ভোলেনি। প্রতিটা তারিখ লিখে রেখেছে। তাহলে আসেনি কেন?",
+   "direction": "নিচু শুরু, তারপর স্তম্ভিত। \"কিন্তু ভোলেনি।\" থেমে। শেষ প্রশ্ন ধাঁধায়।",
+   "pause_after": 0.4,
+   "words": 19,
+   "file": "S05P1-12_MEGHLA.wav",
+   "est_seconds": 8.3
+  },
+  {
+   "id": "P1-13",
+   "speaker": "NAR",
+   "tags": "[tense, the clue]",
+   "text": "দরখাস্তগুলো উল্টেপাল্টে দেখতে গিয়ে মেঘলা খেয়াল করল, প্রতিটার কোণে পেনসিলে ছোট্ট করে একটা সংখ্যা। এক বাই একুশ। দুই বাই একুশ। তিন বাই একুশ।",
+   "direction": "টানটান, সূত্র। \"এক বাই একুশ। দুই বাই একুশ। তিন বাই একুশ।\" গুনে গুনে, প্রতিটায় থামা।",
+   "pause_after": 0.3,
+   "words": 23,
+   "file": "S05P1-13_NAR.wav",
+   "est_seconds": 11.0
+  },
+  {
+   "id": "P1-14",
+   "speaker": "MEGHLA",
+   "tags": "[whisper, unsettled]",
+   "text": "কেউ দিন গুনছে। কিন্তু কীসের দিন?",
+   "direction": "ফিসফিস, অস্বস্তি।",
+   "pause_after": 0.3,
+   "words": 6,
+   "file": "S05P1-14_MEGHLA.wav",
+   "est_seconds": 2.6
+  },
+  {
+   "id": "P1-15",
+   "speaker": "NAR",
+   "tags": "[tense]",
+   "text": "ঠিক তখন সিঁড়িতে শুভর পায়ের শব্দ।",
+   "direction": "টানটান, দ্রুত।",
+   "pause_after": 0.15,
+   "words": 6,
+   "file": "S05P1-15_NAR.wav",
+   "est_seconds": 2.9
+  },
+  {
+   "id": "P1-16",
+   "speaker": "NAR",
+   "tags": "[quick, hiding]",
+   "text": "মেঘলা তাড়াতাড়ি গোছাটা ড্রয়ারে ঢুকিয়ে দিল। শুভ ঢুকল, এগারোটা বাজে, চোখে ঘুম। মেঘলা খুব সাধারণ গলায় জিজ্ঞেস করল,",
+   "direction": "দ্রুত লুকোনো, তারপর \"খুব সাধারণ গলায় জিজ্ঞেস করল,\" নিচু।",
+   "pause_after": 0.15,
+   "words": 18,
+   "file": "S05P1-16_NAR.wav",
+   "est_seconds": 8.6
+  },
+  {
+   "id": "P1-17",
+   "speaker": "MEGHLA",
+   "tags": "[casual, testing]",
+   "text": "কাল তো আমাদের দিন। ছুটি নিচ্ছ তো?",
+   "direction": "সাধারণ ভান, ভেতরে পরীক্ষা।",
+   "pause_after": 0.3,
+   "words": 7,
+   "file": "S05P1-17_MEGHLA.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P1-18",
+   "speaker": "SHUVO",
+   "tags": "[careful, avoiding her eyes]",
+   "text": "কাল… সকালে এক ঘণ্টার জন্য অফিস যেতে হবে। একটা জরুরি কাজ। তারপর সারাদিন তোমার।",
+   "direction": "সাবধানে, চোখ সরিয়ে। \"কাল…\" ঝুলিয়ে। \"তারপর সারাদিন তোমার।\" আন্তরিক।",
+   "pause_after": 0.4,
+   "words": 14,
+   "file": "S05P1-18_SHUVO.wav",
+   "est_seconds": 6.1
+  },
+  {
+   "id": "P1-19",
+   "speaker": "NAR",
+   "tags": "[hurt, quiet]",
+   "text": "আবারও সেই এক ঘণ্টা। মেঘলা কিছু বলল না। শুভ ঘুমোল, মেঘলা জেগে রইল, চোখ শুভর অফিসের ব্যাগে।",
+   "direction": "আহত, নিচু। \"আবারও সেই এক ঘণ্টা।\" ক্লান্ত।",
+   "pause_after": 0.3,
+   "words": 17,
+   "file": "S05P1-19_NAR.wav",
+   "est_seconds": 8.1
+  },
+  {
+   "id": "P1-20",
+   "speaker": "MEGHLA",
+   "tags": "[guilty whisper]",
+   "text": "ব্যাগ খোলা ঠিক না। কিন্তু একুশটা দিনের উত্তর তো চাই।",
+   "direction": "অপরাধী ফিসফিস।",
+   "pause_after": 0.3,
+   "words": 10,
+   "file": "S05P1-20_MEGHLA.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P1-21",
+   "speaker": "NAR",
+   "tags": "[discovery]",
+   "text": "ব্যাগের ভেতরের পকেটে একটা খাম। খামে আরেকটা দরখাস্ত, নতুন, ভাঁজ পড়েনি। কোণে লেখা, বাইশ। তারিখ, আগামীকাল।",
+   "direction": "আবিষ্কার। \"কোণে লেখা, বাইশ। তারিখ, আগামীকাল।\" আলাদা আলাদা।",
+   "pause_after": 0.3,
+   "words": 16,
+   "file": "S05P1-21_NAR.wav",
+   "est_seconds": 7.6
+  },
+  {
+   "id": "P1-22",
+   "speaker": "NAR",
+   "tags": "[shock, slow]",
+   "text": "কিন্তু এটা এক দিনের ছুটি নয়। লেখা, একুশ দিনের ছুটি, কাল থেকে। আর কারণের ঘরটা একদম ফাঁকা।",
+   "direction": "ধাক্কা, ধীর। \"একুশ দিনের ছুটি, কাল থেকে\" ধীরে। \"একদম ফাঁকা\" নিচু।",
+   "pause_after": 0.3,
+   "words": 17,
+   "file": "S05P1-22_NAR.wav",
+   "est_seconds": 8.1
+  },
+  {
+   "id": "P1-23",
+   "speaker": "MEGHLA",
+   "tags": "[shaken whisper]",
+   "text": "একুশ দিন? কাল থেকে? আমাকে একবারও বলেনি।",
+   "direction": "কাঁপা ফিসফিস।",
+   "pause_after": 0.4,
+   "words": 7,
+   "file": "S05P1-23_MEGHLA.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P1-24",
+   "speaker": "NAR",
+   "tags": "[cliffhanger, slow]",
+   "text": "একুশটা দিন জমিয়ে রেখেছে, একটাও নেয়নি। আর এখন একসঙ্গে একুশ দিন। কারণ লেখেনি, বউকেও বলেনি। কাল থেকে শুভ কোথায় যেতে চায়?",
+   "direction": "ক্লিফহ্যাঙ্গার, ধীর। শেষ প্রশ্ন ঝুলে।",
+   "pause_after": 0.0,
+   "words": 21,
+   "file": "S05P1-24_NAR.wav",
+   "est_seconds": 10.0
+  }
+ ]
+}
