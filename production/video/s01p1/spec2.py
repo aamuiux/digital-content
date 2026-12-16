@@ -67,6 +67,10 @@ CHIPS=[('bedKnight','place','বসার ঘর'),('bedKnight','name:peach','�
 chips=[]
 for sh,kind,txt in CHIPS:
     s=[x for x in S if x['n']==sh][0];chips.append(dict(kind=kind,text=txt,start=round(s['t'],3),end=round(min(s['t']+3.0,s['te']),3)))
+import os
+if os.environ.get('NARR_MODE')=='kw':   # কথকের লেখা শুধু মূল শব্দে (kw.py, পরীক্ষামূলক v20)
+    import kw
+    items=sorted([i for i in items if i['kind']!='narr']+kw.items(TL),key=lambda i:i['start'])
 json.dump(dict(items=items,chips=chips),open('ov/spec.json','w'),ensure_ascii=False,indent=1)
 print(len(items),'items',sum(len(i['words']) for i in items),'words')
 for i in items:
