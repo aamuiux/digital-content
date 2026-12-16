@@ -1,0 +1,191 @@
+{
+ "series": "S03",
+ "episode": 1,
+ "title": "পর্ব ১ — হলুদ জানলা · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "Every Morning, Someone Left a Drawing of Her Window Under Her Door | পর্ব ১",
+ "end_card": "কী হলো? জানতে চোখ রাখুন, পর্ব ২",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-16); audio pending.",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
+  "SHUVO": "Mehedi (Calm Bangla Narrator)"
+ },
+ "lines": [
+  {
+   "id": "P1-01",
+   "speaker": "NAR",
+   "tags": "[hook, low, mystery]",
+   "text": "রোজ ভোরে দরজার নিচে একটা ছবি। প্রতিটায় একটাই জানলা জ্বলছে।",
+   "direction": "হুক, নিচু, রহস্যময়, শান্ত নয়। \"রোজ ভোরে\" আলাদা। \"একটাই জানলা জ্বলছে\" ধীরে, শেষে থামা। ১০ শব্দ, গতি একটু বেশি।",
+   "pause_after": 0.2,
+   "words": 10,
+   "file": "S03P1-01_NAR.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P1-02",
+   "speaker": "NAR",
+   "tags": "[storytelling, curious]",
+   "text": "প্রথমটা এসেছিল ঝড়ের রাতের পরের সকালে। যে রাতে গোটা পাড়া অন্ধকার, শুধু মেঘলার চার্জার লাইটটা জ্বলছিল। ভাঁজ করা কাগজে ক্রেয়নে আঁকা একটা বাড়ি। সব জানলা কালো। শুধু একটা হলুদ।",
+   "direction": "গল্প বলার কৌতূহল। \"ঝড়ের রাত\", \"শুধু মেঘলার চার্জার লাইটটা জ্বলছিল\" নরম (সূত্র, পর্ব ৩-এ ফিরবে)। শেষ বাক্য \"শুধু একটা হলুদ।\" আলাদা।",
+   "pause_after": 0.4,
+   "words": 29,
+   "file": "S03P1-02_NAR.wav",
+   "est_seconds": 13.8
+  },
+  {
+   "id": "P1-03",
+   "speaker": "MEGHLA",
+   "tags": "[amused, soft, to herself]",
+   "text": "পাড়ার কোনো বাচ্চার দুষ্টুমি। তবু, বেশ সুন্দর তো।",
+   "direction": "নিজের মনে, মজা পেয়ে, নরম হাসি।",
+   "pause_after": 0.3,
+   "words": 8,
+   "file": "S03P1-03_MEGHLA.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P1-04",
+   "speaker": "NAR",
+   "tags": "[lonely, soft]",
+   "text": "ছবিটা ফ্রিজে আটকে রাখল। নতুন পাড়ায় দুমাসে এই প্রথম কেউ ওকে কিছু দিল। রাতে মেঘলার ঘুম আসে না। শুভ ঘুমোলে টেবিল ল্যাম্প জ্বেলে জানলার পাশে বই নিয়ে বসে থাকে, কোনো রাতে ভোর পর্যন্ত।",
+   "direction": "একাকী, নরম। \"এই প্রথম কেউ ওকে কিছু দিল\" ধীরে, একটু ব্যথা। রাত জাগার অংশ (সূত্র) স্বাভাবিক সুরে, জোর নয়।",
+   "pause_after": 0.4,
+   "words": 33,
+   "file": "S03P1-04_NAR.wav",
+   "est_seconds": 15.7
+  },
+  {
+   "id": "P1-05",
+   "speaker": "MEGHLA",
+   "tags": "[curious, holding a new drawing]",
+   "text": "আবার? রোজ একই বাড়ি, একই হলুদ জানলা। কে আঁকে এগুলো?",
+   "direction": "হাতে নতুন ছবি, কৌতূহল। \"কে আঁকে এগুলো?\" প্রশ্নে তোলা।",
+   "pause_after": 0.3,
+   "words": 10,
+   "file": "S03P1-05_MEGHLA.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P1-06",
+   "speaker": "NAR",
+   "tags": "[curiosity rising]",
+   "text": "পাঁচ নম্বর ছবিতে বাড়ির পাশে একটা আমগাছ। সাত নম্বরে ছাদে একটা জলের ট্যাঙ্ক। মেঘলা গলিতে নেমে নিজের বাড়ির দিকে তাকাল।",
+   "direction": "কৌতূহল বাড়ছে, গুনে গুনে। \"পাঁচ নম্বর\", \"সাত নম্বর\" স্পষ্ট। শেষ বাক্যে থামা।",
+   "pause_after": 0.3,
+   "words": 20,
+   "file": "S03P1-06_NAR.wav",
+   "est_seconds": 9.5
+  },
+  {
+   "id": "P1-07",
+   "speaker": "MEGHLA",
+   "tags": "[whisper, slow realization]",
+   "text": "আমগাছ। ট্যাঙ্ক। এটা তো আমাদের বাড়ি। আর হলুদ জানলাটা, আমাদের শোবার ঘর।",
+   "direction": "ফিসফিস, ধীরে বোঝা। \"আমগাছ। ট্যাঙ্ক।\" আলাদা। \"আমাদের শোবার ঘর\" শেষে ঠান্ডা।",
+   "pause_after": 0.4,
+   "words": 12,
+   "file": "S03P1-07_MEGHLA.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P1-08",
+   "speaker": "NAR",
+   "tags": "[slow, uneasy]",
+   "text": "নয় নম্বর ছবিতে প্রথমবার একজন মানুষ। হলুদ জানলার ভেতরে বসে আছে। লম্বা বেণি। বেণিতে লাল ফিতে।",
+   "direction": "ধীর, অস্বস্তি। \"লম্বা বেণি। বেণিতে লাল ফিতে।\" আলাদা আলাদা, প্রতিটায় ভয় বাড়ে।",
+   "pause_after": 0.3,
+   "words": 16,
+   "file": "S03P1-08_NAR.wav",
+   "est_seconds": 7.6
+  },
+  {
+   "id": "P1-09",
+   "speaker": "MEGHLA",
+   "tags": "[frightened whisper]",
+   "text": "লাল ফিতে। এটা তো আমি। কেউ রাতে আমাকে দেখে।",
+   "direction": "ভয়ের ফিসফিস। \"এটা তো আমি।\" থেমে। শেষ বাক্য কাঁপা।",
+   "pause_after": 0.4,
+   "words": 9,
+   "file": "S03P1-09_MEGHLA.wav",
+   "est_seconds": 3.9
+  },
+  {
+   "id": "P1-10",
+   "speaker": "NAR",
+   "tags": "[fear peak]",
+   "text": "কাগজটা হাত থেকে পড়ে গেল। সারা দুপুর মেঘলা আর জানলার কাছে গেল না। গলির ওপারের প্রতিটা জানলা যেন একেকটা চোখ। সন্ধেয় শুভ ফিরতেই মেঘলা সবকটা ছবি টেবিলে সাজিয়ে দিল।",
+   "direction": "ভয়ের চূড়া। \"গলির ওপারের প্রতিটা জানলা যেন একেকটা চোখ\" ধীরে। শেষ বাক্য দ্রুত, তাড়াহুড়ো।",
+   "pause_after": 0.3,
+   "words": 29,
+   "file": "S03P1-10_NAR.wav",
+   "est_seconds": 13.8
+  },
+  {
+   "id": "P1-11",
+   "speaker": "MEGHLA",
+   "tags": "[shaken, showing him]",
+   "text": "দেখো। নয়টা ছবি। আর শেষেরটায়, আমি।",
+   "direction": "কাঁপা, ছবি দেখাতে দেখাতে। \"আর শেষেরটায়, আমি।\" থেমে।",
+   "pause_after": 0.3,
+   "words": 6,
+   "file": "S03P1-11_MEGHLA.wav",
+   "est_seconds": 2.6
+  },
+  {
+   "id": "P1-12",
+   "speaker": "SHUVO",
+   "tags": "[worried, firm]",
+   "text": "বাচ্চার আঁকা, মানছি। কিন্তু একটা বাচ্চা রোজ ভোরে আমাদের দরজায় একা আসে কী করে? কেউ পাঠাচ্ছে। কেউ রাতে আমাদের ঘরে চোখ রাখছে। আজ থেকে রাতে আলো নিভিয়ে পর্দা টেনে দেবে।",
+   "direction": "চিন্তিত, দৃঢ়, রক্ষাকারী। যুক্তি দিয়ে বলা। শেষ বাক্য সিদ্ধান্তের সুরে (পরে এটাই ভুল প্রমাণ হবে, তাই রাগী নয়)।",
+   "pause_after": 0.4,
+   "words": 30,
+   "file": "S03P1-12_SHUVO.wav",
+   "est_seconds": 13.0
+  },
+  {
+   "id": "P1-13",
+   "speaker": "NAR",
+   "tags": "[irony, quiet]",
+   "text": "সেই রাতে প্রথমবার মেঘলার জানলা অন্ধকার রইল। আর পর্দার ওপারে কে আছে, এই ভয়ে ও সারারাত জেগে রইল।",
+   "direction": "শান্ত ব্যঙ্গ। \"প্রথমবার মেঘলার জানলা অন্ধকার রইল\" ধীরে।",
+   "pause_after": 0.4,
+   "words": 18,
+   "file": "S03P1-13_NAR.wav",
+   "est_seconds": 8.6
+  },
+  {
+   "id": "P1-14",
+   "speaker": "NAR",
+   "tags": "[tense, then a blow]",
+   "text": "ভোরে দরজার নিচে আবার কাগজ। একই বাড়ি। কিন্তু হলুদ জানলাটা কালো ক্রেয়নে ঘষে ঘষে অন্ধকার করা। এত জোরে, যে কাগজ ছিঁড়ে গেছে। নিচে কাঁপা কাঁপা অক্ষরে লেখা, আলো নিভে গেছে।",
+   "direction": "টানটান, তারপর আঘাত। \"এত জোরে, যে কাগজ ছিঁড়ে গেছে\" ধীরে। \"আলো নিভে গেছে\" শেষে আলাদা, ঠান্ডা।",
+   "pause_after": 0.5,
+   "words": 30,
+   "file": "S03P1-14_NAR.wav",
+   "est_seconds": 14.3
+  },
+  {
+   "id": "P1-15",
+   "speaker": "MEGHLA",
+   "tags": "[barely voiced, a chill]",
+   "text": "আলো নিভে গেছে। কার আলো? আমি কার কী নিভিয়ে দিলাম?",
+   "direction": "প্রায় নিঃশব্দ, শিউরে ওঠা। প্রশ্নগুলো ছোট ছোট।",
+   "pause_after": 0.4,
+   "words": 10,
+   "file": "S03P1-15_MEGHLA.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P1-16",
+   "speaker": "NAR",
+   "tags": "[cliffhanger, very slow]",
+   "text": "তার পরের দিন কোনো ছবি এল না। তার পরের দিনও না। যে রোজ রাতে মেঘলার জানলার দিকে তাকিয়ে থাকত, আলো নেভার পর তার কী হলো?",
+   "direction": "ক্লিফহ্যাঙ্গার, খুব ধীর। \"তার পরের দিনও না।\" থেমে। শেষ প্রশ্ন ঝুলে থাকে।",
+   "pause_after": 0.0,
+   "words": 25,
+   "file": "S03P1-16_NAR.wav",
+   "est_seconds": 11.9
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "series": "S03",
+ "episode": 3,
+ "title": "শেষ পর্ব — দুটো জানলা · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "A Little Girl Waited at the Window Every Night. Tonight, a Light Answered. | শেষ পর্ব",
+ "end_card": "সমাপ্ত",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-16); audio pending.",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
+  "NUSRAT": "প্রস্তাব: **Nusrat (Easygoing and Friendly)**, মধ্যবয়সী, নরম, উষ্ণ, ক্লান্ত সুর মানায় (নামটাও মিলে যায়, কাকতালীয়)। বিকল্প: Israt (Female Bangla Storyteller)। S07-এও লাগবে। শুনে চূড়ান্ত",
+  "RAFI": "**বাছাই বাকি।** বাংলা লাইব্রেরিতে ৮ বছরের ছেলের কণ্ঠ নেই। প্রস্তাব: ElevenLabs Voice Design-এ বর্ণনা দিয়ে নতুন কণ্ঠ (৮ বছরের বাঙালি ছেলে, চঞ্চল, সরল), তার আগে আপনার অনুমতি (ক্রেডিট লাগতে পারে)",
+  "SHUVO": "Mehedi (Calm Bangla Narrator)",
+  "MIMI": "**বাছাই বাকি।** ৬ বছরের মেয়ের কণ্ঠ লাইব্রেরিতে নেই। শুধু একটা লাইন (P3-19)। Voice Design, রাফির সঙ্গেই, আপনার অনুমতিতে"
+ },
+ "lines": [
+  {
+   "id": "P3-01",
+   "speaker": "NAR",
+   "tags": "[hook, hushed, memory]",
+   "text": "গলির মোড়ে একটা ট্যাক্সির আলো মিলিয়ে যাচ্ছে। জানলায় দাঁড়িয়ে ছোট্ট মিমি।",
+   "direction": "হুক, চাপা, স্মৃতির সুর। \"মিলিয়ে যাচ্ছে\" ধীরে।",
+   "pause_after": 0.3,
+   "words": 11,
+   "file": "S03P3-01_NAR.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P3-02",
+   "speaker": "MEGHLA",
+   "tags": "[gentle, hesitant]",
+   "text": "ভাবি, মিমির বাবা কোথায়? উনি কি…",
+   "direction": "নরম, দ্বিধা, প্রশ্ন শেষ করে না।",
+   "pause_after": 0.3,
+   "words": 6,
+   "file": "S03P3-02_MEGHLA.wav",
+   "est_seconds": 2.6
+  },
+  {
+   "id": "P3-03",
+   "speaker": "NUSRAT",
+   "tags": "[tired, candid, making tea]",
+   "text": "না না, বেঁচে আছে। দুবাইয়ে, একটা নির্মাণ সাইটে। তিন মাস হলো গেছে। মিমি জানলা থেকে ট্যাক্সিটা চলে যেতে দেখেছিল। সেই থেকে ওর কাছে অন্ধকার মানে, কেউ চলে যাওয়া।",
+   "direction": "\"না না, বেঁচে আছে।\" তাড়াতাড়ি, একটু হাসি। তারপর ক্লান্ত সরলতা। শেষ বাক্য ধীরে।",
+   "pause_after": 0.4,
+   "words": 28,
+   "file": "S03P3-03_NUSRAT.wav",
+   "est_seconds": 12.2
+  },
+  {
+   "id": "P3-04",
+   "speaker": "NUSRAT",
+   "tags": "[weary, honest]",
+   "text": "ধার শোধ না হওয়া পর্যন্ত আমাকে রাতের শিফট করতেই হবে। শাশুড়ি কানে শোনেন না, আটটায় ঘুমিয়ে পড়েন। বাচ্চাদুটো রাতে একা জেগে থাকে।",
+   "direction": "ক্লান্ত, সৎ, অভিযোগ নয়।",
+   "pause_after": 0.4,
+   "words": 22,
+   "file": "S03P3-04_NUSRAT.wav",
+   "est_seconds": 9.6
+  },
+  {
+   "id": "P3-05",
+   "speaker": "NAR",
+   "tags": "[storytelling, building]",
+   "text": "তারপর এল সেই ঝড়ের রাত। অন্য রাতে পাড়ার হাজার আলোর ভিড়ে মেঘলার জানলা কারো চোখে পড়ত না। সেদিন গোটা পাড়া অন্ধকার। মিমি কাঁপছিল। আর উল্টো দিকের দোতলায় শুধু একটা আলো জেগে ছিল।",
+   "direction": "গল্প জমে উঠছে। \"সেদিন গোটা পাড়া অন্ধকার।\" থেমে। শেষ বাক্য নরম, উষ্ণ।",
+   "pause_after": 0.4,
+   "words": 32,
+   "file": "S03P3-05_NAR.wav",
+   "est_seconds": 15.2
+  },
+  {
+   "id": "P3-06",
+   "speaker": "RAFI",
+   "tags": "[simple, serious]",
+   "text": "মিমি বলল, ওই আন্টি জেগে আছে। আন্টি জেগে থাকলে কেউ চলে যাবে না। তারপর ঘুমিয়ে পড়ল। আর নয় নম্বর ছবিটা…",
+   "direction": "সরল, গম্ভীর শিশু। মিমির কথা বলতে গিয়ে গলা নরম। শেষে ঝুলে যায়।",
+   "pause_after": 0.3,
+   "words": 20,
+   "file": "S03P3-06_RAFI.wav",
+   "est_seconds": 8.7
+  },
+  {
+   "id": "P3-07",
+   "speaker": "NAR",
+   "tags": "[explaining, warm]",
+   "text": "ছবিগুলো রাফির বুদ্ধি। অচেনা দরজায় কড়া নাড়া মায়ের বারণ, তাই স্কুলভ্যানে ওঠার আগে চুপিচুপি দরজার নিচে। প্রতিটা ছবি দুবার আঁকত। একটা আলো আন্টির, একটা মিমির দেয়ালের।",
+   "direction": "উষ্ণ ব্যাখ্যা, হালকা হাসি। \"প্রতিটা ছবি দুবার আঁকত।\" থেমে।",
+   "pause_after": 0.3,
+   "words": 26,
+   "file": "S03P3-07_NAR.wav",
+   "est_seconds": 12.4
+  },
+  {
+   "id": "P3-08",
+   "speaker": "RAFI",
+   "tags": "[proud, then shy]",
+   "text": "শুধু নয় নম্বরটা আমি আঁকিনি। ওটা মিমির।",
+   "direction": "গর্ব, তারপর লাজুক।",
+   "pause_after": 0.4,
+   "words": 7,
+   "file": "S03P3-08_RAFI.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P3-09",
+   "speaker": "NAR",
+   "tags": "[emotional peak, slow]",
+   "text": "ছয় বছরের জীবনে মিমির আঁকা প্রথম মানুষ। মাকে নয়, বাবাকে নয়। আলো আন্টিকে।",
+   "direction": "আবেগের চূড়া, ধীর। \"মাকে নয়, বাবাকে নয়।\" থেমে থেমে। \"আলো আন্টিকে।\" সবচেয়ে নরম।",
+   "pause_after": 0.6,
+   "words": 13,
+   "file": "S03P3-09_NAR.wav",
+   "est_seconds": 6.2
+  },
+  {
+   "id": "P3-10",
+   "speaker": "NAR",
+   "tags": "[realization, quiet]",
+   "text": "যে আলো মেঘলা জ্বালত নিজের একা রাত কাটাতে, সেটাই ছিল গলির ওপারে একটা বাচ্চার রোজ রাতের সাহস। মেঘলা মিমির খাটের পাশে বসল। রাফির টর্চটা রাখল মিমির হাতের কাছে।",
+   "direction": "উপলব্ধি, শান্ত। প্রথম বাক্য ধীরে। শেষ দুই বাক্য কোমল কাজের বর্ণনা।",
+   "pause_after": 0.4,
+   "words": 28,
+   "file": "S03P3-10_NAR.wav",
+   "est_seconds": 13.3
+  },
+  {
+   "id": "P3-11",
+   "speaker": "MEGHLA",
+   "tags": "[tender, close, almost a whisper]",
+   "text": "আজ রাত দশটায় আমার জানলায় একটা আলো তিনবার জ্বলবে, তিনবার নিভবে। মানে, আমি আছি। তুমি ঘুমিয়ে পোড়ো।",
+   "direction": "কোমল, কাছে ঝুঁকে, প্রায় ফিসফিস। \"মানে, আমি আছি।\" থেমে। (\"পোড়ো\" = ঘুমিয়ে পড়ো, উচ্চারণ ঝুঁকি, §৪)",
+   "pause_after": 0.5,
+   "words": 17,
+   "file": "S03P3-11_MEGHLA.wav",
+   "est_seconds": 7.4
+  },
+  {
+   "id": "P3-12",
+   "speaker": "NAR",
+   "tags": "[soft]",
+   "text": "মিমি মুখ ফেরাল না। কিন্তু কাঁথার নিচ থেকে একটা ছোট্ট হাত বেরিয়ে এসে টর্চটা শক্ত করে ধরল।",
+   "direction": "নরম। \"একটা ছোট্ট হাত\" ধীরে।",
+   "pause_after": 0.4,
+   "words": 17,
+   "file": "S03P3-12_NAR.wav",
+   "est_seconds": 8.1
+  },
+  {
+   "id": "P3-13",
+   "speaker": "NAR",
+   "tags": "[warm, steady]",
+   "text": "সন্ধেয় শুভ সব শুনে অনেকক্ষণ চুপ করে রইল। তারপর বেরিয়ে গিয়ে ফিরল একটা ছোট্ট হলুদ বাতি নিয়ে। নিজের হাতে জানলায় লাগাল, আর পর্দাটা পুরো সরিয়ে দিল।",
+   "direction": "উষ্ণ, স্থির। শুভর কাজ। \"পর্দাটা পুরো সরিয়ে দিল\" শেষে জোর।",
+   "pause_after": 0.3,
+   "words": 26,
+   "file": "S03P3-13_NAR.wav",
+   "est_seconds": 12.4
+  },
+  {
+   "id": "P3-14",
+   "speaker": "SHUVO",
+   "tags": "[ashamed, sincere]",
+   "text": "এ জানলায় আর কোনোদিন পর্দা পড়বে না।",
+   "direction": "লজ্জিত, আন্তরিক, নিচু।",
+   "pause_after": 0.5,
+   "words": 7,
+   "file": "S03P3-14_SHUVO.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P3-15",
+   "speaker": "NAR",
+   "tags": "[tense, then warm]",
+   "text": "রাত দশটা। মেঘলা মোবাইলের টর্চটা তিনবার জ্বালাল, তিনবার নেভাল। গলির ওপারে কয়েক সেকেন্ড কিছু হলো না। তারপর তিনতলার জানলায় একটা ছোট্ট আলো জ্বলে উঠল। তিনবার। কাঁপা কাঁপা হাতে।",
+   "direction": "টানটান, তারপর উষ্ণ। \"কয়েক সেকেন্ড কিছু হলো না।\" থেমে। \"তিনবার। কাঁপা কাঁপা হাতে।\" আলাদা।",
+   "pause_after": 0.3,
+   "words": 28,
+   "file": "S03P3-15_NAR.wav",
+   "est_seconds": 13.3
+  },
+  {
+   "id": "P3-16",
+   "speaker": "MEGHLA",
+   "tags": "[breathless joy, to Shuvo]",
+   "text": "শুভ, দেখো দেখো। মিমি উত্তর দিয়েছে!",
+   "direction": "আনন্দে দম আটকে।",
+   "pause_after": 0.4,
+   "words": 6,
+   "file": "S03P3-16_MEGHLA.wav",
+   "est_seconds": 2.6
+  },
+  {
+   "id": "P3-17",
+   "speaker": "NAR",
+   "tags": "[gentle resolution]",
+   "text": "মিমির জ্বর সারল। রাফি যেদিন আবার স্কুলে গেল, সেদিন ভোরে দরজার নিচে আবার কাগজ। এবার দুটো বাড়ি, দুটো হলুদ জানলা। মাঝখানে হলুদ ক্রেয়নে টানা একটা লম্বা দাগ। একটা সেতু।",
+   "direction": "নরম সমাধান। \"একটা সেতু।\" শেষে আলাদা।",
+   "pause_after": 0.4,
+   "words": 29,
+   "file": "S03P3-17_NAR.wav",
+   "est_seconds": 13.8
+  },
+  {
+   "id": "P3-18",
+   "speaker": "NAR",
+   "tags": "[warm]",
+   "text": "দুবাইয়ে এক বাবা রোজ রাতে ভিডিও কলে মেয়ের মুখে একই কথা শোনেন।",
+   "direction": "উষ্ণ।",
+   "pause_after": 0.2,
+   "words": 12,
+   "file": "S03P3-18_NAR.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P3-19",
+   "speaker": "MIMI",
+   "tags": "[shy, small, sleepy, 6-year-old girl]",
+   "text": "বাবা, উল্টো দিকে একটা আলো আন্টি থাকে। ও কোথাও চলে যায় না।",
+   "direction": "লাজুক, ছোট্ট, ঘুম-ঘুম শিশু, ভিডিও কলে (এডিটে ফোনের ভাব)।",
+   "pause_after": 0.5,
+   "words": 12,
+   "file": "S03P3-19_MIMI.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P3-20",
+   "speaker": "NAR",
+   "tags": "[final line, slow]",
+   "text": "আর মেঘলা এখন রাতে ঘুমিয়ে পড়ে। জেগে থাকে শুধু আলোটা।",
+   "direction": "শেষ লাইন, ধীর। \"জেগে থাকে শুধু আলোটা।\" নামিয়ে থামা। পরে ২ সে. নীরবতা, তারপর \"সমাপ্ত\"।",
+   "pause_after": 0.0,
+   "words": 10,
+   "file": "S03P3-20_NAR.wav",
+   "est_seconds": 4.8
+  }
+ ]
+}

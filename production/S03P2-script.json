@@ -1,0 +1,214 @@
+{
+ "series": "S03",
+ "episode": 2,
+ "title": "পর্ব ২ — আলো আন্টি · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "She Turned Off Her Light. Across the Street, Someone Stopped Sleeping. | পর্ব ২",
+ "end_card": "কী হলো? জানতে চোখ রাখুন, শেষ পর্ব",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-16); audio pending.",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
+  "NUSRAT": "প্রস্তাব: **Nusrat (Easygoing and Friendly)**, মধ্যবয়সী, নরম, উষ্ণ, ক্লান্ত সুর মানায় (নামটাও মিলে যায়, কাকতালীয়)। বিকল্প: Israt (Female Bangla Storyteller)। S07-এও লাগবে। শুনে চূড়ান্ত",
+  "RAFI": "**বাছাই বাকি।** বাংলা লাইব্রেরিতে ৮ বছরের ছেলের কণ্ঠ নেই। প্রস্তাব: ElevenLabs Voice Design-এ বর্ণনা দিয়ে নতুন কণ্ঠ (৮ বছরের বাঙালি ছেলে, চঞ্চল, সরল), তার আগে আপনার অনুমতি (ক্রেডিট লাগতে পারে)"
+ },
+ "lines": [
+  {
+   "id": "P2-01",
+   "speaker": "NAR",
+   "tags": "[hook, hushed, tense]",
+   "text": "ভোর পাঁচটা। অন্ধকারে দরজার পাশে ওত পেতে মেঘলা।",
+   "direction": "হুক, চাপা, টানটান। \"ভোর পাঁচটা।\" আলাদা।",
+   "pause_after": 0.2,
+   "words": 8,
+   "file": "S03P2-01_NAR.wav",
+   "est_seconds": 3.8
+  },
+  {
+   "id": "P2-02",
+   "speaker": "MEGHLA",
+   "tags": "[whisper, determined]",
+   "text": "আজ যে-ই আসুক, আমি ধরবই। দেখি কে আঁকে।",
+   "direction": "ফিসফিস, জেদ।",
+   "pause_after": 0.3,
+   "words": 8,
+   "file": "S03P2-02_MEGHLA.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P2-03",
+   "speaker": "NAR",
+   "tags": "[waiting, then searching]",
+   "text": "ছটা বাজল। সাতটা। কেউ এল না। মেঘলা নেমে গিয়ে দাঁড়াল উল্টো দিকের তিনতলা বাড়িটার সামনে। এখান থেকে ওর জানলা হুবহু ছবির মতো দেখায়।",
+   "direction": "অপেক্ষার ধীর গোনা \"ছটা বাজল। সাতটা।\", তারপর গতি। শেষ বাক্য আবিষ্কারের সুরে।",
+   "pause_after": 0.3,
+   "words": 23,
+   "file": "S03P2-03_NAR.wav",
+   "est_seconds": 11.0
+  },
+  {
+   "id": "P2-04",
+   "speaker": "NAR",
+   "tags": "[observant]",
+   "text": "তিনতলার জানলায় একটা ছোট্ট মুখ ঝলকে সরে গেল। একটু পরে নেমে এলেন এক মহিলা। বেইজ হিজাব, চোখে রাতজাগা ক্লান্তি।",
+   "direction": "পর্যবেক্ষণ, \"ছোট্ট মুখ ঝলকে সরে গেল\" দ্রুত। নুসরাতের বর্ণনা নরম।",
+   "pause_after": 0.3,
+   "words": 19,
+   "file": "S03P2-04_NAR.wav",
+   "est_seconds": 9.0
+  },
+  {
+   "id": "P2-05",
+   "speaker": "NUSRAT",
+   "tags": "[wary, tired]",
+   "text": "কাউকে খুঁজছেন? সকাল থেকে দেখছি, আমাদের বাড়ির দিকে তাকিয়ে আছেন।",
+   "direction": "সতর্ক, ক্লান্ত, একটু সন্দেহ।",
+   "pause_after": 0.3,
+   "words": 10,
+   "file": "S03P2-05_NUSRAT.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P2-06",
+   "speaker": "MEGHLA",
+   "tags": "[flustered]",
+   "text": "আমি উল্টো দিকের বাড়িতে থাকি। দোতলায়, ওই জানলাটা।",
+   "direction": "অপ্রস্তুত, তাড়াতাড়ি ব্যাখ্যা।",
+   "pause_after": 0.3,
+   "words": 8,
+   "file": "S03P2-06_MEGHLA.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P2-07",
+   "speaker": "NAR",
+   "tags": "[a turn]",
+   "text": "মহিলার মুখটা বদলে গেল। যেন অনেকদিনের চেনা কাউকে হঠাৎ সামনে দেখছেন।",
+   "direction": "মোড়, ধীর। \"অনেকদিনের চেনা কাউকে\" নরম বিস্ময়।",
+   "pause_after": 0.3,
+   "words": 11,
+   "file": "S03P2-07_NAR.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P2-08",
+   "speaker": "NUSRAT",
+   "tags": "[surprised, small smile, then tired, worried, candid]",
+   "text": "আরে, আপনিই তাহলে আলো আন্টি! আমি নুসরাত। হাসপাতালে নার্স, রাতের শিফট। মেয়েটার তিন দিন ধরে জ্বর, তাই ছুটি নিয়েছি। ছেলেটাও বোনকে ছেড়ে স্কুলে যাচ্ছে না। জ্বরের ঘোরে মিমি শুধু একটা কথা বলে, আলো আন্টির আলো নিভে গেছে।",
+   "direction": "\"আরে, আপনিই তাহলে আলো আন্টি!\" অবাক হাসি। তারপর ক্লান্ত, খোলামেলা। শেষ বাক্যে মেয়ের জন্য চিন্তা। **৩৭ শব্দ (~১৬ সে.)**, দরকারে \"ছুটি নিয়েছি।\"-র পরে দুই জেনারেশনে ভাগ (লেখা একই)।",
+   "pause_after": 0.4,
+   "words": 37,
+   "file": "S03P2-08_NUSRAT.wav",
+   "est_seconds": 16.1
+  },
+  {
+   "id": "P2-09",
+   "speaker": "NUSRAT",
+   "tags": "[half smile, tired]",
+   "text": "বাচ্চারা বলত, উল্টো দিকের দোতলায় একটা আলো আন্টি থাকে। আমি ভাবতাম বানানো গল্প।",
+   "direction": "আধা হাসি, ক্লান্ত। \"বানানো গল্প\" নিজের ওপর হাসি।",
+   "pause_after": 0.4,
+   "words": 13,
+   "file": "S03P2-09_NUSRAT.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P2-10",
+   "speaker": "NAR",
+   "tags": "[fear turning to guilt]",
+   "text": "মেঘলার বুকের ভেতরটা ঠান্ডা হয়ে গেল। যার ভয়ে ও পর্দা টেনেছিল, সে একটা ছয় বছরের মেয়ে।",
+   "direction": "ভয় থেকে অপরাধবোধ। \"সে একটা ছয় বছরের মেয়ে\" ধীরে, ভারী।",
+   "pause_after": 0.4,
+   "words": 16,
+   "file": "S03P2-10_NAR.wav",
+   "est_seconds": 7.6
+  },
+  {
+   "id": "P2-11",
+   "speaker": "MEGHLA",
+   "tags": "[shaken, quiet]",
+   "text": "ওরা আমার জানলার দিকে তাকিয়ে থাকত? কেন ভাবি?",
+   "direction": "কাঁপা, নিচু। \"কেন ভাবি?\" প্রায় ফিসফিস।",
+   "pause_after": 0.3,
+   "words": 8,
+   "file": "S03P2-11_MEGHLA.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P2-12",
+   "speaker": "NUSRAT",
+   "tags": "[gentle]",
+   "text": "ওপরে আসুন। ওদের ঘরটা নিজের চোখেই দেখুন।",
+   "direction": "নরম, আমন্ত্রণ।",
+   "pause_after": 0.3,
+   "words": 7,
+   "file": "S03P2-12_NUSRAT.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P2-13",
+   "speaker": "NAR",
+   "tags": "[slow, discovering]",
+   "text": "ছোট্ট ঘর। জানলার পাশে খাট, জানলা দিয়ে সোজা মেঘলার শোবার ঘর। কাচে ছোট্ট দুটো হাতের ছাপ। দেয়ালে সাঁটা আরও অনেক ছবি, সবকটায় একটা হলুদ জানলা।",
+   "direction": "ধীর আবিষ্কার। \"কাচে ছোট্ট দুটো হাতের ছাপ\" সবচেয়ে ধীরে।",
+   "pause_after": 0.4,
+   "words": 25,
+   "file": "S03P2-13_NAR.wav",
+   "est_seconds": 11.9
+  },
+  {
+   "id": "P2-14",
+   "speaker": "NAR",
+   "tags": "[tender, then tense]",
+   "text": "খাটে কাঁথা মুড়ি দিয়ে মিমি, জ্বরে মুখ লাল। মেঘলাকে দেখেই দেয়ালের দিকে মুখ ফিরিয়ে নিল। পাশে রাফি। আট বছর, হাতে একটা কালো ক্রেয়ন।",
+   "direction": "কোমল, তারপর টানটান। \"হাতে একটা কালো ক্রেয়ন\" শেষে থামা (পর্ব ১-এর কালো জানলার সূত্র)।",
+   "pause_after": 0.3,
+   "words": 23,
+   "file": "S03P2-14_NAR.wav",
+   "est_seconds": 11.0
+  },
+  {
+   "id": "P2-15",
+   "speaker": "RAFI",
+   "tags": "[angry, hurt, child's voice]",
+   "text": "তুমি পর্দা টেনে দিলে কেন? আলোটা নিভিয়ে দিলে কেন?",
+   "direction": "রাগী, আহত শিশু। প্রশ্ন দুটো আঘাতের মতো।",
+   "pause_after": 0.3,
+   "words": 9,
+   "file": "S03P2-15_RAFI.wav",
+   "est_seconds": 3.9
+  },
+  {
+   "id": "P2-16",
+   "speaker": "MEGHLA",
+   "tags": "[guilty, soft]",
+   "text": "আমি তো ভেবেছিলাম, কেউ রাতে আমাদের…",
+   "direction": "অপরাধী, নরম, বাক্য শেষ হয় না।",
+   "pause_after": 0.2,
+   "words": 6,
+   "file": "S03P2-16_MEGHLA.wav",
+   "est_seconds": 2.6
+  },
+  {
+   "id": "P2-17",
+   "speaker": "RAFI",
+   "tags": "[voice breaking]",
+   "text": "মিমি সারারাত জানলায় বসে ছিল। বলছিল, আলো আন্টিও চলে গেছে। বাবার মতো। জ্বর নিয়েও রোজ রাতে জানলার দিকে তাকিয়ে থাকে।",
+   "direction": "গলা ভেঙে আসে। \"বাবার মতো।\" আলাদা, কাঁপা।",
+   "pause_after": 0.5,
+   "words": 20,
+   "file": "S03P2-17_RAFI.wav",
+   "est_seconds": 8.7
+  },
+  {
+   "id": "P2-18",
+   "speaker": "NAR",
+   "tags": "[cliffhanger, slow]",
+   "text": "বাবার মতো। দেয়ালে একটা বাঁধানো ছবি, এক ভদ্রলোক মিমিকে কোলে নিয়ে হাসছেন। ঘরে আর কোথাও তাঁর কোনো চিহ্ন নেই। সন্ধে নামলেই মেয়েটা আবার জানলার দিকে তাকিয়ে থাকবে। আর মেঘলার জানলায় শুভর কথায় টানা পর্দা। আজ রাতে কি ওই জানলায় আলো জ্বলবে?",
+   "direction": "ক্লিফহ্যাঙ্গার, ধীর। \"বাবার মতো।\" প্রতিধ্বনি। ছবির বর্ণনা নরম। শেষ দুই বাক্য টানটান, শেষ প্রশ্ন ঝুলে। **৪১ শব্দ (~১৯.৫ সে.)**, এক জেনারেশনে খুব লম্বা: \"কোনো চিহ্ন নেই।\"-র পরে ভাগ করার প্রস্তাব (লেখা একই)।",
+   "pause_after": 0.0,
+   "words": 41,
+   "file": "S03P2-18_NAR.wav",
+   "est_seconds": 19.5
+  }
+ ]
+}
