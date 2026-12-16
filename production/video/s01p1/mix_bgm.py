@@ -2,7 +2,7 @@
 # low under the voices, EQ-carved for speech clarity and ducked while anyone speaks. Usage: python3 mix_bgm.py [music_db_below_voice]
 import json,subprocess,re,os,sys
 BELOW=float(sys.argv[1]) if len(sys.argv)>1 else 13.0
-MUSIC=sys.argv[2] if len(sys.argv)>2 else '../../../audio/music/A_lingering_memory.mp3'
+MUSIC=sys.argv[2] if len(sys.argv)>2 else '../../../audio/music/Faded_Memories.mp3'
 # tracks shorter than the episode: one seamless jump back at a spot where the music repeats itself
 # (found by spectral similarity; A_lingering_memory: 32.85 s sounds like 4.50 s, a 28.35 s phrase)
 SEAM={'A_lingering_memory.mp3':(32.85,4.50)}

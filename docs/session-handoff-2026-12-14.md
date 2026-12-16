@@ -8,7 +8,9 @@
 > 2. **S06 "বাবার ঘড়ির দশ মিনিট" লেখা, সংস্করণ ১.১ ✅ অ্যাপ্রুভড** (`stories/series/S06-babar-ghorir-dosh-minit--APPROVED.md`, টুল `production/tools/make_s06.py`; ~২:৩৫ / ~২:৩৬ / ~২:২৪; Dryness ১০/১০/১০; Smoke ৮.৫, পর্বে ১০/৯.৫/১০; নিজের নম্বর ~৮.৫; S01-এর সঙ্গে মিল ব্যবহারকারী মেনে নিয়েছেন; decision-log #৬৮, #৬৯, #৭২)।
 > 3. **ছোট্ট মেঘলা (~৫) ✅ ডিজাইন অনুমোদিত:** `meghla(expr,'child')` (`research/chars.js`, রং `MC`), ছোট চুল, দুই ঝুঁটি, লাল ফিতের বো, স্কুলের পোশাক; শিটের অংশ ৯, আলাদা ছবি `research/character-sheet-meghla-child.png` (decision-log #৭০-৭১; চেকলিস্ট "ত": অন্য বয়সের সংস্করণে চুল-সাজ বয়সের মতো বাস্তব)।
 >
-> **🆕 একদম সর্বশেষ (২০২৬-১২-১৬, decision-log #৯৬):** ব্যাকগ্রাউন্ড মিউজিকের প্রম্পট লেখা (`production/music-prompt-s01p1.md`); ব্যবহারকারী Google Flow-এ বানিয়ে দেবেন, তারপর ~১৩ dB-তে মিক্স আর গল্প মেনে সাজানো (v16)।
+> **🆕 একদম সর্বশেষ (২০২৬-১২-১৬, decision-log #৯৭):** "Faded Memories" (Google Flow, mp3 শুধু লোকালে `audio/music/`) দিয়ে `deliverables/S01-P1-v16-music.mp4`, কণ্ঠের ~১৩ dB নিচে, শোনার অপেক্ষায়। `mix_bgm.py`-এর ডিফল্ট এই গান।
+>
+> **আগের (২০২৬-১২-১৬, decision-log #৯৬):** ব্যাকগ্রাউন্ড মিউজিকের প্রম্পট লেখা (`production/music-prompt-s01p1.md`); ব্যবহারকারী Google Flow-এ বানিয়ে দেবেন, তারপর ~১৩ dB-তে মিক্স আর গল্প মেনে সাজানো (v16)।
 >
 > **আগের (২০২৬-১২-১৬, decision-log #৯৫):** নতুন ট্র্যাক "A lingering memory" (mp3 শুধু লোকালে `audio/music/`) কণ্ঠের ~১৩ dB নিচে: `deliverables/S01-P1-v15-music.mp4`, শোনার অপেক্ষায়; `mix_bgm.py`-এর ডিফল্ট এই ট্র্যাক আর ১৩ dB।
 >
