@@ -1,0 +1,237 @@
+{
+ "series": "S02",
+ "episode": 2,
+ "title": "পর্ব ২ — সোমবারের রান্নাঘর · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "Every Monday, Her Mother-in-Law Locked the Kitchen and Cooked HER Dish | পর্ব ২",
+ "end_card": "কী হলো? জানতে চোখ রাখুন, শেষ পর্ব",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-16); audio pending.",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "MIL": "প্রস্তাব: **Shirin (Bold and Assured)**, মধ্যবয়সী, একটু খসখসে, দৃঢ়। বিকল্প: Farzana (Gentle and Expressive)। শুনে চূড়ান্ত",
+  "MALTI": "প্রস্তাব: **Indrani K (Energetic & Animated)**, নাটুকে, গল্পবাজ। বিকল্প: Nusrat (Easygoing and Friendly)। Shapla নয় (S01-এ রেখা কাকিমা)। শুনে চূড়ান্ত",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
+  "SHUVO": "Mehedi (Calm Bangla Narrator)"
+ },
+ "lines": [
+  {
+   "id": "P2-01",
+   "speaker": "NAR",
+   "tags": "[sharp, ironic]",
+   "text": "ধরা পড়ে শাশুড়ি যা বললেন, তা ডাহা মিথ্যে।",
+   "direction": "হুক, ধারালো ব্যঙ্গ। \"ডাহা মিথ্যে\" জোরে নয়, শুকনো, শেষে থামা।",
+   "pause_after": 0.2,
+   "words": 8,
+   "file": "S02P2-01_NAR.wav",
+   "est_seconds": 3.8
+  },
+  {
+   "id": "P2-02",
+   "speaker": "MIL",
+   "tags": "[forcing calm]",
+   "text": "পুরোনো বাজারের হিসেব। তোমার কাজের কিছু না।",
+   "direction": "জোর করে শান্ত, একটু তাড়াতাড়ি, চোখ সরিয়ে বলার মতো।",
+   "pause_after": 0.3,
+   "words": 7,
+   "file": "S02P2-02_MIL.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P2-03",
+   "speaker": "NAR",
+   "tags": "[dry]",
+   "text": "বাজারের হিসেবের মলাটে কেউ বউমার খুঁত লেখে না। তবু মেঘলা কিছু বলল না। খাতা উঠল আলমারিতে, চাবির গোছা শাশুড়ির আঁচলে।",
+   "direction": "শুকনো রসিকতা প্রথম বাক্যে, তারপর সংযত। \"চাবির গোছা শাশুড়ির আঁচলে\" নিচু, দরজা বন্ধ হওয়ার মতো।",
+   "pause_after": 0.4,
+   "words": 20,
+   "file": "S02P2-03_NAR.wav",
+   "est_seconds": 9.5
+  },
+  {
+   "id": "P2-04",
+   "speaker": "NAR",
+   "tags": "[brisk]",
+   "text": "পরদিন সোমবার সকালে মালতী মাসির ফোন। ও বাড়িতে রোজ কাজ করেন, সব খবর মাসির পেটে।",
+   "direction": "দ্রুত, পরিচয় দেওয়ার সুর, \"সব খবর মাসির পেটে\" হালকা হাসিতে।",
+   "pause_after": 0.2,
+   "words": 15,
+   "file": "S02P2-04_NAR.wav",
+   "est_seconds": 7.1
+  },
+  {
+   "id": "P2-05",
+   "speaker": "MALTI",
+   "tags": "[whispering, excited]",
+   "text": "বউদি, কাউকে বোলো না। মাসিমা প্রতি সোমবার আমায় দশটায় ছুটি দিয়ে দেন। তারপর রান্নাঘরে খিল। আর বাজার থেকে কী আনান জানো?",
+   "direction": "উত্তেজিত ফিসফিস, গোপন খবর বলার মজা। \"রান্নাঘরে খিল\" নাটুকে ঝোঁক। শেষ প্রশ্নে ঝুলিয়ে রাখা।",
+   "pause_after": 0.2,
+   "words": 21,
+   "file": "S02P2-05_MALTI.wav",
+   "est_seconds": 9.1
+  },
+  {
+   "id": "P2-06",
+   "speaker": "MEGHLA",
+   "tags": "[curious, quick]",
+   "text": "কী আনান?",
+   "direction": "দ্রুত, কৌতূহলে টানা। **২ শব্দ, ছোট লাইনের ঝুঁকি, §৪।**",
+   "pause_after": 0.2,
+   "words": 2,
+   "file": "S02P2-06_MEGHLA.wav",
+   "est_seconds": 1.0
+  },
+  {
+   "id": "P2-07",
+   "speaker": "MALTI",
+   "tags": "[triumphant whisper, then guilty giggle]",
+   "text": "মোচা! প্রতি সোমবার। দুপুরে কর্তাবাবু মুখ বেঁকিয়ে সেই মোচা খান, টুঁ শব্দটি করেন না। আর হুকুম, কাউকে যেন না বলি। বিশেষ করে বউমাকে! তা পেট ফুলে যাচ্ছিল বউদি, তাই তোমাকেই বললাম।",
+   "direction": "\"মোচা!\" বিজয়ী ফিসফিস। \"কর্তাবাবু মুখ বেঁকিয়ে\" মজার। \"বিশেষ করে বউমাকে!\" জোর। শেষ বাক্যে অপরাধী খিলখিল।",
+   "pause_after": 0.5,
+   "words": 31,
+   "file": "S02P2-07_MALTI.wav",
+   "est_seconds": 13.5
+  },
+  {
+   "id": "P2-08",
+   "speaker": "NAR",
+   "tags": "[uneasy, fear]",
+   "text": "শাশুড়ি লুকিয়ে মেঘলার পদ রাঁধছেন? কেন? মনে একটা চেনা ভয় এল। হয়তো একদিন সবার সামনে দুটো বাটি পাশাপাশি রাখবেন। আর সেদিন মেঘলার মোচা হারবে।",
+   "direction": "অস্বস্তি থেকে ভয়। প্রশ্ন দুটো ছোট। \"সেদিন মেঘলার মোচা হারবে\" ধীরে, ভয়ের নিচু সুরে।",
+   "pause_after": 0.4,
+   "words": 24,
+   "file": "S02P2-08_NAR.wav",
+   "est_seconds": 11.4
+  },
+  {
+   "id": "P2-09",
+   "speaker": "NAR",
+   "tags": "[serious]",
+   "text": "রাতে শুভকে সব বলল। শুভ এবার আর হাসল না।",
+   "direction": "গম্ভীর, সরল। \"শুভ এবার আর হাসল না\" থেমে।",
+   "pause_after": 0.2,
+   "words": 9,
+   "file": "S02P2-09_NAR.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P2-10",
+   "speaker": "SHUVO",
+   "tags": "[surprised, slow]",
+   "text": "মা মোচা রাঁধেন? আমার উনত্রিশ বছরে মাকে একবারও মোচা রাঁধতে দেখিনি। জিজ্ঞেস করলে বলতেন, ওটা আমার হাতে হয় না। শুধু একবার, মামাবাড়ির কথা উঠতে বলেছিলেন, ওখানে শীতে মোচা হতো। তারপর হঠাৎ চুপ।",
+   "direction": "অবাক, ধীর, স্মৃতি খুঁড়ে বলা। \"উনত্রিশ বছরে… একবারও\" অবিশ্বাসে। \"মামাবাড়ির কথা\" নরম। শেষে \"তারপর হঠাৎ চুপ।\" নিজেও থেমে যাওয়া।",
+   "pause_after": 0.5,
+   "words": 32,
+   "file": "S02P2-10_SHUVO.wav",
+   "est_seconds": 13.9
+  },
+  {
+   "id": "P2-11",
+   "speaker": "NAR",
+   "tags": "[decided, then brisk]",
+   "text": "যে মানুষ জীবনে মোচা রাঁধেননি, তিনি এখন দরজা বন্ধ করে মোচা রাঁধছেন। মেঘলা একটা পরীক্ষা করল। পরের রবিবার মোচা নয়, চিংড়ির মালাইকারি। শ্বশুরমশাই নিলেন দুবার, শুভ তিনবার। শাশুড়ি চামচই তুললেন না। শুধু জিজ্ঞেস করলেন,",
+   "direction": "প্রথম বাক্য সিদ্ধান্তের সুরে, তারপর দ্রুত গল্প। \"শ্বশুরমশাই নিলেন দুবার, শুভ তিনবার\" মজায়। \"শাশুড়ি চামচই তুললেন না\" থেমে। শেষে \"জিজ্ঞেস করলেন,\" নিচু।",
+   "pause_after": 0.15,
+   "words": 34,
+   "file": "S02P2-11_NAR.wav",
+   "est_seconds": 16.2
+  },
+  {
+   "id": "P2-12",
+   "speaker": "MIL",
+   "tags": "[suppressed restlessness]",
+   "text": "মোচা আনোনি?",
+   "direction": "চাপা অস্থিরতা, যেন না চাইতেও বেরিয়ে গেল। **২ শব্দ, ছোট লাইনের ঝুঁকি, §৪।**",
+   "pause_after": 0.3,
+   "words": 2,
+   "file": "S02P2-12_MIL.wav",
+   "est_seconds": 1.0
+  },
+  {
+   "id": "P2-13",
+   "speaker": "MEGHLA",
+   "tags": "[polite, a tiny jab]",
+   "text": "আপনার তো ভালো লাগে না মা। তাই ভাবলাম…",
+   "direction": "ভদ্র, মিষ্টি, কিন্তু ভেতরে ছোট্ট খোঁচা। \"তাই ভাবলাম…\" ঝুলিয়ে।",
+   "pause_after": 0.2,
+   "words": 8,
+   "file": "S02P2-13_MEGHLA.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P2-14",
+   "speaker": "MIL",
+   "tags": "[too quickly, then forcing sternness]",
+   "text": "না না, এনো। পরের রবিবার এনো। খুঁতগুলো ঠিক করে।",
+   "direction": "খুব তাড়াতাড়ি \"না না, এনো\", তারপর জোর করে কড়া হওয়া। \"খুঁতগুলো ঠিক করে\" রাশভারী মুখোশ।",
+   "pause_after": 0.4,
+   "words": 9,
+   "file": "S02P2-14_MIL.wav",
+   "est_seconds": 3.9
+  },
+  {
+   "id": "P2-15",
+   "speaker": "NAR",
+   "tags": "[soft]",
+   "text": "মেঘলা খুঁতের কথাটা শুনল না। শুনল গলার কাঁপুনিটা। যেন খুব দরকারি কিছু হাত থেকে ফসকে যাচ্ছে।",
+   "direction": "নরম, অন্তর্দৃষ্টি। \"শুনল গলার কাঁপুনিটা\" ধীরে, শেষ বাক্য প্রায় ফিসফিসে।",
+   "pause_after": 0.5,
+   "words": 16,
+   "file": "S02P2-15_NAR.wav",
+   "est_seconds": 7.6
+  },
+  {
+   "id": "P2-16",
+   "speaker": "NAR",
+   "tags": "[tense]",
+   "text": "পরদিন সোমবার, বেলা এগারোটায় মালতী মাসির পাঠানো একটা ছবি। সঙ্গে ভয়েস নোট।",
+   "direction": "টানটান, খবর আসার সুর। \"একটা ছবি। সঙ্গে ভয়েস নোট।\" আলাদা।",
+   "pause_after": 0.2,
+   "words": 12,
+   "file": "S02P2-16_NAR.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P2-17",
+   "speaker": "MALTI",
+   "tags": "[voice note, hushed]",
+   "text": "বউদি, থলে ফেলে গিয়েছিলাম, ফিরে দেখি রান্নাঘরের দরজা ভেজানো, মাসিমা খাতাটা খুলে রেখে কলঘরে। আমি তো পড়তে পারি না। দেখো তো, কী লেখা।",
+   "direction": "ভয়েস নোট (এডিটে ফোনের ভাব), চাপা, তাড়াহুড়ো। \"আমি তো পড়তে পারি না\" সরল। শেষ প্রশ্ন কৌতূহলে।",
+   "pause_after": 0.4,
+   "words": 23,
+   "file": "S02P2-17_MALTI.wav",
+   "est_seconds": 10.0
+  },
+  {
+   "id": "P2-18",
+   "speaker": "MIL",
+   "tags": "[reading her own note, tired, cracking on the word মায়ের]",
+   "text": "মোচার ঘণ্ট, আট নম্বর চেষ্টা। নুন দেড় চামচ, নারকেল আধ বাটি, ঘি এক চামচ। হলো না। এবারও মায়ের মতো হলো না।",
+   "direction": "শাশুড়ির নিজের লেখা পড়া, ক্লান্ত, আধো স্বগতোক্তি। মাপগুলো একঘেয়ে (P1-09-এর একই মাপ)। \"হলো না।\" থেমে। \"মায়ের মতো\" শব্দে গলা ভাঙা।",
+   "pause_after": 0.6,
+   "words": 21,
+   "file": "S02P2-18_MIL.wav",
+   "est_seconds": 9.1
+  },
+  {
+   "id": "P2-19",
+   "speaker": "NAR",
+   "tags": "[slow]",
+   "text": "মা শব্দটার ওপর কয়েক ফোঁটা শুকনো জলের দাগ।",
+   "direction": "ধীর, নরম। \"শুকনো জলের দাগ\" প্রায় ফিসফিস।",
+   "pause_after": 0.4,
+   "words": 8,
+   "file": "S02P2-19_NAR.wav",
+   "est_seconds": 3.8
+  },
+  {
+   "id": "P2-20",
+   "speaker": "NAR",
+   "tags": "[building, cliffhanger]",
+   "text": "মায়ের মতো। মেঘলা প্রথমে ভাবল, নিজের মা। শাশুড়ি কি ওর মায়ের সঙ্গে পাল্লা দিচ্ছেন? কিন্তু কেউ কি প্রতিদ্বন্দ্বীর নাম লিখে কাঁদে? তাহলে কোন মা?",
+   "direction": "প্রশ্ন বাড়তে থাকে, প্রতিটা আগেরটার চেয়ে টানটান। \"তাহলে কোন মা?\" ক্লিফহ্যাঙ্গার, ধীরে, ঝুলে থাকে।",
+   "pause_after": 0.0,
+   "words": 24,
+   "file": "S02P2-20_NAR.wav",
+   "est_seconds": 11.4
+  }
+ ]
+}
