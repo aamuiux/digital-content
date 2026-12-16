@@ -5,7 +5,7 @@ const css=`@font-face{font-family:BD;font-weight:600;src:url(${FONT})}
 body{margin:0;width:1080px;height:1920px;background:transparent;font-family:BD,sans-serif;font-weight:600;position:relative;color:${INK}}
 .n{position:absolute;left:50%;transform:translateX(-50%);top:285px;max-width:960px;box-sizing:border-box;text-align:center;font-size:50px;line-height:1.25;background:#ecc9d2;border:5px solid ${INK};border-radius:46px;padding:10px 44px 16px;box-shadow:0 6px 0 rgba(31,23,19,.18)}
 .n em,.b em{font-style:normal;color:#8a1c3b}
-.w{visibility:hidden}.w.v{visibility:visible}
+.w{visibility:hidden;white-space:nowrap}.w.v{visibility:visible}
 .b{position:absolute;width:max-content;max-width:860px;box-sizing:border-box;padding:18px 40px 24px;border-radius:44px;font-size:54px;line-height:1.25;text-align:center;border:6px solid ${INK};box-shadow:0 8px 0 rgba(31,23,19,.18)}
 .b::before{content:"";position:absolute;bottom:-44px;left:var(--tx);width:0;height:0;border-left:26px solid transparent;border-right:26px solid transparent;border-top:44px solid ${INK};transform:translateX(-50%)}
 .b::after{content:"";position:absolute;bottom:-31px;left:var(--tx);width:0;height:0;border-left:20px solid transparent;border-right:20px solid transparent;border-top:36px solid var(--bg);transform:translateX(-50%)}
@@ -20,7 +20,7 @@ const map={};
 for(const it of spec.items){map[it.id]=[];
  for(let k=0;k<=it.words.length;k++){
   const ws=it.words.map((w,i)=>`<span class="w ${i<k?'v':''}">${it.hl[i]?`<em>${w}</em>`:w}</span>`).join(' ');
-  const html=it.kind==='narr'?`<div class="n">${ws}</div>`:`<div class="b" id="bb" style="background:${BG[it.who]};--bg:${BG[it.who]};bottom:${1920-it.bot}px;left:${it.fx}px;transform:translateX(-50%);--tx:50%">${ws}</div>`;
+  const html=it.kind==='narr'?`<div class="n" style="font-size:${it.fs||50}px${it.fs?';width:max-content':''}">${ws}</div>`:`<div class="b" id="bb" style="background:${BG[it.who]};--bg:${BG[it.who]};bottom:${1920-it.bot}px;left:${it.fx}px;transform:translateX(-50%);--tx:50%">${ws}</div>`;
   await p.evaluate(h=>{document.body.innerHTML=h},html);
   if(it.kind==='bub') await p.evaluate(fx=>{const e=document.getElementById('bb');const r=e.getBoundingClientRect();let sh=0;if(r.left<40)sh=40-r.left;if(r.right>1040)sh=1040-r.right;e.style.left=(fx+sh)+'px';e.style.setProperty('--tx',(r.width/2-sh)+'px')},it.fx);
   await p.evaluate(()=>document.fonts.ready);
