@@ -1,7 +1,7 @@
 # Same mix as mix.py, but the background music is the user's own track (audio/music/River_of_Memory.mp3),
 # low under the voices, EQ-carved for speech clarity and ducked while anyone speaks. Usage: python3 mix_bgm.py [music_db_below_voice]
 import json,subprocess,re,os,sys
-BELOW=float(sys.argv[1]) if len(sys.argv)>1 else 11.0
+BELOW=float(sys.argv[1]) if len(sys.argv)>1 else 12.0
 MUSIC=sys.argv[2] if len(sys.argv)>2 else '../../../audio/music/Faded_Memories.mp3'
 # tracks shorter than the episode: one seamless jump back at a spot where the music repeats itself
 # (found by spectral similarity; A_lingering_memory: 32.85 s sounds like 4.50 s, a 28.35 s phrase)
