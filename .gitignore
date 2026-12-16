@@ -33,3 +33,4 @@ production/video/s01p2/*.log
 production/video/s01p2/jobs*.json
 production/video/s01p2/sheet_states.png
 production/video/s01p2/test*.png
+__pycache__/
