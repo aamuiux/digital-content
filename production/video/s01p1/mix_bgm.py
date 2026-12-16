@@ -1,7 +1,9 @@
+# Standard (2026-12-16, decision #113): music audible in the pauses (~14 dB under the voice), ~7 dB ducking while anyone speaks
+# (~21 dB under the voice), voice band carved out of the music (-2 dB @600 Hz, -6 dB @2 kHz). BELOW is set before the EQ.
 # Same mix as mix.py, but the background music is the user's own track (audio/music/River_of_Memory.mp3),
 # low under the voices, EQ-carved for speech clarity and ducked while anyone speaks. Usage: python3 mix_bgm.py [music_db_below_voice]
 import json,subprocess,re,os,sys
-BELOW=float(sys.argv[1]) if len(sys.argv)>1 else 12.0
+BELOW=float(sys.argv[1]) if len(sys.argv)>1 else 9.0
 MUSIC=sys.argv[2] if len(sys.argv)>2 else '../../../audio/music/Faded_Memories.mp3'
 # tracks shorter than the episode: one seamless jump back at a spot where the music repeats itself
 # (found by spectral similarity; A_lingering_memory: 32.85 s sounds like 4.50 s, a 28.35 s phrase)
@@ -83,10 +85,10 @@ Im,pkm=meas('music_user.wav')
 # music bed is continuous, so its loudness reads higher than the gappy voice bus: target its level BELOW dB under the voice bus
 gm=(Iv-BELOW)-Im
 ins+=['-i','music_user.wav']
-fc.append(f'[{n}:a]highpass=f=70,equalizer=f=2500:width_type=o:width=1.6:g=-4,volume={gm:.2f}dB,afade=t=in:d=2.0,afade=t=out:st={TOT-3.5:.3f}:d=3.5[mu0]');n+=1
+fc.append(f'[{n}:a]highpass=f=70,equalizer=f=600:width_type=o:width=1.2:g=-2,equalizer=f=2000:width_type=o:width=2:g=-6,volume={gm:.2f}dB,afade=t=in:d=2.0,afade=t=out:st={TOT-3.5:.3f}:d=3.5[mu0]');n+=1
 # split voices into the mix and into the sidechain key
 fc.append(''.join(vl)+f'amix=inputs={vn}:normalize=0,asplit=2[vx][key]')
-fc.append('[mu0][key]sidechaincompress=threshold=0.06:ratio=1.8:attack=60:release=700:makeup=1[mu]')
+fc.append('[mu0][key]sidechaincompress=threshold=0.03:ratio=2.5:attack=50:release=700:makeup=1[mu]')
 lab=['[vx]']+lab[vn:]+['[mu]']
 fc.append(''.join(lab)+f'amix=inputs={len(lab)}:normalize=0:dropout_transition=0,aformat=channel_layouts=mono,apad=whole_dur={TOT},atrim=0:{TOT},afade=t=in:d=0.3,afade=t=out:st={TOT-0.6}:d=0.6[m]')
 print('voice bus',Iv,'music raw',Im,'music gain',round(gm,1))
