@@ -1,0 +1,226 @@
+{
+ "series": "S04",
+ "episode": 2,
+ "title": "পর্ব ২ — অচেনা নম্বর · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "Her Brother Sold His Bicycle. The Money Went to One Unknown Number. | পর্ব ২",
+ "end_card": "কী হলো? জানতে চোখ রাখুন, শেষ পর্ব",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-16); audio pending.",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
+  "DIDA": "প্রস্তাব: **Jahanara (Crafty and Wry)**, বয়স্ক নারী, খসখসে, রসিক, \"অ্যানিমেটেড দিদা\"-র জন্যই তৈরি। বিকল্প লাইব্রেরিতে নেই (বয়স্ক নারী কণ্ঠ এই একটাই)। শুনে চূড়ান্ত",
+  "MA": "Sharmin (Soft and Easygoing)",
+  "SHUVO": "Mehedi (Calm Bangla Narrator)"
+ },
+ "lines": [
+  {
+   "id": "P2-01",
+   "speaker": "NAR",
+   "tags": "[hook, tense]",
+   "text": "সাইকেল বেচার টাকায় বারো মাসের রিচার্জ। একটা অচেনা নম্বরে।",
+   "direction": "হুক, টানটান। \"বারো মাসের রিচার্জ\" আলাদা। \"একটা অচেনা নম্বরে।\" ঝুলিয়ে।",
+   "pause_after": 0.2,
+   "words": 9,
+   "file": "S04P2-01_NAR.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P2-02",
+   "speaker": "NAR",
+   "tags": "[urgent]",
+   "text": "পরদিন সকালেই মেঘলা বাপের বাড়ি। অয়ন স্কুলে, স্কুলে ফোন নেওয়া বারণ। টেবিলে ওর বোতাম-টেপা ফোন, স্ক্রিনে রিচার্জের মেসেজ।",
+   "direction": "জরুরি, দ্রুত।",
+   "pause_after": 0.3,
+   "words": 18,
+   "file": "S04P2-02_NAR.wav",
+   "est_seconds": 8.6
+  },
+  {
+   "id": "P2-03",
+   "speaker": "MEGHLA",
+   "tags": "[whisper, shaken]",
+   "text": "বারো মাসের রিচার্জ? কার নম্বরে, অয়ন? কে এমন, যার জন্য সাইকেল বেচতে হয়?",
+   "direction": "ফিসফিস, কাঁপা। শেষ প্রশ্ন ব্যথায়।",
+   "pause_after": 0.3,
+   "words": 13,
+   "file": "S04P2-03_MEGHLA.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P2-04",
+   "speaker": "NAR",
+   "tags": "[quiet, a pang]",
+   "text": "ঘরের কোণে সাইকেলের জায়গাটা ফাঁকা। দেয়ালে শুধু তালার চাবিটা ঝুলছে।",
+   "direction": "নিচু, ব্যথা। \"শুধু তালার চাবিটা ঝুলছে\" ধীরে।",
+   "pause_after": 0.4,
+   "words": 10,
+   "file": "S04P2-04_NAR.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P2-05",
+   "speaker": "MA",
+   "tags": "[certain, half-scandalized]",
+   "text": "কার আবার? নির্ঘাত কোনো মেয়ের পাল্লায় পড়েছে। দিদা তো ন'টায় ঘুমিয়ে কাদা। সেদিন রাতে ওষুধ দিতে গিয়ে দরজার বাইরে থেকে শুনি, ফিসফিস করে বলছে, এবার সবুজটা টেপো, আস্তে, আস্তে।",
+   "direction": "নিশ্চিত, অর্ধেক কেলেঙ্কারির সুরে। \"এবার সবুজটা টেপো, আস্তে, আস্তে\" অয়নের ফিসফিস নকল করে (সূত্র)। \"ন'টায়\" = নটায়।",
+   "pause_after": 0.3,
+   "words": 29,
+   "file": "S04P2-05_MA.wav",
+   "est_seconds": 12.6
+  },
+  {
+   "id": "P2-06",
+   "speaker": "MEGHLA",
+   "tags": "[half-laughing in disbelief]",
+   "text": "মা, অয়ন? একটা মেয়ের জন্য নিজের সাইকেল বেচবে?",
+   "direction": "অবিশ্বাসে আধা হাসি।",
+   "pause_after": 0.3,
+   "words": 8,
+   "file": "S04P2-06_MEGHLA.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P2-07",
+   "speaker": "MA",
+   "tags": "[dramatic]",
+   "text": "এই বয়সের ছেলেরা কী না করে রে! তোর বাবাও তো আমার জন্য…",
+   "direction": "নাটুকে, বাক্য শেষ না করে লজ্জার হাসি।",
+   "pause_after": 0.4,
+   "words": 12,
+   "file": "S04P2-07_MA.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P2-08",
+   "speaker": "NAR",
+   "tags": "[anger shifting]",
+   "text": "জুয়ার ভয় সরে গিয়ে এল রাগ। দিদির কাছে টাকা নিয়ে কোনো মেয়েকে বারো মাসের রিচার্জ? মেঘলা নিজের ফোন থেকে নম্বরটা ডায়াল করল।",
+   "direction": "ভয় থেকে রাগ। শেষ বাক্যে সিদ্ধান্ত।",
+   "pause_after": 0.3,
+   "words": 22,
+   "file": "S04P2-08_NAR.wav",
+   "est_seconds": 10.5
+  },
+  {
+   "id": "P2-09",
+   "speaker": "NAR",
+   "tags": "[the twist, slow]",
+   "text": "আর নিজের স্ক্রিনেই নামটা ভেসে উঠল। এই নম্বর মেঘলার ফোনে আগে থেকেই সেভ করা। নামের জায়গায় লেখা, দিদা।",
+   "direction": "মোড়, ধীর। \"নামের জায়গায় লেখা, দিদা।\" শেষ শব্দ আলাদা, থেমে।",
+   "pause_after": 0.5,
+   "words": 18,
+   "file": "S04P2-09_NAR.wav",
+   "est_seconds": 8.6
+  },
+  {
+   "id": "P2-10",
+   "speaker": "DIDA",
+   "tags": "[cheerful, on the call]",
+   "text": "ও দিদিভাই! এই সকালবেলা? দাঁড়া দাঁড়া, ভিডিওটা চালু করি।",
+   "direction": "ফোনে, খুশি, সরল।",
+   "pause_after": 0.3,
+   "words": 9,
+   "file": "S04P2-10_DIDA.wav",
+   "est_seconds": 3.9
+  },
+  {
+   "id": "P2-11",
+   "speaker": "NAR",
+   "tags": "[connecting the dots]",
+   "text": "পাশের গলিতে দিদার পুরোনো বাড়ি। মেঘলা ফোন কেটে হেঁটেই চলে গেল। দিদা খাটে বসে, কোলে স্মার্টফোন। স্ক্রিনের কোণ থেকে নদীর মতো একটা ফাটা দাগ।",
+   "direction": "দ্রুত হাঁটা, তারপর আবিষ্কার। \"নদীর মতো একটা ফাটা দাগ\" ধীরে।",
+   "pause_after": 0.4,
+   "words": 24,
+   "file": "S04P2-11_NAR.wav",
+   "est_seconds": 11.4
+  },
+  {
+   "id": "P2-12",
+   "speaker": "MEGHLA",
+   "tags": "[stunned, quiet]",
+   "text": "এই দাগ আমি চিনি। এটা তো অয়নের ফোন। আমার বিয়েতে ফেটেছিল।",
+   "direction": "স্তম্ভিত, নিচু। \"এটা তো অয়নের ফোন।\" থেমে।",
+   "pause_after": 0.4,
+   "words": 11,
+   "file": "S04P2-12_MEGHLA.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P2-13",
+   "speaker": "DIDA",
+   "tags": "[proud, tender, a little shy]",
+   "text": "আমার নাতজামাই দিয়েছে রে। আর তোর ভাইটা রোজ রাতে আমার পাশে বসে শেখায়, কোন বোতাম টিপলে তোকে দেখা যায়। সবুজটা টেপো দিদা, আস্তে।",
+   "direction": "গর্বিত, কোমল, একটু লাজুক। \"সবুজটা টেপো দিদা, আস্তে।\" অয়নের কথা নকল করে, মায়ের শোনা কথার সঙ্গে মেলে।",
+   "pause_after": 0.4,
+   "words": 23,
+   "file": "S04P2-13_DIDA.wav",
+   "est_seconds": 10.0
+  },
+  {
+   "id": "P2-14",
+   "speaker": "MEGHLA",
+   "tags": "[voice catching]",
+   "text": "দিদা, তুমি রোজ রাতে এসব শেখো? এই বয়সে?",
+   "direction": "গলা ধরে আসে।",
+   "pause_after": 0.3,
+   "words": 8,
+   "file": "S04P2-14_MEGHLA.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P2-15",
+   "speaker": "DIDA",
+   "tags": "[simple, warm]",
+   "text": "তোকে দেখব বলে শিখব না? চোখে কম দেখি, তাই অয়ন বোতামে লাল কালির দাগ দিয়ে দিয়েছে।",
+   "direction": "সরল, উষ্ণ। প্রথম প্রশ্ন অবাক সত্যের মতো। \"লাল কালির দাগ\" স্নেহে।",
+   "pause_after": 0.5,
+   "words": 16,
+   "file": "S04P2-15_DIDA.wav",
+   "est_seconds": 7.0
+  },
+  {
+   "id": "P2-16",
+   "speaker": "NAR",
+   "tags": "[realization, softer]",
+   "text": "রোজ রাতের ফিসফিস। কোনো মেয়ে নয়, পঁচাত্তর বছরের দিদা। দিদার মুখের চিল কর, ওটাও অয়নের শেখানো। মা ভেবেছিলেন ফোনটা মেঘলা দিয়েছে, মেঘলা ভেবেছিল বাবা-মা। কিন্তু ফোনটা অয়নের, প্যাকটাও অয়নের। মেঘলা শুভকে ফোন করল।",
+   "direction": "উপলব্ধি, নরম। \"পঁচাত্তর বছরের দিদা।\" হাসিমুখে। শেষ দুই বাক্য দ্রুত, তারপর \"মেঘলা শুভকে ফোন করল।\" নিচু।",
+   "pause_after": 0.3,
+   "words": 33,
+   "file": "S04P2-16_NAR.wav",
+   "est_seconds": 15.7
+  },
+  {
+   "id": "P2-17",
+   "speaker": "MEGHLA",
+   "tags": "[tight, controlled]",
+   "text": "শুভ, সত্যি করে বলো তো। দিদার ফোনটা তুমি দিয়েছিলে?",
+   "direction": "চাপা, সংযত, আহত।",
+   "pause_after": 0.3,
+   "words": 9,
+   "file": "S04P2-17_MEGHLA.wav",
+   "est_seconds": 3.9
+  },
+  {
+   "id": "P2-18",
+   "speaker": "SHUVO",
+   "tags": "[long pause, careful, evasive]",
+   "text": "মেঘলা… আমি একটা মিটিংয়ে আছি। রাতে কথা বলি?",
+   "direction": "ফোনে, লম্বা থামা (এডিটে), সাবধানে এড়িয়ে যাওয়া।",
+   "pause_after": 0.4,
+   "words": 8,
+   "file": "S04P2-18_SHUVO.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P2-19",
+   "speaker": "NAR",
+   "tags": "[cliffhanger, slow]",
+   "text": "শুভ মিথ্যে বলতে পারে না। তাই আজ ও কিছুই বলল না। ভাই মিথ্যে বলছে, বরও। একই ফোন নিয়ে দুজন মিলে মেঘলার কাছে কী লুকোচ্ছে?",
+   "direction": "ক্লিফহ্যাঙ্গার। \"তাই আজ ও কিছুই বলল না।\" থেমে। শেষ প্রশ্ন ঝুলে।",
+   "pause_after": 0.0,
+   "words": 24,
+   "file": "S04P2-19_NAR.wav",
+   "est_seconds": 11.4
+  }
+ ]
+}

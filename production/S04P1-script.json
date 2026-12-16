@@ -1,0 +1,238 @@
+{
+ "series": "S04",
+ "episode": 1,
+ "title": "পর্ব ১ — দুশো নিরানব্বই · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "Every Month, Her Little Brother Asked for Exactly 299 Taka. Never One Taka More. | পর্ব ১",
+ "end_card": "কী হলো? জানতে চোখ রাখুন, পর্ব ২",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-16); audio pending.",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
+  "AYON": "প্রস্তাব: **Huzaifa (Energetic Bangla Ads)**, তরুণ, প্রাণবন্ত, ১৭ বছরের দুষ্টু ছেলের কাছাকাছি। বিকল্প: Ahasan (Bangla Storyteller)। রাশেদের (Mahtab Sayem) আর শুভর (Mehedi) থেকে আলাদা শোনাতে হবে। শুনে চূড়ান্ত",
+  "MA": "Sharmin (Soft and Easygoing)",
+  "SHUVO": "Mehedi (Calm Bangla Narrator)",
+  "DIDA": "প্রস্তাব: **Jahanara (Crafty and Wry)**, বয়স্ক নারী, খসখসে, রসিক, \"অ্যানিমেটেড দিদা\"-র জন্যই তৈরি। বিকল্প লাইব্রেরিতে নেই (বয়স্ক নারী কণ্ঠ এই একটাই)। শুনে চূড়ান্ত"
+ },
+ "lines": [
+  {
+   "id": "P1-01",
+   "speaker": "NAR",
+   "tags": "[hook, low, curious]",
+   "text": "প্রতি মাসের এক তারিখে ভাইয়ের ফোন। ঠিক দুশো নিরানব্বই টাকা।",
+   "direction": "হুক, নিচু, কৌতূহলী, শান্ত নয়। \"ঠিক দুশো নিরানব্বই টাকা\" ধীরে, সংখ্যাটা কানে গাঁথবে। ১০ শব্দ, গতি একটু বেশি।",
+   "pause_after": 0.2,
+   "words": 10,
+   "file": "S04P1-01_NAR.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P1-02",
+   "speaker": "AYON",
+   "tags": "[casual, cheeky teen, a little rushed]",
+   "text": "দিদি, এক তারিখ। দুশো নিরানব্বই। কেন, জিজ্ঞেস করবি না, প্লিজ।",
+   "direction": "ফোনে (এডিটে ফোনের ভাব)। দুষ্টু কিশোর, একটু তাড়াহুড়ো। \"প্লিজ\" টেনে।",
+   "pause_after": 0.3,
+   "words": 10,
+   "file": "S04P1-02_AYON.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P1-03",
+   "speaker": "MEGHLA",
+   "tags": "[teasing, fond]",
+   "text": "দিচ্ছি দিচ্ছি। এক টাকা বেশি দিলে কি তোর জাত যাবে?",
+   "direction": "খুনসুটি, স্নেহ। \"জাত যাবে\" হাসিতে।",
+   "pause_after": 0.3,
+   "words": 10,
+   "file": "S04P1-03_MEGHLA.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P1-04",
+   "speaker": "AYON",
+   "tags": "[deadpan]",
+   "text": "যাবে। এক টাকা বেশিও না, কমও না।",
+   "direction": "একদম সোজা মুখে, শুকনো। \"এক টাকা বেশিও না, কমও না।\" ছন্দে।",
+   "pause_after": 0.4,
+   "words": 7,
+   "file": "S04P1-04_AYON.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P1-05",
+   "speaker": "NAR",
+   "tags": "[character intro, light]",
+   "text": "অয়ন, মেঘলার সতেরো বছরের ভাই। মেঘলার বিয়েতে বরযাত্রীর সামনে নাচতে গিয়ে ফোন ফেলে স্ক্রিন ফাটিয়েছিল, কোণ থেকে নদীর মতো একটা দাগ। সবাই হেসেছিল, অয়ন সবচেয়ে জোরে।",
+   "direction": "হালকা, পরিচয়। বিয়ের নাচের অংশ মজায়। \"নদীর মতো একটা দাগ\" স্পষ্ট (মূল সূত্র, পর্ব ২-এ ফিরবে)। \"অয়ন সবচেয়ে জোরে\" হাসিতে।",
+   "pause_after": 0.3,
+   "words": 26,
+   "file": "S04P1-05_NAR.wav",
+   "est_seconds": 12.4
+  },
+  {
+   "id": "P1-06",
+   "speaker": "NAR",
+   "tags": "[turning, a worry begins]",
+   "text": "তিন মাস মেঘলা কিছু না জিজ্ঞেস করেই দিয়েছিল। তারপর মায়ের ফোন।",
+   "direction": "মোড়, চিন্তার শুরু। \"তারপর মায়ের ফোন।\" নিচু।",
+   "pause_after": 0.2,
+   "words": 11,
+   "file": "S04P1-06_NAR.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P1-07",
+   "speaker": "MA",
+   "tags": "[worried, gossipy, fast]",
+   "text": "অয়ন টিফিন খাচ্ছে না রে, শুকিয়ে যাচ্ছে। ফোনটাও নাকি হারিয়েছে, এখন একটা বোতাম-টেপা ফোন। রাতে দিদার কাছে শুতে যায়, অথচ সকালে চোখের নিচে কালি। কাল আমায় দেখেই ফোনটা পকেটে লুকোল।",
+   "direction": "ফোনে, চিন্তিত, গল্পবাজ, দ্রুত, এক নিঃশ্বাসে। \"বোতাম-টেপা ফোন\" স্পষ্ট। শেষ বাক্যে ষড়যন্ত্রের ফিসফিস।",
+   "pause_after": 0.4,
+   "words": 30,
+   "file": "S04P1-07_MA.wav",
+   "est_seconds": 13.0
+  },
+  {
+   "id": "P1-08",
+   "speaker": "NAR",
+   "tags": "[fear growing]",
+   "text": "টিফিনের টাকা বাঁচানো। ফোন হারানো। প্রতি মাসে ঠিক এক অঙ্কের টাকা। মেঘলার মাথায় একটাই কথা ঘুরতে লাগল, যেটা আজকাল খবরে রোজ শোনা যায়। অনলাইন জুয়া।",
+   "direction": "ভয় বাড়ছে, তিনটে টুকরো আলাদা। \"অনলাইন জুয়া।\" একা, ভারী।",
+   "pause_after": 0.4,
+   "words": 25,
+   "file": "S04P1-08_NAR.wav",
+   "est_seconds": 11.9
+  },
+  {
+   "id": "P1-09",
+   "speaker": "MEGHLA",
+   "tags": "[anxious, to Shuvo]",
+   "text": "শুভ, ও কি কোনো অ্যাপে টাকা হারাচ্ছে? সতেরো বছরের ছেলে, কিছু হলে?",
+   "direction": "উদ্বিগ্ন, তাড়াতাড়ি।",
+   "pause_after": 0.3,
+   "words": 12,
+   "file": "S04P1-09_MEGHLA.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P1-10",
+   "speaker": "SHUVO",
+   "tags": "[calm, observant, a little too careful]",
+   "text": "খেয়াল করেছ, কখনো তিনশো চায় না? জুয়ার টাকা কেউ এক টাকা গুনে চায় না। এটা কোনো বিল। দাও, জিজ্ঞেস কোরো না।",
+   "direction": "শান্ত, বুদ্ধিমান, কিন্তু একটু বেশি সাবধান (সে কিছু জানে)। \"এটা কোনো বিল।\" নিশ্চিত। \"জিজ্ঞেস কোরো না\" নরম অনুরোধ।",
+   "pause_after": 0.4,
+   "words": 21,
+   "file": "S04P1-10_SHUVO.wav",
+   "est_seconds": 9.1
+  },
+  {
+   "id": "P1-11",
+   "speaker": "NAR",
+   "tags": "[lighter, comic turn]",
+   "text": "সেই রাতে দিদার ভিডিও কল। বিয়ের পর থেকে দিদা যখন-তখন ফোন করেন। কখনো দুপুরে রান্নার মাঝে, কখনো শ্বশুরবাড়ির খাওয়ার টেবিলে। নতুন ফোনটা কে দিয়েছে, জিজ্ঞেস করলেই দিদা হাসেন, বলেন সিক্রেট। মেঘলা ভেবেছিল, বাবা-মা দিয়েছে।",
+   "direction": "হালকা, মজার মোড়। \"সিক্রেট\" দিদার মতো সুরে একটু নকল। শেষ বাক্য সাধারণ।",
+   "pause_after": 0.2,
+   "words": 34,
+   "file": "S04P1-11_NAR.wav",
+   "est_seconds": 16.2
+  },
+  {
+   "id": "P1-12",
+   "speaker": "DIDA",
+   "tags": "[mischievous, delighted]",
+   "text": "কী রে দিদিভাই, মুখ ভার কেন? চিল কর! তোর বর, আমার নাতজামাই ফোন দিয়েছে, প্যাকও ভরে দেয়, যত খুশি কথা বলব। এই যা, বলে ফেললাম! নাতজামাই কাউকে বলতে বারণ করেছিল।",
+   "direction": "ভিডিও কলে, দুষ্টু আনন্দে উচ্ছ্বসিত। \"চিল কর!\" ইংরেজি শব্দ মজার উচ্চারণে। \"এই যা, বলে ফেললাম!\" জিভ কাটা হাসি।",
+   "pause_after": 0.4,
+   "words": 30,
+   "file": "S04P1-12_DIDA.wav",
+   "est_seconds": 13.0
+  },
+  {
+   "id": "P1-13",
+   "speaker": "MEGHLA",
+   "tags": "[surprised, warm, turning to Shuvo]",
+   "text": "শুভ, তুমি দিদাকে ফোন দিয়েছ? আমাকে বলোনি তো!",
+   "direction": "অবাক, উষ্ণ, ভালোবাসায় একটু অভিমান।",
+   "pause_after": 0.3,
+   "words": 8,
+   "file": "S04P1-13_MEGHLA.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P1-14",
+   "speaker": "SHUVO",
+   "tags": "[caught off guard, bad liar]",
+   "text": "ও… হ্যাঁ। মানে, ওই আর কি। দিদার তো দরকার ছিল।",
+   "direction": "ধরা পড়া, আমতা আমতা, মিথ্যে বলতে কাঁচা। প্রতিটা টুকরোর পর ছোট থামা।",
+   "pause_after": 0.4,
+   "words": 10,
+   "file": "S04P1-14_SHUVO.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P1-15",
+   "speaker": "NAR",
+   "tags": "[building again]",
+   "text": "মেঘলার মন একটু নরম হলো। কিন্তু অয়নের চিন্তা গেল না। পরের মাসের এক তারিখে আবার সেই ফোন।",
+   "direction": "আবার টান। \"আবার সেই ফোন।\" নিচু।",
+   "pause_after": 0.2,
+   "words": 17,
+   "file": "S04P1-15_NAR.wav",
+   "est_seconds": 8.1
+  },
+  {
+   "id": "P1-16",
+   "speaker": "MEGHLA",
+   "tags": "[firm, hurt]",
+   "text": "এবার না। আগে বল কীসের জন্য। নইলে বাবাকে সব বলে দেব।",
+   "direction": "দৃঢ়, আহত। \"নইলে বাবাকে সব বলে দেব।\" হুমকির চেয়ে ব্যথা বেশি।",
+   "pause_after": 0.3,
+   "words": 11,
+   "file": "S04P1-16_MEGHLA.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P1-17",
+   "speaker": "AYON",
+   "tags": "[long silence, then quiet and cold]",
+   "text": "থাক দিদি। আর লাগবে না। তোকে আর কোনোদিন চাইব না।",
+   "direction": "শুরুর নীরবতা এডিটে (জেনারেশনে লম্বা নীরবতা এলে কাটা)। ঠান্ডা, চাপা অভিমান। \"তোকে আর কোনোদিন চাইব না।\" ধীরে।",
+   "pause_after": 0.4,
+   "words": 10,
+   "file": "S04P1-17_AYON.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P1-18",
+   "speaker": "NAR",
+   "tags": "[flat]",
+   "text": "ফোন কেটে গেল। দুদিন পর মায়ের ফোন।",
+   "direction": "সমতল, ফাঁকা।",
+   "pause_after": 0.2,
+   "words": 7,
+   "file": "S04P1-18_NAR.wav",
+   "est_seconds": 3.3
+  },
+  {
+   "id": "P1-19",
+   "speaker": "MA",
+   "tags": "[panicked]",
+   "text": "মেঘলা, অয়ন ওর সাইকেলটা বেচে দিয়েছে!",
+   "direction": "ফোনে, আতঙ্ক।",
+   "pause_after": 0.4,
+   "words": 6,
+   "file": "S04P1-19_MA.wav",
+   "est_seconds": 2.6
+  },
+  {
+   "id": "P1-20",
+   "speaker": "NAR",
+   "tags": "[cliffhanger, slow]",
+   "text": "যে সাইকেলের জন্য ও দুবছর টাকা জমিয়েছিল। দুশো নিরানব্বই টাকার জন্য কেউ সাইকেল বেচে? নাকি টাকাটা আসলে অনেক বড় কিছুর জন্য?",
+   "direction": "ক্লিফহ্যাঙ্গার, ধীর। \"দুবছর টাকা জমিয়েছিল\" ব্যথায়। শেষ প্রশ্ন ঝুলে।",
+   "pause_after": 0.0,
+   "words": 21,
+   "file": "S04P1-20_NAR.wav",
+   "est_seconds": 10.0
+  }
+ ]
+}

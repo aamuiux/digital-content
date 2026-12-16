@@ -1,0 +1,226 @@
+{
+ "series": "S04",
+ "episode": 3,
+ "title": "শেষ পর্ব — নাতজামাইয়ের পক্ষ থেকে · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "Her Husband and Her Brother Told the Same Lie. Her Grandmother Must Never Know Why. | শেষ পর্ব",
+ "end_card": "সমাপ্ত",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-16); audio pending.",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "AYON": "প্রস্তাব: **Huzaifa (Energetic Bangla Ads)**, তরুণ, প্রাণবন্ত, ১৭ বছরের দুষ্টু ছেলের কাছাকাছি। বিকল্প: Ahasan (Bangla Storyteller)। রাশেদের (Mahtab Sayem) আর শুভর (Mehedi) থেকে আলাদা শোনাতে হবে। শুনে চূড়ান্ত",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
+  "SHUVO": "Mehedi (Calm Bangla Narrator)",
+  "DIDA": "প্রস্তাব: **Jahanara (Crafty and Wry)**, বয়স্ক নারী, খসখসে, রসিক, \"অ্যানিমেটেড দিদা\"-র জন্যই তৈরি। বিকল্প লাইব্রেরিতে নেই (বয়স্ক নারী কণ্ঠ এই একটাই)। শুনে চূড়ান্ত"
+ },
+ "lines": [
+  {
+   "id": "P3-01",
+   "speaker": "NAR",
+   "tags": "[hook, low]",
+   "text": "এক ফোনের দুটো মিথ্যে। একটা ভাইয়ের, একটা বরের।",
+   "direction": "হুক, নিচু। \"একটা ভাইয়ের, একটা বরের।\" ছন্দে।",
+   "pause_after": 0.2,
+   "words": 8,
+   "file": "S04P3-01_NAR.wav",
+   "est_seconds": 3.8
+  },
+  {
+   "id": "P3-02",
+   "speaker": "NAR",
+   "tags": "[tension]",
+   "text": "দুপুরে স্কুল থেকে সোজা দিদার বাড়ি এল অয়ন, রোজ যেমন আসে। দরজায় দাঁড়িয়ে দেখল, দিদার পাশে দিদি। দিদির হাতে ওর ফাটা ফোন।",
+   "direction": "টান। শেষ বাক্য ধীরে।",
+   "pause_after": 0.3,
+   "words": 22,
+   "file": "S04P3-02_NAR.wav",
+   "est_seconds": 10.5
+  },
+  {
+   "id": "P3-03",
+   "speaker": "AYON",
+   "tags": "[panicked whisper]",
+   "text": "দিদি, প্লিজ। দিদার সামনে না। ছাদে আয়।",
+   "direction": "আতঙ্কের ফিসফিস, অনুনয়।",
+   "pause_after": 0.3,
+   "words": 7,
+   "file": "S04P3-03_AYON.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P3-04",
+   "speaker": "AYON",
+   "tags": "[confession, voice breaking]",
+   "text": "তোর বিয়ের পর দিদা খাওয়া ছেড়ে দিয়েছিল। রাতে কাঁদত, মেয়েটাকে আর দেখতে পাব না। দিদার পুরোনো ফোনে ক্যামেরাই নেই।",
+   "direction": "স্বীকারোক্তি, গলা ভাঙা। \"মেয়েটাকে আর দেখতে পাব না\" দিদার কথা ফিসফিসে।",
+   "pause_after": 0.4,
+   "words": 19,
+   "file": "S04P3-04_AYON.wav",
+   "est_seconds": 8.3
+  },
+  {
+   "id": "P3-05",
+   "speaker": "MEGHLA",
+   "tags": "[quiet]",
+   "text": "তাই নিজের ফোনটা দিয়ে দিলি? আর মাকে বললি হারিয়ে গেছে?",
+   "direction": "নিচু, বুঝে নেওয়া।",
+   "pause_after": 0.3,
+   "words": 10,
+   "file": "S04P3-05_MEGHLA.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P3-06",
+   "speaker": "AYON",
+   "tags": "[earnest]",
+   "text": "আমার ফোন দিলে দিদা নিত না, বলত পড়াশোনার জিনিস। নাতজামাইয়ের উপহার হলে নেয়, গর্ব করে নেয়। তাই শুভদার নাম বললাম। আর বললাম, নাতজামাই লজ্জা পায়, কাউকে বোলো না। প্যাকের টাকা টিফিন থেকে, যেটা কম পড়ত, তোর কাছ থেকে।",
+   "direction": "আন্তরিক, দ্রুত ব্যাখ্যা। \"গর্ব করে নেয়\" হাসিতে। শেষ বাক্যে লজ্জা। **৩৮ শব্দ (~১৬.৫ সে.)**, দরকারে \"শুভদার নাম বললাম।\"-র পরে দুই জেনারেশনে (লেখা একই)।",
+   "pause_after": 0.4,
+   "words": 38,
+   "file": "S04P3-06_AYON.wav",
+   "est_seconds": 16.5
+  },
+  {
+   "id": "P3-07",
+   "speaker": "MEGHLA",
+   "tags": "[hurt, soft]",
+   "text": "আর শুভ? ও জানল কী করে?",
+   "direction": "আহত, নরম।",
+   "pause_after": 0.3,
+   "words": 6,
+   "file": "S04P3-07_MEGHLA.wav",
+   "est_seconds": 2.6
+  },
+  {
+   "id": "P3-08",
+   "speaker": "AYON",
+   "tags": "[small laugh]",
+   "text": "দিদা শুভদাকে ধন্যবাদ দিতে ফোন করেছিল। শুভদা আমাকে ফোন করে শুধু বলেছিল, চালিয়ে যা। তোর দিদিকে আমি সামলাব।",
+   "direction": "ছোট হাসি। শুভর কথা নকল করে, গর্বিত।",
+   "pause_after": 0.4,
+   "words": 18,
+   "file": "S04P3-08_AYON.wav",
+   "est_seconds": 7.8
+  },
+  {
+   "id": "P3-09",
+   "speaker": "MEGHLA",
+   "tags": "[teary]",
+   "text": "আমাকে একবার বললি না কেন রে?",
+   "direction": "চোখে জল।",
+   "pause_after": 0.3,
+   "words": 6,
+   "file": "S04P3-09_MEGHLA.wav",
+   "est_seconds": 2.6
+  },
+  {
+   "id": "P3-10",
+   "speaker": "AYON",
+   "tags": "[teary half-smile]",
+   "text": "তুই রোজ দিদার সঙ্গে কথা বলিস। তোর মুখ দেখলেই দিদা সব বুঝে যেত। তুই কিচ্ছু লুকোতে পারিস না দিদি। তুই কারণ চাইলি, তাই সাইকেল বেচে সারা বছরের প্যাক ভরে দিলাম। আর তোকে চাইতে হবে না।",
+   "direction": "চোখে জল, আধা হাসি। \"তুই কিচ্ছু লুকোতে পারিস না দিদি\" আদরে। শেষ বাক্য ধীরে, অভিমান গলে যাওয়া। **৩৫ শব্দ (~১৫ সে.)**।",
+   "pause_after": 0.5,
+   "words": 35,
+   "file": "S04P3-10_AYON.wav",
+   "est_seconds": 15.2
+  },
+  {
+   "id": "P3-11",
+   "speaker": "NAR",
+   "tags": "[emotional peak, slow]",
+   "text": "দুশো নিরানব্বই টাকা। যে টাকার জন্য মেঘলা ভাইকে জুয়াড়ি ভেবেছিল, সেই টাকাতেই এতদিন ও রোজ দিদার মুখ দেখত। আর অয়নের সাইকেলটা এখন দিদার এক বছরের হাসি।",
+   "direction": "আবেগের চূড়া, ধীর। \"দুশো নিরানব্বই টাকা।\" একা, থেমে। শেষ বাক্য সবচেয়ে নরম।",
+   "pause_after": 0.5,
+   "words": 26,
+   "file": "S04P3-11_NAR.wav",
+   "est_seconds": 12.4
+  },
+  {
+   "id": "P3-12",
+   "speaker": "NAR",
+   "tags": "[warm]",
+   "text": "সন্ধেয় শুভ নিতে এল। রিকশায় মেঘলা অনেকক্ষণ ওর কাঁধে মাথা রেখে রইল।",
+   "direction": "উষ্ণ।",
+   "pause_after": 0.3,
+   "words": 12,
+   "file": "S04P3-12_NAR.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P3-13",
+   "speaker": "MEGHLA",
+   "tags": "[soft, a little teasing]",
+   "text": "আমাকে এতদিন এভাবে সামলালে কেন, শুনি?",
+   "direction": "নরম, একটু খুনসুটি।",
+   "pause_after": 0.3,
+   "words": 6,
+   "file": "S04P3-13_MEGHLA.wav",
+   "est_seconds": 2.6
+  },
+  {
+   "id": "P3-14",
+   "speaker": "SHUVO",
+   "tags": "[gentle, then practical]",
+   "text": "ফোনটা ওর উপহার, নামটা শুধু আমার। ওর গল্পটা কেড়ে নিতে চাইনি। এবার বলো, সাইকেলের দোকানটা কোথায়?",
+   "direction": "কোমল, তারপর কাজের কথা হাসিতে।",
+   "pause_after": 0.4,
+   "words": 16,
+   "file": "S04P3-14_SHUVO.wav",
+   "est_seconds": 7.0
+  },
+  {
+   "id": "P3-15",
+   "speaker": "NAR",
+   "tags": "[resolution, light]",
+   "text": "পরের রবিবার সকালে অয়নদের গেটে সেই সাইকেল দাঁড়িয়ে। হ্যান্ডেলে একটা চিরকুট, মেঘলার হাতের লেখা। নাতজামাইয়ের পক্ষ থেকে। এবার কথাটা আর মিথ্যে নয়।",
+   "direction": "হালকা সমাধান। \"নাতজামাইয়ের পক্ষ থেকে।\" চিরকুট পড়ার সুরে। শেষ বাক্য উষ্ণ।",
+   "pause_after": 0.3,
+   "words": 22,
+   "file": "S04P3-15_NAR.wav",
+   "est_seconds": 10.5
+  },
+  {
+   "id": "P3-16",
+   "speaker": "AYON",
+   "tags": "[stunned, then laughing through tears]",
+   "text": "নাতজামাইয়ের পক্ষ থেকে? দিদি, তুই না… পারিসও!",
+   "direction": "স্তম্ভিত, তারপর চোখে জল নিয়ে হাসি।",
+   "pause_after": 0.4,
+   "words": 7,
+   "file": "S04P3-16_AYON.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P3-17",
+   "speaker": "NAR",
+   "tags": "[final image, tender]",
+   "text": "সেই রাতে দিদার ভিডিও কল। দিদার ফাটা স্ক্রিনে মেঘলা আর শুভর মুখ। দাগটা নদীর মতো দুজনের মাঝখান দিয়ে চলে গেছে। দিদা তাতে আঙুল বুলিয়ে বললেন,",
+   "direction": "শেষ ছবি, কোমল। \"দাগটা নদীর মতো দুজনের মাঝখান দিয়ে\" ধীরে। শেষে \"বললেন,\" নিচু।",
+   "pause_after": 0.2,
+   "words": 25,
+   "file": "S04P3-17_NAR.wav",
+   "est_seconds": 11.9
+  },
+  {
+   "id": "P3-18",
+   "speaker": "DIDA",
+   "tags": "[content, proud]",
+   "text": "নাতজামাই, প্যাকটা খুব ভালো দিয়েছিস। ছবি একদম পরিষ্কার।",
+   "direction": "তৃপ্ত, গর্বিত, আদরের সুর।",
+   "pause_after": 0.4,
+   "words": 8,
+   "file": "S04P3-18_DIDA.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P3-19",
+   "speaker": "NAR",
+   "tags": "[final line, slow]",
+   "text": "দিদার পাশে বসে অয়ন মুখ টিপে হাসল। দিদা আজও জানেন না, ফোনটা আসলে কার উপহার। জানার দরকারও নেই। ছবি তো একদম পরিষ্কার।",
+   "direction": "শেষ লাইন, ধীর। \"জানার দরকারও নেই।\" থেমে। \"ছবি তো একদম পরিষ্কার।\" নামিয়ে থামা। পরে ২ সে. নীরবতা, তারপর \"সমাপ্ত\"।",
+   "pause_after": 0.0,
+   "words": 22,
+   "file": "S04P3-19_NAR.wav",
+   "est_seconds": 10.5
+  }
+ ]
+}
