@@ -2,7 +2,7 @@
  "series": "S01",
  "episode": 3,
  "title": "বৃহস্পতিবারের দাবা — পর্ব ৩ (ফাঁকা চেয়ার) · সংস্করণ ৩.১",
- "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1). Paste tags+text. est_seconds is an estimate (NAR 2.1 w/s with 5% tempo, others 2.3); replace with measured seconds after audio. STATUS: approved v3 (2026-12-15); v3.1 adds P3-05b (Meghla whisper, Dryness Check proposal ক, approved). AUDIO 2026-12-17: generated (1 take each, 1,257 credits), processed like P2 (trim silence, NAR 1.05x tempo, loudnorm -20 LUFS / -1.5 dBTP, 48 kHz mono); measured_seconds = processed clip. Raw takes in audio/S01P3/raw/*.flac, word timings in audio/S01P3/words.json.",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1). Paste tags+text. est_seconds is an estimate (NAR 2.1 w/s with 5% tempo, others 2.3); replace with measured seconds after audio. STATUS: approved v3 (2026-12-15); v3.1 adds P3-05b (Meghla whisper, Dryness Check proposal ক, approved). AUDIO 2026-12-17: generated (1 take each, 1,257 credits), processed like P2 (trim silence, NAR 1.05x tempo, loudnorm -20 LUFS / -1.5 dBTP, 48 kHz mono); measured_seconds = processed clip. Raw takes in audio/S01P3/raw/*.flac, word timings in audio/S01P3/words.json. P3-13 trimmed per option B (2026-12-17).",
  "lines": [
   {
    "id": "P3-01",
@@ -164,13 +164,14 @@
    "id": "P3-13",
    "speaker": "NAR",
    "tags": "[low, heavy]",
-   "text": "মা ওকে টেনে রান্নাঘরে নিয়ে এলেন। গলা নামিয়ে সব বললেন। বাবা দাবা ছাড়েননি। বিয়ের পর থেকে প্রতি বৃহস্পতিবার রাতে বোর্ড সাজিয়ে বসতেন। কালো গুটিগুলো সামনের ফাঁকা চেয়ারের দিকে। দশটা পর্যন্ত বসে থেকে চুপচাপ গুটি তুলে রাখতেন।",
+   "text": "মা ওকে টেনে রান্নাঘরে নিয়ে এলেন। বাবা দাবা ছাড়েননি। বিয়ের পর থেকে প্রতি বৃহস্পতিবার রাতে বোর্ড সাজিয়ে বসতেন। কালো গুটিগুলো সামনের ফাঁকা চেয়ারের দিকে। দশটা পর্যন্ত বসে থেকে চুপচাপ গুটি তুলে রাখতেন।",
    "direction": "নিচু, ভারী। প্রতিটা বাক্যের পর ছোট থামা। 'ফাঁকা চেয়ারের দিকে' সবচেয়ে ধীরে।",
    "pause_after": 0.5,
-   "words": 36,
+   "words": 32,
    "file": "S01P3-13_NAR.wav",
    "est_seconds": 17.1,
-   "measured_seconds": 17.01
+   "measured_seconds": 15.01,
+   "edit_cut": "Option B (user, 2026-12-17): sentence 'গলা নামিয়ে সব বললেন।' cut in edit from the take (raw 2.552–4.640 s removed); raw take unchanged in raw/."
   },
   {
    "id": "P3-14",
