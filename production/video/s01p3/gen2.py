@@ -41,7 +41,7 @@ def smell(img,t,s):
     out=img.copy();al=a[:,:,3:4]/255.0;out[y0:y1,x0:x1]=img[y0:y1,x0:x1]*(1-al)+a[:,:,:3]*al;return out
 
 from plan import T
-LAUGH=(0,0)
+LAUGH=(T('P3-08','হাসছেন'),T('P3-08','হাসছেন')+2.6)
 _inset=None
 def laugh(img,t):
     global _inset
@@ -50,7 +50,7 @@ def laugh(img,t):
     fade=min(1,(t-LAUGH[0])/0.3)*min(1,(LAUGH[1]-t)/0.4)
     sc=0.78*(1+0.07*math.sin(2*math.pi*2.4*t));rot=4*math.sin(2*math.pi*1.2*t)
     im=_inset.resize((int(_inset.width*sc),int(_inset.height*sc)),Image.LANCZOS).rotate(rot,expand=True,resample=Image.BICUBIC)
-    a=np.asarray(im).astype(np.float32);h,w=a.shape[:2];cx,cy=185,1290;x0=int(cx-w/2);y0=int(cy-h/2)
+    a=np.asarray(im).astype(np.float32);h,w=a.shape[:2];cx,cy=320,720;x0=int(cx-w/2);y0=int(cy-h/2)
     al=a[:,:,3:4]/255.0*fade;out=img.copy();out[y0:y0+h,x0:x0+w]=img[y0:y0+h,x0:x0+w]*(1-al)+a[:,:,:3]*al;return out
 # ---- মাথার মসৃণ নড়া: মাথা আলাদা স্তর, প্রতি ফ্রেমে ধারাবাহিক কোণে ঘোরে (ধাপ নেই) ----
 from plan import HEADS, talker, state, key
@@ -132,7 +132,7 @@ def render(f):
             if s['flash'] or S[si-1]['flash']:
                 g=np.sin(np.pi*a)*0.55;img=img*(1-g)+np.array([255,241,196],dtype=np.float32)*g
     if s['n']=='dalSmell':img=smell(img,t,s)
-    if s['n']=='nightCall':img=laugh(img,t)
+    if s['n']=='chessPeek':img=laugh(img,t)
     if s['n']!='card':
         for c in M['chips']:
             if c['start']<=t<c['end']:img=comp(img,ov(c['file']))

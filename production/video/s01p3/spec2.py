@@ -30,7 +30,7 @@ def cam(x,feet,sc,z0=1.25,z1=1.3,tgt=560):
     head=feet-450*sc;zm=(z0+z1)/2;top=head-tgt/zm;cy=top+960/zm;py=cy-960;px=x-540
     return (z0,z1,px,py,px,py-12)
 TWO=(1.12,1.17,0,250,0,230)
-CAMS={'hookDoor':TWO,'morningLie':TWO,'shopClose':cam(360,1740,1.95)}
+CAMS={'hookDoor':TWO,'morningLie':TWO,'shopClose':cam(360,1740,1.95),'babaBoast':cam(500,1740,2.0),'wallKnot':cam(420,1740,2.1),'maTea':TWO,'kitchenTalk':TWO,'kitchenTalk2':TWO,'flashAlbum':TWO}
 for s in S:
     if s['n'] in CAMS:s['cam']=CAMS[s['n']]
 def shot_idx_at(t):
@@ -43,7 +43,10 @@ def proj(t,x,y):
     w=1080/z;h=1920/z;l=min(max(540+px-w/2,0),1080-w);tp=min(max(960+py-h/2,0),1920-h)
     return (x-l)*z,(y-tp)*z
 # বাবলের অ্যাঙ্কর: (x, পা, স্কেল) — যে চরিত্র কথা বলছে তার মাথার ওপরে
-ANCH={'P3-02':(330,1740,1.95),'P3-03':(790,1740,1.95),'P3-05b':(360,1740,1.95)}
+ANCH={'P3-02':(330,1740,1.95),'P3-03':(790,1740,1.95),'P3-05b':(360,1740,1.95),
+ 'P3-07':(225,1520,1.9),   # পর্দার বাইরে বাবা: আধখোলা দরজার ওপরে
+ 'P3-09':(780,1580,1.6),'P3-10':(500,1740,2.0),'P3-12':(800,1740,1.95),'P3-14':(790,1740,1.95),'P3-16':(790,1740,1.95),'P3-17':(330,1740,1.95),
+ 'P3-19':(830,1700,2.1)}   # পাশের ঘর থেকে বাবা: ডান দিকে
 items=[]
 LIMIT=float(os.environ.get('LIMIT','1e9'))
 for l in TL['lines']:
@@ -59,7 +62,9 @@ for l in TL['lines']:
             x,f,sc=ANCH[l['id']];tm=(a+b)/2;fx,hy=proj(tm,x,f-450*sc);it['fx']=round(fx);it['bot']=round(hy-62)
         items.append(it)
 CHIPS=[('hookDoor','place','বৃহস্পতিবার সন্ধে'),('hookDoor','name:peach','মেঘলা'),('morningLie','place','সেদিন সকালে'),('morningLie','name:olive','শুভ'),
-('shopWide','place','গলির মোড়'),('flashLozenge','place','ছোটবেলা')]
+('shopWide','place','গলির মোড়'),('flashLozenge','place','ছোটবেলা'),
+('doorShoes','place','বাপের বাড়ি'),('chessPeek','name:blue','বাবা'),('maTea','name:lav','মা'),('kitchenTalk','place','রান্নাঘরে'),
+('flashEmptyChair','place','প্রতি বৃহস্পতিবার রাতে'),('flashAlbum','place','মাস খানেক আগে')]
 chips=[]
 for sh,kind,txt in CHIPS:
     s=[x for x in S if x['n']==sh][0];chips.append(dict(kind=kind,text=txt,start=round(s['t'],3),end=round(min(s['t']+3.0,s['te']),3)))

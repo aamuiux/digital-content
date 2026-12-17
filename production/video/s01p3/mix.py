@@ -18,7 +18,7 @@ def prep(name,src,mode,target,trim=None,fade=0.02):
     out2=f'sfxp/{name}_n.wav'
     sh(['ffmpeg','-y','-v','error','-i',out,'-af',af2,out2])
     return out2,d,g
-SPOT={'knight_tap':('sfx/knight_tap.mp3',-17,None),'whoosh':('sfx/whoosh.mp3',-19,None),'chess_clack':('sfx/chess_clack_v2.mp3',-18,None),'phone_ring':('sfx/phone_ring.mp3',-20,None),
+SPOT={'laugh':('sfx/laugh.mp3',-22,3.6),'knight_tap':('sfx/knight_tap.mp3',-17,None),'whoosh':('sfx/whoosh.mp3',-19,None),'chess_clack':('sfx/chess_clack_v2.mp3',-18,None),'phone_ring':('sfx/phone_ring.mp3',-20,None),
  'call_end':('sfx/call_end.mp3',-20,None),'pen':('sfx/pen.mp3',-18,1.2),'door_shoes':('sfx/door_shoes_v2.mp3',-18,None),
  'sniff':('sfx/sniff.mp3',-18,1.0),'pop':('sfx/pop.mp3',-20,0.5),'heartbeat':('sfx/heartbeat.mp3',-18,None),'sting':('sfx/sting_v2.mp3',-20,None),'thud':('sfx/thud.mp3',-18,None),
  'cooker':('sfx/cooker.mp3',-20,None)}
@@ -29,31 +29,27 @@ for k,f in AMB.items():
     o=f'sfxp/{k}.wav';sh(['ffmpeg','-y','-v','error','-i',f,'-ar','48000','-ac','1',o]);I,pk=meas(o);AP[k]=(o,-47-I);print(k,'gain',round(-47-I,1))
 def shot(n,i=0): return [s for s in S if s['n']==n][i]
 ev=[]
-ev.append(('knight_tap',T('P2-01','ঘোড়াটা')))
-for s in S:
-    if S.index(s)>0 and s['flash']!=S[S.index(s)-1]['flash']: ev.append(('whoosh',max(0,s['t']-0.25)))
-ev.append(('pop',shot('hookRoom')['t']+0.2))
-ev.append(('phone_ring',shot('maCall')['t']+0.15))
-ev.append(('call_end',L['P2-11']['end']+0.08))
-for tt,k in shot('calendar')['ks']: ev.append(('pen',tt))
-ev.append(('door_shoes',T('P2-05','নিচে নামতেই')))
-for tt,k in shot('fourFaces')['ks']: ev.append(('pop',tt))
-ev.append(('chess_clack',T('P2-09a','খেলা ছেড়ে')))
-ev.append(('heartbeat',shot('bagNight')['t']+0.3))
-ev.append(('phone_ring',shot('auntyCall')['t']+0.15))
-ev.append(('cooker',T('P2-15','কুকারে সিটি')))
-ev.append(('call_end',L['P2-15']['end']+0.08))
-ev.append(('sting',shot('cliff')['t']+0.2));ev.append(('thud',shot('card')['t']+0.05))
-amb=[('amb_day',0,shot('bagNight')['t']),
- ('amb_night',shot('bagNight')['t'],shot('maCall')['t']),
- ('amb_day',shot('maCall')['t'],shot('kitchenMa')['t']-0.3),
- ('amb_kitchen',shot('kitchenMa')['t']-0.3,shot('kitchenMa')['te']+0.2),
- ('amb_night',shot('nightAwake')['t'],shot('nightAwake')['te']+0.2),
- ('amb_day',shot('auntyCall')['t'],TL['card_start']+1.0)]
+for s_ in S:
+    if S.index(s_)>0 and s_['flash']!=S[S.index(s_)-1]['flash']: ev.append(('whoosh',max(0,s_['t']-0.25)))
+ev.append(('pop',T('P3-01','চোরের')))
+ev.append(('door_shoes',T('P3-06','পুরোনো')))
+ev.append(('chess_clack',T('P3-07')+0.05))
+ev.append(('chess_clack',shot('chessPeek')['t']+0.6))
+ev.append(('laugh',T('P3-08','হাসছেন')+0.1))
+ev.append(('pop',T('P3-10','আট')))
+ev.append(('heartbeat',T('P3-11','মা')-0.3))
+ev.append(('chess_clack',T('P3-13','দশটা')))
+ev.append(('knight_tap',shot('knotClose')['t']+0.3))
+ev.append(('sting',T('P3-20','কেন')));ev.append(('thud',shot('card')['t']+0.05))
+amb=[('amb_night',0,shot('morningLie')['t']),
+ ('amb_day',shot('morningLie')['t'],shot('shopWide')['t']),
+ ('amb_night',shot('shopWide')['t'],shot('kitchenTalk')['t']),
+ ('amb_kitchen',shot('kitchenTalk')['t'],shot('knotClose')['t']),
+ ('amb_night',shot('knotClose')['t'],TL['card_start']+1.0)]
 json.dump(dict(events=sorted(ev,key=lambda x:x[1]),amb=amb),open('sfx_events.json','w'),indent=1)
 ins=[];fc=[];lab=[];n=0
 for l in TL['lines']:
-    ins+=['-i','../../../audio/S01P2/'+l['file']];ms=int(l['start']*1000)
+    ins+=['-i','vox/'+l['file']];ms=int(l['start']*1000)
     fc.append(f'[{n}:a]adelay={ms}|{ms}[v{n}]');lab.append(f'[v{n}]');n+=1
 for name,t in sorted(ev,key=lambda x:x[1]):
     ins+=['-i',P[name][0]];ms=int(t*1000);fc.append(f'[{n}:a]adelay={ms}|{ms}[e{n}]');lab.append(f'[e{n}]');n+=1
