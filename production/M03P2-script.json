@@ -1,0 +1,238 @@
+{
+ "series": "M03",
+ "episode": 2,
+ "title": "পর্ব ২ — চায়ের টেবিলের হাসি · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "We All Laughed When Mom Said She Had an Exam. Then I Saw Her Old Admit Card. | পর্ব ২",
+ "end_card": "কী হলো? জানতে চোখ রাখুন, শেষ পর্ব",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-17); audio pending.",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
+  "BABA": "Habib (Mellow and Grounded)",
+  "DIDA": "✅ **চূড়ান্ত** (S04): **Jahanara (Crafty and Wry)** (`DCOSBwCoQcrLth8OVv5v`)",
+  "MA": "Sharmin (Soft and Easygoing)",
+  "AYON": "✅ **চূড়ান্ত** (S04): **Huzaifa (Energetic Bangla Ads)** (`weckp3he1bDk1N4Oy6I0`)। নমুনায় খুব নিচু, মিক্সে loudnorm"
+ },
+ "lines": [
+  {
+   "id": "P2-01",
+   "speaker": "NAR",
+   "tags": "[hook, low]",
+   "text": "ছাব্বিশ বছরের পুরোনো একটা পরীক্ষা, এই রবিবার।",
+   "direction": "হুক, নিচু। \"ছাব্বিশ বছরের পুরোনো\" ভার, \"এই রবিবার\" টান। শান্ত নয়।",
+   "pause_after": 0.2,
+   "words": 7,
+   "file": "M03P2-01_NAR.wav",
+   "est_seconds": 3.3
+  },
+  {
+   "id": "P2-02",
+   "speaker": "NAR",
+   "tags": "[setup]",
+   "text": "সে রাতে বাবা কিছু বলেননি। কথাটা উঠল পরদিন সকালে, চায়ের টেবিলে। দিদাও ছিলেন।",
+   "direction": "সেটআপ। \"দিদাও ছিলেন।\" হালকা, পরের দৃশ্যের ইঙ্গিত।",
+   "pause_after": 0.3,
+   "words": 13,
+   "file": "M03P2-02_NAR.wav",
+   "est_seconds": 6.2
+  },
+  {
+   "id": "P2-03",
+   "speaker": "AYON",
+   "tags": "[can't hold it, grinning]",
+   "text": "মা, তুমি পরীক্ষা দেবে? আমার উচ্চমাধ্যমিক আর তোমার এমএ, একই মাসে! কে বেশি নম্বর পায়, বাজি?",
+   "direction": "চেপে রাখতে না পেরে হাসি। \"কে বেশি নম্বর পায়, বাজি?\" দুষ্টুমিতে।",
+   "pause_after": 0.3,
+   "words": 16,
+   "file": "M03P2-03_AYON.wav",
+   "est_seconds": 7.0
+  },
+  {
+   "id": "P2-04",
+   "speaker": "MEGHLA",
+   "tags": "[laughing, careless]",
+   "text": "মা, এই বয়সে রাত জেগে নোট মুখস্থ? তুমি তো চশমা ছাড়া খবরের কাগজও পড়তে পারো না!",
+   "direction": "অসতর্ক হাসি, না বুঝে খোঁচা। মজার সুরে, নিষ্ঠুর নয়।",
+   "pause_after": 0.3,
+   "words": 16,
+   "file": "M03P2-04_MEGHLA.wav",
+   "est_seconds": 7.0
+  },
+  {
+   "id": "P2-05",
+   "speaker": "NAR",
+   "tags": "[quiet, the sting]",
+   "text": "টেবিলে হাসি। মেঘলাও হাসছিল। শুধু মা হাসছিলেন না। আর বাবা কাপটা সরিয়ে রাখলেন।",
+   "direction": "খোঁচা লাগা, ধীর। \"শুধু মা হাসছিলেন না।\" থেমে। কাপ সরানো ভারী।",
+   "pause_after": 0.4,
+   "words": 13,
+   "file": "M03P2-05_NAR.wav",
+   "est_seconds": 6.2
+  },
+  {
+   "id": "P2-06",
+   "speaker": "BABA",
+   "tags": "[cold, wounded pride]",
+   "text": "দুই বছর ধরে লুকিয়ে ভর্তি, ক্লাস, পরীক্ষা। আমাকে একবারও বলার দরকার মনে হলো না? আর এই বয়সে এমএ করে কী হবে? চাকরি করবে?",
+   "direction": "ঠান্ডা, আহত অহংকার। \"চাকরি করবে?\" তাচ্ছিল্যে, কিন্তু অপমানজনক নয়।",
+   "pause_after": 0.3,
+   "words": 23,
+   "file": "M03P2-06_BABA.wav",
+   "est_seconds": 10.0
+  },
+  {
+   "id": "P2-07",
+   "speaker": "MA",
+   "tags": "[quiet, then firm]",
+   "text": "এই জন্যই বলিনি। জানতাম তোমরা হাসবে। চাকরির জন্য না। নিজের জন্য।",
+   "direction": "শান্ত, তারপর দৃঢ়। \"নিজের জন্য।\" একা, স্পষ্ট।",
+   "pause_after": 0.4,
+   "words": 11,
+   "file": "M03P2-07_MA.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P2-08",
+   "speaker": "BABA",
+   "tags": "[scoffing, louder]",
+   "text": "নিজের জন্য! লোকে শুনলে কী বলবে? এই বয়সে ছেলের সঙ্গে পরীক্ষা দিচ্ছে! আমার মান থাকবে?",
+   "direction": "তাচ্ছিল্য, গলা চড়ে। \"আমার মান থাকবে?\" জোরে, ভেতরের ভয় ঢাকা।",
+   "pause_after": 0.4,
+   "words": 15,
+   "file": "M03P2-08_BABA.wav",
+   "est_seconds": 6.5
+  },
+  {
+   "id": "P2-09",
+   "speaker": "NAR",
+   "tags": "[the turn, slow]",
+   "text": "মা কিছু না বলে উঠে গেলেন। কাপের চা ঠান্ডা হলো। দরজার আড়ালে মা আঁচলে চোখ মুছলেন।",
+   "direction": "মোড়, ধীর। \"আঁচলে চোখ মুছলেন।\" সবচেয়ে নরম, থেমে।",
+   "pause_after": 0.4,
+   "words": 16,
+   "file": "M03P2-09_NAR.wav",
+   "est_seconds": 7.6
+  },
+  {
+   "id": "P2-10",
+   "speaker": "DIDA",
+   "tags": "[dry, mischievous, to Baba]",
+   "text": "মান থাকবে কিনা জানি না, জামাই। তবে তুমি বিএ পাস। আমার মেয়ে এমএ হলে তোমার চেয়ে এক ডিগ্রি বেশি। আসল জ্বালা ওখানেই, না?",
+   "direction": "শুকনো, দুষ্টু, জামাইকে। \"এক ডিগ্রি বেশি\" মজার খোঁচা। \"আসল জ্বালা ওখানেই, না?\" চোখ টেপা সুরে।",
+   "pause_after": 0.3,
+   "words": 23,
+   "file": "M03P2-10_DIDA.wav",
+   "est_seconds": 10.0
+  },
+  {
+   "id": "P2-11",
+   "speaker": "BABA",
+   "tags": "[flustered, standing up]",
+   "text": "কী যে বলেন মা! ওসব কিছু না। আমি একটু বেরোচ্ছি।",
+   "direction": "ধরা পড়ে অপ্রস্তুত, উঠে দাঁড়িয়ে। দ্রুত।",
+   "pause_after": 0.3,
+   "words": 10,
+   "file": "M03P2-11_BABA.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P2-12",
+   "speaker": "NAR",
+   "tags": "[comic, quick]",
+   "text": "বাবা দাবার বোর্ড বগলে বেরিয়ে গেলেন, বুকপকেটে সেই পুরোনো ঝরনা কলম, যেটা কাউকে ছুঁতে দেন না।",
+   "direction": "মজার, দ্রুত। \"কাউকে ছুঁতে দেন না\" হাসিতে (সূত্র: কলম)।",
+   "pause_after": 0.3,
+   "words": 16,
+   "file": "M03P2-12_NAR.wav",
+   "est_seconds": 7.6
+  },
+  {
+   "id": "P2-13",
+   "speaker": "MEGHLA",
+   "tags": "[low, to Dida]",
+   "text": "দিদা, মা এমএ পড়ত, এটাই তো জানতাম না। শেষ করেনি কেন?",
+   "direction": "নিচু, অবাক।",
+   "pause_after": 0.3,
+   "words": 11,
+   "file": "M03P2-13_MEGHLA.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P2-14",
+   "speaker": "DIDA",
+   "tags": "[softer, remembering]",
+   "text": "শেষ বর্ষের পরীক্ষার তিন দিন আগে বিয়ের দিন পড়ল। বড়দের ঠিক করা দিন, বদলানো গেল না। তোর মা ক্লাসে প্রথম হতো, কিন্তু মুখ ফুটে কিছু বলল না।",
+   "direction": "নরম, স্মৃতি। \"বদলানো গেল না\" ভারী। \"মুখ ফুটে কিছু বলল না\" দুঃখে।",
+   "pause_after": 0.3,
+   "words": 27,
+   "file": "M03P2-14_DIDA.wav",
+   "est_seconds": 11.7
+  },
+  {
+   "id": "P2-15",
+   "speaker": "DIDA",
+   "tags": "[a sad little smile]",
+   "text": "ভেবেছিল পরের বছর দেবে। তারপর তুই এলি। তারপর আর কেউ কথাটা তোলেনি, ও নিজেও না।",
+   "direction": "বিষণ্ণ ছোট হাসি। \"তারপর তুই এলি।\" স্নেহে, থেমে। শেষ অংশ নরম।",
+   "pause_after": 0.4,
+   "words": 15,
+   "file": "M03P2-15_DIDA.wav",
+   "est_seconds": 6.5
+  },
+  {
+   "id": "P2-16",
+   "speaker": "NAR",
+   "tags": "[slow, the discovery]",
+   "text": "বিকেলে মা আলমারি থেকে একটা পুরোনো ব্যাগ বের করে রেখেছিলেন। ভেতরে ছাব্বিশ বছর আগের অ্যাডমিট কার্ড, কোণ হলুদ। ছবিতে লম্বা বিনুনির একটা মেয়ে।",
+   "direction": "ধীর, আবিষ্কার। \"কোণ হলুদ\" নরম। \"লম্বা বিনুনির একটা মেয়ে।\" থেমে।",
+   "pause_after": 0.4,
+   "words": 23,
+   "file": "M03P2-16_NAR.wav",
+   "est_seconds": 11.0
+  },
+  {
+   "id": "P2-17",
+   "speaker": "MEGHLA",
+   "tags": "[whisper, almost to herself]",
+   "text": "এই মেয়েটাকে আমি চিনি না। পঁচিশ বছর মায়ের কাছে থেকেও চিনি না।",
+   "direction": "ফিসফিস, প্রায় নিজেকে। \"চিনি না\" দুবার, দ্বিতীয়টা ভাঙা।",
+   "pause_after": 0.5,
+   "words": 12,
+   "file": "M03P2-17_MEGHLA.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P2-18",
+   "speaker": "NAR",
+   "tags": "[low]",
+   "text": "পরের শনিবার, পরীক্ষার আগের রাত। মেঘলা আবার এসেছিল। মা বইগুলো গুছিয়ে আলমারিতে তুলে রাখলেন।",
+   "direction": "নিচু। \"বইগুলো গুছিয়ে আলমারিতে তুলে রাখলেন।\" ধীরে, হার মানার ছবি।",
+   "pause_after": 0.3,
+   "words": 14,
+   "file": "M03P2-18_NAR.wav",
+   "est_seconds": 6.7
+  },
+  {
+   "id": "P2-19",
+   "speaker": "MA",
+   "tags": "[tired, defeated]",
+   "text": "থাক রে। তোর বাবা ঠিকই বলেছে, এই বয়সে লোক হাসানো। কাল আর যাব না।",
+   "direction": "ক্লান্ত, হার মানা। \"কাল আর যাব না।\" শান্ত, সবচেয়ে কষ্টের।",
+   "pause_after": 0.4,
+   "words": 14,
+   "file": "M03P2-19_MA.wav",
+   "est_seconds": 6.1
+  },
+  {
+   "id": "P2-20",
+   "speaker": "NAR",
+   "tags": "[cliffhanger]",
+   "text": "ছাব্বিশ বছর আগে একবার পরীক্ষার হলে যাওয়া হয়নি। কাল কি আবার সেই একই গল্প? আর বাবা সারা সন্ধ্যা দরজা বন্ধ করে কী করছেন?",
+   "direction": "ক্লিফহ্যাঙ্গার। প্রথম প্রশ্ন ভারী, দ্বিতীয়টা রহস্যে ঝুলিয়ে।",
+   "pause_after": 0.0,
+   "words": 23,
+   "file": "M03P2-20_NAR.wav",
+   "est_seconds": 11.0
+  }
+ ]
+}

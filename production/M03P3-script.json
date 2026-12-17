@@ -1,0 +1,260 @@
+{
+ "series": "M03",
+ "episode": 3,
+ "title": "শেষ পর্ব — বাবার কলম · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "Dad Laughed at Her Exam. The Next Morning, He Handed Her His Lucky Pen. | শেষ পর্ব",
+ "end_card": "সমাপ্ত · আপনার মা \"মা\" হওয়ার আগে কী হতে চেয়েছিলেন, জানেন?",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-17); audio pending.",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "MA": "Sharmin (Soft and Easygoing)",
+  "BABA": "Habib (Mellow and Grounded)",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
+  "AYON": "✅ **চূড়ান্ত** (S04): **Huzaifa (Energetic Bangla Ads)** (`weckp3he1bDk1N4Oy6I0`)। নমুনায় খুব নিচু, মিক্সে loudnorm",
+  "DIDA": "✅ **চূড়ান্ত** (S04): **Jahanara (Crafty and Wry)** (`DCOSBwCoQcrLth8OVv5v`)"
+ },
+ "lines": [
+  {
+   "id": "P3-01",
+   "speaker": "NAR",
+   "tags": "[hook, tense]",
+   "text": "ছাব্বিশ বছর অপেক্ষার পর মা বললেন, যাব না।",
+   "direction": "হুক, টানটান। \"ছাব্বিশ বছর অপেক্ষার পর\" ভারী, \"যাব না\" শেষে নামিয়ে থামা।",
+   "pause_after": 0.2,
+   "words": 8,
+   "file": "M03P3-01_NAR.wav",
+   "est_seconds": 3.8
+  },
+  {
+   "id": "P3-02",
+   "speaker": "NAR",
+   "tags": "[quiet]",
+   "text": "মেঘলা রান্নাঘরে মায়ের পাশে গিয়ে দাঁড়াল। হাতে ছাব্বিশ বছর আগের সেই অ্যাডমিট কার্ড।",
+   "direction": "শান্ত। \"হাতে ছাব্বিশ বছর আগের সেই অ্যাডমিট কার্ড\" নরম।",
+   "pause_after": 0.3,
+   "words": 13,
+   "file": "M03P3-02_NAR.wav",
+   "est_seconds": 6.2
+  },
+  {
+   "id": "P3-03",
+   "speaker": "MEGHLA",
+   "tags": "[steady, sorry]",
+   "text": "কাল হেসেছিলাম, মা, মাফ করো। এই কার্ডের মেয়েটাকে আমি কোনোদিন চিনতাম না। তোমাকে শুধু মা ভেবেছি, আর কিছু না।",
+   "direction": "স্থির, অনুতপ্ত। \"মাফ করো\" নরম। \"শুধু মা ভেবেছি\" স্বীকারোক্তি।",
+   "pause_after": 0.3,
+   "words": 19,
+   "file": "M03P3-03_MEGHLA.wav",
+   "est_seconds": 8.3
+  },
+  {
+   "id": "P3-04",
+   "speaker": "MEGHLA",
+   "tags": "[gentle, firm]",
+   "text": "আজ ওকে চিনতে চাই। ও পরীক্ষার হলে যাক। আমি নিজে নিয়ে যাব।",
+   "direction": "কোমল কিন্তু দৃঢ়। \"আমি নিজে নিয়ে যাব।\" প্রতিজ্ঞায়।",
+   "pause_after": 0.4,
+   "words": 12,
+   "file": "M03P3-04_MEGHLA.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P3-05",
+   "speaker": "MA",
+   "tags": "[moved, wavering]",
+   "text": "আর তোর বাবা? সারা রাত ঘরের দরজা বন্ধ করে বসে ছিল। একটা কথাও বলেনি।",
+   "direction": "আবেগে, দোলাচল। \"একটা কথাও বলেনি।\" আহত।",
+   "pause_after": 0.3,
+   "words": 14,
+   "file": "M03P3-05_MA.wav",
+   "est_seconds": 6.1
+  },
+  {
+   "id": "P3-06",
+   "speaker": "NAR",
+   "tags": "[the reveal, warm]",
+   "text": "ঠিক তখন ঘরের দরজা খুলল। বাবা ইস্ত্রি করা পাঞ্জাবিতে। হাতে সেই ঝরনা কলম, নতুন কালি ভরা। আর একটা কাগজে পরীক্ষাকেন্দ্রের রাস্তা, নিজের হাতে আঁকা।",
+   "direction": "উদ্ঘাটন, উষ্ণ। \"দরজা খুলল।\" থেমে। পাঞ্জাবি, কলম, নকশা একে একে স্পষ্ট।",
+   "pause_after": 0.4,
+   "words": 24,
+   "file": "M03P3-06_NAR.wav",
+   "est_seconds": 11.4
+  },
+  {
+   "id": "P3-07",
+   "speaker": "BABA",
+   "tags": "[gruff, eyes down]",
+   "text": "সারা রাত কলমটা পরিষ্কার করছিলাম। সাঁইত্রিশ বছর আগে এটা দিয়েই আমার বিএ পরীক্ষা দিয়েছিলাম। পাস করেছিলাম। ভাগ্য ভালো কলম।",
+   "direction": "রুক্ষ ভান, চোখ নামিয়ে। \"ভাগ্য ভালো কলম।\" লজ্জা মেশানো।",
+   "pause_after": 0.3,
+   "words": 19,
+   "file": "M03P3-07_BABA.wav",
+   "est_seconds": 8.3
+  },
+  {
+   "id": "P3-08",
+   "speaker": "BABA",
+   "tags": "[admitting, quiet]",
+   "text": "কাল যে মানের কথা বললাম, ওটা আসলে ভয়। তুমি এগিয়ে যাবে, আমি অবসরে বসে দাবা খেলব। কিন্তু আমাদের বিয়ের জন্য তুমি একবার পরীক্ষা ছেড়েছ। আর না।",
+   "direction": "স্বীকারোক্তি, নিচু। \"ওটা আসলে ভয়।\" থেমে। \"আর না।\" শেষে দৃঢ়, কোমল।",
+   "pause_after": 0.5,
+   "words": 26,
+   "file": "M03P3-08_BABA.wav",
+   "est_seconds": 11.3
+  },
+  {
+   "id": "P3-09",
+   "speaker": "MA",
+   "tags": "[laughing through tears]",
+   "text": "এতক্ষণে মুখ খুললে! দাও কলমটা। নকশা লাগবে না, রাস্তা আমি চিনি।",
+   "direction": "কান্নার মধ্যে হাসি। \"এতক্ষণে মুখ খুললে!\" খুনসুটি। শেষ বাক্য গর্বে।",
+   "pause_after": 0.4,
+   "words": 11,
+   "file": "M03P3-09_MA.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P3-10",
+   "speaker": "NAR",
+   "tags": "[comic, brisk]",
+   "text": "পরীক্ষাকেন্দ্রের গেটে কুড়ি বছরের ছেলেমেয়েদের ভিড়। গার্ড মাকে অভিভাবক ভেবে বাইরের বেঞ্চটা দেখিয়ে দিলেন।",
+   "direction": "মজার, দ্রুত। \"অভিভাবক ভেবে\" হাসিতে।",
+   "pause_after": 0.3,
+   "words": 14,
+   "file": "M03P3-10_NAR.wav",
+   "est_seconds": 6.7
+  },
+  {
+   "id": "P3-11",
+   "speaker": "MA",
+   "tags": "[proud, cheeky, pointing back]",
+   "text": "অভিভাবক ওরা, ওরাই বাইরে বসবে। পরীক্ষা আমি দেব। রোল নম্বর দেখবেন?",
+   "direction": "গর্বে, দুষ্টুমিতে। \"পরীক্ষা আমি দেব।\" জোর। \"রোল নম্বর দেখবেন?\" চোখ টেপা।",
+   "pause_after": 0.3,
+   "words": 11,
+   "file": "M03P3-11_MA.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P3-12",
+   "speaker": "NAR",
+   "tags": "[comic]",
+   "text": "তিন ঘণ্টা বাবা গেটের বাইরের বেঞ্চে বসে রইলেন, ঠিক যেন ছেলের পরীক্ষার দিনের বাবা। দশ মিনিট পরপর ঘড়ি দেখছিলেন।",
+   "direction": "মজার। \"ঠিক যেন ছেলের পরীক্ষার দিনের বাবা\" হাসিতে।",
+   "pause_after": 0.3,
+   "words": 19,
+   "file": "M03P3-12_NAR.wav",
+   "est_seconds": 9.0
+  },
+  {
+   "id": "P3-13",
+   "speaker": "AYON",
+   "tags": "[mock outrage]",
+   "text": "বাবা, আমার মাধ্যমিকের দিন তুমি একবারও গেটে আসোনি! আর মায়ের বেলায় তিন ঘণ্টা বেঞ্চে?",
+   "direction": "মজার কৃত্রিম রাগ।",
+   "pause_after": 0.3,
+   "words": 14,
+   "file": "M03P3-13_AYON.wav",
+   "est_seconds": 6.1
+  },
+  {
+   "id": "P3-14",
+   "speaker": "BABA",
+   "tags": "[deadpan]",
+   "text": "তুই তো অঙ্কে চল্লিশ নম্বর কম পেয়েছিলি। তোর মা পাবে না, দেখিস।",
+   "direction": "নির্বিকার মুখে খোঁচা। কোনো হাসি নয়, মজাটা শুকনো।",
+   "pause_after": 0.4,
+   "words": 12,
+   "file": "M03P3-14_BABA.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P3-15",
+   "speaker": "NAR",
+   "tags": "[tense, then release]",
+   "text": "একটা বাজতেই ঘণ্টা। ভিড় ঠেলে মা বেরোলেন, চশমা কপালে তোলা, আঙুলে নীল কালি।",
+   "direction": "টানটান, তারপর মুক্তি। \"একটা বাজতেই ঘণ্টা।\" ছোট। মায়ের ছবি উজ্জ্বল।",
+   "pause_after": 0.3,
+   "words": 13,
+   "file": "M03P3-15_NAR.wav",
+   "est_seconds": 6.2
+  },
+  {
+   "id": "P3-16",
+   "speaker": "MA",
+   "tags": "[breathless, glowing]",
+   "text": "সব কটা প্রশ্ন লিখেছি। রবীন্দ্রনাথেরটাও। কলমটা সত্যিই ভাগ্য ভালো।",
+   "direction": "হাঁপানো, উজ্জ্বল আনন্দ। \"রবীন্দ্রনাথেরটাও।\" গর্বে।",
+   "pause_after": 0.4,
+   "words": 9,
+   "file": "M03P3-16_MA.wav",
+   "est_seconds": 3.9
+  },
+  {
+   "id": "P3-17",
+   "speaker": "MEGHLA",
+   "tags": "[teasing, warm]",
+   "text": "তাহলে এবার পাসওয়ার্ডটা বলো। অয়ন সবার জন্মদিন দিয়ে দেখে হেরে গেছে।",
+   "direction": "খুনসুটি, উষ্ণ।",
+   "pause_after": 0.3,
+   "words": 11,
+   "file": "M03P3-17_MEGHLA.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P3-18",
+   "speaker": "MA",
+   "tags": "[laughing, a little shy]",
+   "text": "ছাব্বিশ বছর আগের আমার রোল নম্বর। ওই একটা জিনিস কোনোদিন ভুলিনি।",
+   "direction": "হাসি, একটু লাজুক। \"কোনোদিন ভুলিনি।\" নরম, গর্ব।",
+   "pause_after": 0.4,
+   "words": 11,
+   "file": "M03P3-18_MA.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P3-19",
+   "speaker": "NAR",
+   "tags": "[time jump, warm]",
+   "text": "দুই মাস পরে ফল বেরোল। মায়ের নামের পাশে লেখা, প্রথম শ্রেণি। বাবা প্রিন্ট করে বসার ঘরের দেয়ালে টাঙালেন, দাবার বোর্ডের ঠিক ওপরে।",
+   "direction": "সময়ের লাফ, উষ্ণ। \"প্রথম শ্রেণি।\" আলাদা, গর্বে। শেষ বাক্য হাসিতে।",
+   "pause_after": 0.3,
+   "words": 22,
+   "file": "M03P3-19_NAR.wav",
+   "est_seconds": 10.5
+  },
+  {
+   "id": "P3-20",
+   "speaker": "DIDA",
+   "tags": "[mischievous]",
+   "text": "জামাই, এবার তোমার পালা। এমএ-তে কবে ভর্তি হচ্ছ? কলমটা তো এখন তোমার বউয়ের কাছে।",
+   "direction": "দুষ্টু। \"এবার তোমার পালা।\" খোঁচা।",
+   "pause_after": 0.3,
+   "words": 14,
+   "file": "M03P3-20_DIDA.wav",
+   "est_seconds": 6.1
+  },
+  {
+   "id": "P3-21",
+   "speaker": "BABA",
+   "tags": "[grumbling, smiling]",
+   "text": "দেখা যাক। আগে কলমটা ফেরত পাই, তারপর ভাবব।",
+   "direction": "গজগজ, হাসি চেপে।",
+   "pause_after": 0.4,
+   "words": 8,
+   "file": "M03P3-21_BABA.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P3-22",
+   "speaker": "NAR",
+   "tags": "[closing, soft]",
+   "text": "সে রাতে মেঘলা ফোনে মায়ের নামটা বদলাল। মা নয়, নীলিমা। মায়ের নিজের নাম। পাশে ছোট করে লিখল, এমএ।",
+   "direction": "শেষ ছবি, নরম। \"নীলিমা।\" একা, থেমে, প্রথমবার নামটা কানে বসবে। \"এমএ\" ছোট, গর্বে। নামিয়ে থামা, পরে ২ সে. নীরবতা, তারপর \"সমাপ্ত\"।",
+   "pause_after": 0.0,
+   "words": 18,
+   "file": "M03P3-22_NAR.wav",
+   "est_seconds": 8.6
+  }
+ ]
+}
