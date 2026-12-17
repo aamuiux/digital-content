@@ -1,0 +1,227 @@
+{
+ "series": "M06",
+ "episode": 2,
+ "title": "পর্ব ২ — তিনের পাতা · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "He Opened the Newspaper and Saw His Own Face | পর্ব ২",
+ "end_card": "কী হলো? জানতে চোখ রাখুন, শেষ পর্ব",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-17); audio pending.",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "MA": "Sharmin (Soft and Easygoing)",
+  "BABA": "Habib (Mellow and Grounded)",
+  "DIDA": "✅ **চূড়ান্ত** (S04): **Jahanara (Crafty and Wry)** (`DCOSBwCoQcrLth8OVv5v`)",
+  "AYON": "✅ **চূড়ান্ত** (S04): **Huzaifa (Energetic Bangla Ads)** (`weckp3he1bDk1N4Oy6I0`)। নমুনায় খুব নিচু, মিক্সে loudnorm",
+  "SHUVO": "Mehedi (Calm Bangla Narrator)"
+ },
+ "lines": [
+  {
+   "id": "P2-01",
+   "speaker": "NAR",
+   "tags": "[hook, eerie]",
+   "text": "খবরের কাগজের তিনের পাতায় বাবা নিজের মুখ দেখলেন।",
+   "direction": "হুক, অদ্ভুত শিরশির। \"নিজের মুখ দেখলেন\" নামিয়ে থামা। শান্ত নয়।",
+   "pause_after": 0.2,
+   "words": 8,
+   "file": "M06P2-01_NAR.wav",
+   "est_seconds": 3.8
+  },
+  {
+   "id": "P2-02",
+   "speaker": "NAR",
+   "tags": "[quick, vivid]",
+   "text": "ছবি নয়, আঁকা। জানলার পাশে দাবার বোর্ড, তার সামনে বাবা একা, কারও অপেক্ষায়। নিচে লেখা, জেলা ছবি আঁকা প্রতিযোগিতা, প্রথম পুরস্কার, অয়ন।",
+   "direction": "দ্রুত, ছবির মতো। \"ছবি নয়, আঁকা।\" থেমে। \"কারও অপেক্ষায়\" নরম। শেষ তালিকা খবরের কাগজ পড়ার সুরে, \"অয়ন\" আলাদা।",
+   "pause_after": 0.3,
+   "words": 22,
+   "file": "M06P2-02_NAR.wav",
+   "est_seconds": 10.5
+  },
+  {
+   "id": "P2-03",
+   "speaker": "MA",
+   "tags": "[shrieking, comic]",
+   "text": "এ তো তুমি! ঠিক তোমার মতো ভুরু কোঁচকানো! অয়ন এঁকেছে? কবে? কোথায় বসে?",
+   "direction": "চিৎকার করে খুশি, মজার। প্রশ্নগুলো দ্রুত পরপর।",
+   "pause_after": 0.3,
+   "words": 13,
+   "file": "M06P2-03_MA.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P2-04",
+   "speaker": "BABA",
+   "tags": "[too long a look, then cold]",
+   "text": "জানলার আলোটা ঠিক ধরেছে… যাক গে। আমার ছবি আমাকে না জিজ্ঞেস করে কাগজে পাঠিয়েছে। এই জন্যই অঙ্কে সাতাশ।",
+   "direction": "অনেকক্ষণ তাকিয়ে থাকার পরে নরম প্রথম বাক্য (\"জানলার আলোটা ঠিক ধরেছে…\", প্রায় নিজেকে, সূত্র)। \"যাক গে।\" থেমে, তারপর ঠান্ডা।",
+   "pause_after": 0.3,
+   "words": 18,
+   "file": "M06P2-04_BABA.wav",
+   "est_seconds": 7.8
+  },
+  {
+   "id": "P2-05",
+   "speaker": "NAR",
+   "tags": "[shift]",
+   "text": "অয়নকে ডেকে আনা হলো দিদার বাড়ি থেকে। পেছনে লাঠি ঠুকতে ঠুকতে দিদাও এলেন।",
+   "direction": "দৃশ্য বদল, হালকা। \"লাঠি ঠুকতে ঠুকতে\" মজায়।",
+   "pause_after": 0.3,
+   "words": 13,
+   "file": "M06P2-05_NAR.wav",
+   "est_seconds": 6.2
+  },
+  {
+   "id": "P2-06",
+   "speaker": "DIDA",
+   "tags": "[defiant, comic]",
+   "text": "বকার হলে আমাকে বকো। ওর তো বোতাম-টেপা ফোন, তাই আঁকার ছবি আমার ফোনেই তোলা। ভাঙা স্ক্রিন তো কী, জিনিসটা কাজের।",
+   "direction": "জেদি, মজার। \"বকার হলে আমাকে বকো।\" দৃঢ়। শেষ বাক্য গর্বে।",
+   "pause_after": 0.3,
+   "words": 20,
+   "file": "M06P2-06_DIDA.wav",
+   "est_seconds": 8.7
+  },
+  {
+   "id": "P2-07",
+   "speaker": "MA",
+   "tags": "[hurt]",
+   "text": "মা, তুমি জানতে? আমার ছেলে রাত জেগে আঁকছে, আর আমি মা হয়ে জানি না?",
+   "direction": "আহত। \"আমি মা হয়ে জানি না?\" ভাঙা।",
+   "pause_after": 0.3,
+   "words": 14,
+   "file": "M06P2-07_MA.wav",
+   "est_seconds": 6.1
+  },
+  {
+   "id": "P2-08",
+   "speaker": "DIDA",
+   "tags": "[softer, pointed]",
+   "text": "জানবি কী করে? তোরা তো রোজ জিজ্ঞেস করতিস, কত পড়লি। একদিনও জিজ্ঞেস করেছিস, কী ভালো লাগে?",
+   "direction": "নরম, তবে খোঁচা। \"কত পড়লি\" নকল করে, \"কী ভালো লাগে?\" ধীরে, ভারী।",
+   "pause_after": 0.5,
+   "words": 16,
+   "file": "M06P2-08_DIDA.wav",
+   "est_seconds": 7.0
+  },
+  {
+   "id": "P2-09",
+   "speaker": "NAR",
+   "tags": "[silence, then a dam breaks]",
+   "text": "ঘরটা চুপ। তারপর অয়ন এক নিঃশ্বাসে বলে ফেলল, দুবছর গলায় আটকে থাকা কথাটা।",
+   "direction": "নীরবতা, তারপর বাঁধ ভাঙা। \"ঘরটা চুপ।\" থেমে। শেষে \"কথাটা।\" নিচু।",
+   "pause_after": 0.2,
+   "words": 13,
+   "file": "M06P2-09_NAR.wav",
+   "est_seconds": 6.2
+  },
+  {
+   "id": "P2-10",
+   "speaker": "AYON",
+   "tags": "[blurting, shaking]",
+   "text": "আমি ইঞ্জিনিয়ারিং পড়ব না বাবা। আর্ট কলেজে পড়ব। অঙ্কে ফেলটা আমার দোষ, জমা দেওয়ার শেষ রাতেও আঁকছিলাম। কিন্তু আঁকাটা দোষ না।",
+   "direction": "এক নিঃশ্বাসে, কাঁপা। প্রথম দুটো বাক্য দ্রুত। \"অঙ্কে ফেলটা আমার দোষ\" সৎ, ধীরে। \"কিন্তু আঁকাটা দোষ না।\" দৃঢ়, থেমে।",
+   "pause_after": 0.4,
+   "words": 21,
+   "file": "M06P2-10_AYON.wav",
+   "est_seconds": 9.1
+  },
+  {
+   "id": "P2-11",
+   "speaker": "BABA",
+   "tags": "[flat, final]",
+   "text": "ছবি এঁকে পেট চলে না, অয়ন। এ কথা আমার চেয়ে ভালো কেউ জানে না।",
+   "direction": "চূড়ান্ত, সপাট, ক্লান্ত নিশ্চয়তা (গল্পের নোট: রাগ নয়, যেন অনেক পুরোনো কথা)। দ্বিতীয় বাক্য নিচু (সূত্র)।",
+   "pause_after": 0.4,
+   "words": 14,
+   "file": "M06P2-11_BABA.wav",
+   "est_seconds": 6.1
+  },
+  {
+   "id": "P2-12",
+   "speaker": "AYON",
+   "tags": "[stung, too sharp]",
+   "text": "তুমি কী করে জানবে? তুমি তো জীবনে একটা দাগও টানোনি।",
+   "direction": "আঘাত পেয়ে, বেশি ধারালো। \"একটা দাগও টানোনি।\" জোরে, তারপর থমকে।",
+   "pause_after": 0.5,
+   "words": 10,
+   "file": "M06P2-12_AYON.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P2-13",
+   "speaker": "NAR",
+   "tags": "[quiet, heavy]",
+   "text": "বাবা কিছু বললেন না। কাগজটা ভাঁজ করে টেবিলে রাখলেন, বেরিয়ে গেলেন। সেদিন দুপুরে ভাত খেলেন না।",
+   "direction": "শান্ত, ভারী। \"বেরিয়ে গেলেন।\" থেমে। শেষ বাক্য নিচু।",
+   "pause_after": 0.3,
+   "words": 16,
+   "file": "M06P2-13_NAR.wav",
+   "est_seconds": 7.6
+  },
+  {
+   "id": "P2-14",
+   "speaker": "NAR",
+   "tags": "[shift, lighter]",
+   "text": "সন্ধেয় মেঘলার ফোনে মা। গলায় এক মিনিট দুঃখ, তারপর সামলাতে না পারা গর্ব।",
+   "direction": "দৃশ্য বদল, একটু হালকা। \"সামলাতে না পারা গর্ব\" হাসিতে।",
+   "pause_after": 0.3,
+   "words": 13,
+   "file": "M06P2-14_NAR.wav",
+   "est_seconds": 6.2
+  },
+  {
+   "id": "P2-15",
+   "speaker": "MA",
+   "tags": "[half crying, half bursting with pride]",
+   "text": "কাগজটা পাশের বাড়ির মাসিমাকে দেখিয়ে এসেছি। উনি বললেন, ইঞ্জিনিয়ার না হোক, ছেলে তো কাগজে উঠল! কিন্তু তোর বাবা আজ একটা কথাও বলেনি রে।",
+   "direction": "আধা কান্না, আধা গর্ব, ফোনে। মাসিমার কথা নকল করে উচ্ছ্বাসে। শেষ বাক্য হঠাৎ নিচু, দুঃখে।",
+   "pause_after": 0.3,
+   "words": 23,
+   "file": "M06P2-15_MA.wav",
+   "est_seconds": 10.0
+  },
+  {
+   "id": "P2-16",
+   "speaker": "SHUVO",
+   "tags": "[on speaker, worried]",
+   "text": "মেঘলা, অয়ন দুপুরে আমাকে ফোন করেছিল। কাল সকাল এগারোটায় পুরস্কার, মঞ্চে মা-বাবাকে ডাকবে। ও বলল, ছবিটা তো বাবারই, বাবা না এলে ও মঞ্চে উঠবে না।",
+   "direction": "মেঘলার পাশে বসে, চিন্তিত। \"ছবিটা তো বাবারই\" নরম। শেষ বাক্য গম্ভীর।",
+   "pause_after": 0.3,
+   "words": 25,
+   "file": "M06P2-16_SHUVO.wav",
+   "est_seconds": 10.9
+  },
+  {
+   "id": "P2-17",
+   "speaker": "NAR",
+   "tags": "[night, tension]",
+   "text": "রাত একটায় আবার মায়ের ফোন, গলা একদম নামানো।",
+   "direction": "রাত, টান। \"গলা একদম নামানো।\" নিচু।",
+   "pause_after": 0.15,
+   "words": 8,
+   "file": "M06P2-17_NAR.wav",
+   "est_seconds": 3.8
+  },
+  {
+   "id": "P2-18",
+   "speaker": "MA",
+   "tags": "[whisper, scared]",
+   "text": "মেঘলা, তোর বাবা খাটের নিচ থেকে পুরোনো টিনের ট্রাঙ্কটা টেনে বের করেছে। বিয়ের ছাব্বিশ বছরে ওটা একবারও খুলতে দেখিনি।",
+   "direction": "ফিসফিস, ভয়। \"ট্রাঙ্কটা টেনে বের করেছে।\" জোর। শেষ বাক্য বিস্ময়ে।",
+   "pause_after": 0.4,
+   "words": 19,
+   "file": "M06P2-18_MA.wav",
+   "est_seconds": 8.3
+  },
+  {
+   "id": "P2-19",
+   "speaker": "NAR",
+   "tags": "[cliffhanger, slow]",
+   "text": "ছাব্বিশ বছর বন্ধ থাকা ট্রাঙ্কে কী আছে? আর কাল অয়নের নাম ডাকলে বাবা কি সেখানে থাকবেন?",
+   "direction": "ক্লিফহ্যাঙ্গার, ধীর। দুটো প্রশ্ন, দ্বিতীয়টা ঝুলিয়ে।",
+   "pause_after": 0.0,
+   "words": 16,
+   "file": "M06P2-19_NAR.wav",
+   "est_seconds": 7.6
+  }
+ ]
+}
