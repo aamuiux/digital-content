@@ -1,0 +1,239 @@
+{
+ "series": "M01",
+ "episode": 1,
+ "title": "পর্ব ১ — গেটের কাগজ · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "Dad Put a \"For Sale\" Sign on Our House. He Never Asked Us. | পর্ব ১",
+ "end_card": "কী হলো? জানতে চোখ রাখুন, পর্ব ২",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-17); audio pending.",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
+  "AYON": "✅ **চূড়ান্ত** (S04): **Huzaifa (Energetic Bangla Ads)** (`weckp3he1bDk1N4Oy6I0`)। নমুনায় খুব নিচু ছিল (−২৯ LUFS), মিক্সে loudnorm",
+  "BUYER": "✅ **চূড়ান্ত** (২০২৬-১২-১৬): **Ahasan (Bangla Storyteller)** (`vk91MhJE73Z3oZlv7LCD`)। নমুনা `M01P1-16_BUYER_Ahasan.mp3` এই লাইনেরই",
+  "AUNTY": "✅ **চূড়ান্ত** (২০২৬-১২-১৬, \"তিনটেই ঠিক\"): **Shapla (Teasing and Dramatic)** (`17xaa7Tct3jRPmp2KQ4S`)। নমুনা `audio/voice-tests/M01P1-03_AUNTY_Shapla.mp3` এই লাইনেরই, সরাসরি কাজে লাগবে",
+  "BABA": "Habib (Mellow and Grounded)",
+  "MA": "Sharmin (Soft and Easygoing)"
+ },
+ "lines": [
+  {
+   "id": "P1-01",
+   "speaker": "NAR",
+   "tags": "[hook, low, disbelief]",
+   "text": "বাবা নিজের হাতে গেটে লিখলেন, বিক্রি হবে।",
+   "direction": "হুক, নিচু, অবিশ্বাস, শান্ত নয়। \"নিজের হাতে\" সামান্য ভার। \"বিক্রি হবে\" দুটো শব্দ আলাদা, শেষে নামিয়ে থামা।",
+   "pause_after": 0.2,
+   "words": 7,
+   "file": "M01P1-01_NAR.wav",
+   "est_seconds": 3.3
+  },
+  {
+   "id": "P1-02",
+   "speaker": "NAR",
+   "tags": "[brisk]",
+   "text": "মেঘলা খবরটা পেল বাবার কাছ থেকে নয়, রবিবার সকালে পাড়ার রেখা কাকিমার ফোনে।",
+   "direction": "দ্রুত, তথ্য। \"বাবার কাছ থেকে নয়\" একটু খোঁচা। \"রেখা কাকিমার ফোনে\" হালকা বিদ্রূপ।",
+   "pause_after": 0.2,
+   "words": 13,
+   "file": "M01P1-02_NAR.wav",
+   "est_seconds": 6.2
+  },
+  {
+   "id": "P1-03",
+   "speaker": "AUNTY",
+   "tags": "[gossipy, half whisper, on the phone]",
+   "text": "মেঘলা রে, তোদের বাড়ি বিক্রি হচ্ছে, আর তুই কিছু জানিস না? গেটে কাগজ ঝুলছে, গোটা পাড়া দেখছে!",
+   "direction": "পাড়ার খবর-বলা উত্তেজিত ফিসফিস, ফোনে। \"গোটা পাড়া দেখছে!\" নাটুকে। (নমুনা আছে, নতুন জেনারেশন নয়।)",
+   "pause_after": 0.3,
+   "words": 17,
+   "file": "M01P1-03_AUNTY.wav",
+   "est_seconds": 7.4
+  },
+  {
+   "id": "P1-04",
+   "speaker": "NAR",
+   "tags": "[tense, fast]",
+   "text": "চল্লিশ মিনিটের রিকশা সেদিন শেষই হচ্ছিল না। গেটে সাদা কাগজে লাল কালি, বাড়ি বিক্রি হবে। নিচে বাবার নম্বর, বাবারই হাতের লেখা।",
+   "direction": "টানটান, দ্রুত। \"শেষই হচ্ছিল না\" অধৈর্য। \"বাবারই হাতের লেখা\" থেমে, ভারী।",
+   "pause_after": 0.3,
+   "words": 21,
+   "file": "M01P1-04_NAR.wav",
+   "est_seconds": 10.0
+  },
+  {
+   "id": "P1-05",
+   "speaker": "MEGHLA",
+   "tags": "[hurt, breathless]",
+   "text": "বাবা, গেটে ওটা কী? আমাকে একবার জিজ্ঞেস পর্যন্ত করলে না?",
+   "direction": "আহত, হাঁপানো। প্রশ্নে ভাঙা গলা, চিৎকার নয়।",
+   "pause_after": 0.3,
+   "words": 10,
+   "file": "M01P1-05_MEGHLA.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P1-06",
+   "speaker": "BABA",
+   "tags": "[calm, eyes on the chessboard]",
+   "text": "জিজ্ঞেস করার কী আছে? বাড়িটা তো আমার। তোর মা আর আমি অনেক ভেবে ঠিক করেছি।",
+   "direction": "শান্ত, চোখ দাবার বোর্ডে, প্রায় উদাসীন। \"বাড়িটা তো আমার।\" কড়া নয়, শান্ত জেদ (গল্পের নোট মেনে)।",
+   "pause_after": 0.4,
+   "words": 15,
+   "file": "M01P1-06_BABA.wav",
+   "est_seconds": 6.5
+  },
+  {
+   "id": "P1-07",
+   "speaker": "NAR",
+   "tags": "[slow, the sting]",
+   "text": "বাড়িটা তো আমার। কথাটা মেঘলার বুকে লাগল। রান্নাঘরের দরজার চৌকাঠে পেনসিলের দাগ, প্রতি জন্মদিনে মায়ের মাপা। মেঘলার দাগ পাঁচ ফুট দুইয়ে থেমেছে, অয়নেরটা এখনো উঠছে।",
+   "direction": "ধীর, খোঁচা লাগা। শুরুর \"বাড়িটা তো আমার।\" বাবার কথার প্রতিধ্বনি, কথকের নিজের গলায়, নিচু। চৌকাঠের ছবি নরম, \"অয়নেরটা এখনো উঠছে\" একটু হাসি।",
+   "pause_after": 0.3,
+   "words": 25,
+   "file": "M01P1-07_NAR.wav",
+   "est_seconds": 11.9
+  },
+  {
+   "id": "P1-08",
+   "speaker": "AYON",
+   "tags": "[angry, bursting in]",
+   "text": "আমাকেও কেউ কিছু বলেনি দিদি। সকালে দিদার বাড়ি থেকে ফিরে দেখি গেটে কাগজ, আর পাড়ার ছেলেরা হাসছে।",
+   "direction": "রাগে ঢুকে পড়া, দ্রুত। \"পাড়ার ছেলেরা হাসছে\" অপমান।",
+   "pause_after": 0.3,
+   "words": 17,
+   "file": "M01P1-08_AYON.wav",
+   "est_seconds": 7.4
+  },
+  {
+   "id": "P1-09",
+   "speaker": "NAR",
+   "tags": "[a small clue, light]",
+   "text": "মা চা নিয়ে সিঁড়ি ভেঙে উঠছিলেন। মাঝের ধাপে দাঁড়িয়ে হাঁটুতে একবার হাত রাখলেন, তারপর হেসে উঠে এলেন।",
+   "direction": "হালকা, ছোট সূত্র। \"হাঁটুতে একবার হাত রাখলেন\" একটু ধীরে, যাতে কানে বসে; \"হেসে উঠে এলেন\" হালকা।",
+   "pause_after": 0.3,
+   "words": 17,
+   "file": "M01P1-09_NAR.wav",
+   "est_seconds": 8.1
+  },
+  {
+   "id": "P1-10",
+   "speaker": "MEGHLA",
+   "tags": "[low, pulling her mother aside]",
+   "text": "মা, সত্যি করে বলো তো। টাকার টান? বাবা কি কোথাও ধার করেছে?",
+   "direction": "নিচু, মাকে আড়ালে টেনে। \"ধার করেছে?\" ভয়ে।",
+   "pause_after": 0.3,
+   "words": 12,
+   "file": "M01P1-10_MEGHLA.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P1-11",
+   "speaker": "MA",
+   "tags": "[surprised laugh, then honest]",
+   "text": "টাকার টান? না রে পাগলি। তোর বাবার অবসরের টাকা, আমার জমানো, সব ঠিক আছে। চাইলে ব্যাংকের বই দেখাই।",
+   "direction": "অবাক হাসি, তারপর সরল সত্যি। \"না রে পাগলি\" স্নেহে। \"ব্যাংকের বই দেখাই\" সহজ, কোনো লুকোনো নেই।",
+   "pause_after": 0.3,
+   "words": 18,
+   "file": "M01P1-11_MA.wav",
+   "est_seconds": 7.8
+  },
+  {
+   "id": "P1-12",
+   "speaker": "NAR",
+   "tags": "[puzzled, a clue]",
+   "text": "মা পেটে কথা রাখতে পারেন না, তাই কথাটা সত্যি। তাহলে কেন? মায়ের পেছনের দেয়ালে পুরোনো একটা ক্যালেন্ডার, বহু বছর পাতা ওল্টানো হয়নি। পাতায় নীল সমুদ্র।",
+   "direction": "ধাঁধায়। \"তাহলে কেন?\" থেমে। ক্যালেন্ডারের ছবি ধীরে। \"পাতায় নীল সমুদ্র।\" নরম, কানে বসাতে থেমে (মূল সূত্র)।",
+   "pause_after": 0.4,
+   "words": 25,
+   "file": "M01P1-12_NAR.wav",
+   "est_seconds": 11.9
+  },
+  {
+   "id": "P1-13",
+   "speaker": "AYON",
+   "tags": "[on the roof at dusk, sure, then guilty]",
+   "text": "আমি জানি কেন, দিদি। সামনের বছর আমার ইঞ্জিনিয়ারিংয়ে ভর্তি। প্রাইভেট কলেজ, লাখ লাখ টাকা। বাবা আমার জন্য বাড়িটা বেচছে।",
+   "direction": "ছাদে সন্ধে, নিশ্চিত, তারপর অপরাধবোধ। \"লাখ লাখ টাকা\" ভারী। \"আমার জন্য বাড়িটা বেচছে\" নিচু, গলায় দোষ।",
+   "pause_after": 0.3,
+   "words": 19,
+   "file": "M01P1-13_AYON.wav",
+   "est_seconds": 8.3
+  },
+  {
+   "id": "P1-14",
+   "speaker": "MEGHLA",
+   "tags": "[firm, decided]",
+   "text": "তাহলে আটকাতে হবে। আমাদের জন্য ওঁরা মাথার ছাদ বেচবেন, এটা হতে দেব না।",
+   "direction": "দৃঢ়, সিদ্ধান্ত। \"এটা হতে দেব না\" স্পষ্ট।",
+   "pause_after": 0.3,
+   "words": 13,
+   "file": "M01P1-14_MEGHLA.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P1-15",
+   "speaker": "AYON",
+   "tags": "[a phone rings, wary]",
+   "text": "দিদি, বাবার ফোনটা বাজছে, ছাদের পাঁচিলেই ফেলে গেছে। অচেনা নম্বর। ধরব?",
+   "direction": "ফোন বাজছে, সতর্ক। \"অচেনা নম্বর। ধরব?\" ছোট টান।",
+   "pause_after": 0.3,
+   "words": 11,
+   "file": "M01P1-15_AYON.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P1-16",
+   "speaker": "BUYER",
+   "tags": "[polite, eager, on the phone]",
+   "text": "হ্যালো, গেটের কাগজ দেখে ফোন করছি। কাকাবাবু সকালে বললেন, দাম নিয়ে বেশি ভাবছেন না, তাড়াতাড়ি বিক্রি হলেই হলো।",
+   "direction": "ভদ্র, আগ্রহী, ফোনে। \"তাড়াতাড়ি বিক্রি হলেই হলো\" সরলভাবে, না জেনে বোমা ফাটানো। (নমুনা আছে, নতুন জেনারেশন নয়।)",
+   "pause_after": 0.3,
+   "words": 18,
+   "file": "M01P1-16_BUYER.wav",
+   "est_seconds": 7.8
+  },
+  {
+   "id": "P1-17",
+   "speaker": "AYON",
+   "tags": "[suspicious]",
+   "text": "তাড়াতাড়ি কেন? বাবা আর কী বলেছে আপনাকে?",
+   "direction": "সন্দেহে, একটু রুক্ষ। \"তাড়াতাড়ি কেন?\" জোর।",
+   "pause_after": 0.3,
+   "words": 7,
+   "file": "M01P1-17_AYON.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P1-18",
+   "speaker": "BUYER",
+   "tags": "[innocent]",
+   "text": "বললেন, টাকাটা হাতে পেলেই উনি আর কাকিমা চলে যাবেন। কোথায়, সেটা বললেন না।",
+   "direction": "নিরীহ, সহজ। \"কোথায়, সেটা বললেন না।\" সাধারণ সুরে, যেন কিছুই না।",
+   "pause_after": 0.3,
+   "words": 13,
+   "file": "M01P1-18_BUYER.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P1-19",
+   "speaker": "MEGHLA",
+   "tags": "[whisper, scared]",
+   "text": "চলে যাবেন? কোথায়? আমাদের না জানিয়ে?",
+   "direction": "ফিসফিস, ভয়। তিনটে প্রশ্ন ছোট ছোট, শেষে \"আমাদের না জানিয়ে?\" ভেঙে আসা।",
+   "pause_after": 0.4,
+   "words": 6,
+   "file": "M01P1-19_MEGHLA.wav",
+   "est_seconds": 2.6
+  },
+  {
+   "id": "P1-20",
+   "speaker": "NAR",
+   "tags": "[cliffhanger, slow]",
+   "text": "টাকার টান নেই, তবু এত তাড়া। আর বেচা হলেই মা-বাবা চলে যাবেন। কোথায়? কেন ছেলেমেয়েকে কিছুই বলা হলো না?",
+   "direction": "ক্লিফহ্যাঙ্গার, ধীর। শেষ দুটো প্রশ্ন ঝুলিয়ে, শেষে নামিয়ে নয়।",
+   "pause_after": 0.0,
+   "words": 19,
+   "file": "M01P1-20_NAR.wav",
+   "est_seconds": 9.0
+  }
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "series": "M01",
+ "episode": 2,
+ "title": "পর্ব ২ — ভূতের বাড়ি · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "My Brother Told the Buyers Our House Was Haunted | পর্ব ২",
+ "end_card": "কী হলো? জানতে চোখ রাখুন, শেষ পর্ব",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-17); audio pending.",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
+  "AYON": "✅ **চূড়ান্ত** (S04): **Huzaifa (Energetic Bangla Ads)** (`weckp3he1bDk1N4Oy6I0`)। নমুনায় খুব নিচু ছিল (−২৯ LUFS), মিক্সে loudnorm",
+  "BABA": "Habib (Mellow and Grounded)",
+  "MA": "Sharmin (Soft and Easygoing)",
+  "SHUVO": "Mehedi (Calm Bangla Narrator)",
+  "BUYER_W": "✅ **চূড়ান্ত** (২০২৬-১২-১৬): **Israt (Female Bangla Storyteller)** (`bAflOx3qWJ0dSskWpOUH`)। নমুনা `M01P2-07_BUYERW_Israt.mp3` এই লাইনেরই"
+ },
+ "lines": [
+  {
+   "id": "P2-01",
+   "speaker": "NAR",
+   "tags": "[hook, low]",
+   "text": "নিজের বাড়ি বাঁচাতে ভাই-বোন বানাল ভূতের বাড়ি।",
+   "direction": "হুক, নিচু, ঠোঁটে চাপা হাসি। \"ভূতের বাড়ি\" দুটো শব্দে মজার ভার, শান্ত নয়।",
+   "pause_after": 0.2,
+   "words": 7,
+   "file": "M01P2-01_NAR.wav",
+   "est_seconds": 3.3
+  },
+  {
+   "id": "P2-02",
+   "speaker": "AYON",
+   "tags": "[whisper, at night]",
+   "text": "দিদি, বাবা বলত না, অবসরের পরে গ্রামে ফিরে যাবে? ওরা গ্রামে চলে যাচ্ছে। আমাদের থেকে অনেক দূরে।",
+   "direction": "রাতে ছাদে ফিসফিস, ভয়। \"অনেক দূরে\" ধীরে, ভেঙে।",
+   "pause_after": 0.3,
+   "words": 17,
+   "file": "M01P2-02_AYON.wav",
+   "est_seconds": 7.4
+  },
+  {
+   "id": "P2-03",
+   "speaker": "MEGHLA",
+   "tags": "[determined]",
+   "text": "তাহলে বাড়ি বিক্রিই হবে না। কাল যে-ই দেখতে আসুক, এমন অবস্থা করব, পালিয়ে যাবে।",
+   "direction": "দৃঢ়, ষড়যন্ত্রের সুর। \"পালিয়ে যাবে\" একটু দুষ্টুমি।",
+   "pause_after": 0.3,
+   "words": 14,
+   "file": "M01P2-03_MEGHLA.wav",
+   "est_seconds": 6.1
+  },
+  {
+   "id": "P2-04",
+   "speaker": "NAR",
+   "tags": "[comic, brisk]",
+   "text": "পরদিন সকালে গেটের কাগজের নিচে অয়নের হাতের লেখায় নতুন একটা লাইন। ভূতের উপদ্রব আছে।",
+   "direction": "মজার, দ্রুত। \"ভূতের উপদ্রব আছে।\" পড়ার মতো, গম্ভীর ভানে, তারপর থেমে।",
+   "pause_after": 0.3,
+   "words": 14,
+   "file": "M01P2-04_NAR.wav",
+   "est_seconds": 6.7
+  },
+  {
+   "id": "P2-05",
+   "speaker": "NAR",
+   "tags": "[setup]",
+   "text": "বিকেলে প্রথম ক্রেতা এলেন, স্বামী-স্ত্রী, সঙ্গে ছোট্ট একটা মেয়ে। বাবা চা আনতে নিচে গেলেন। আর অয়ন শুরু করল।",
+   "direction": "সেটআপ, হালকা। \"আর অয়ন শুরু করল।\" মজার টান, থামা।",
+   "pause_after": 0.3,
+   "words": 18,
+   "file": "M01P2-05_NAR.wav",
+   "est_seconds": 8.6
+  },
+  {
+   "id": "P2-06",
+   "speaker": "AYON",
+   "tags": "[overly helpful, spooky]",
+   "text": "এই ঘরটা দেখুন কাকিমা। বর্ষায় ছাদ চুইয়ে জল পড়ে। আর মাঝরাতে সিঁড়িতে কে যেন নূপুর পরে হাঁটে।",
+   "direction": "অতি-ভদ্র, ভূতুড়ে ভান। \"কে যেন নূপুর পরে হাঁটে\" গলা নামিয়ে, নাটুকে।",
+   "pause_after": 0.3,
+   "words": 17,
+   "file": "M01P2-06_AYON.wav",
+   "est_seconds": 7.4
+  },
+  {
+   "id": "P2-07",
+   "speaker": "BUYER_W",
+   "tags": "[nervous laugh]",
+   "text": "গেটেও দেখলাম লেখা! তুমি মজা করছ তো বাবা? আমার মেয়েটা কিন্তু খুব ভিতু।",
+   "direction": "ঘাবড়ানো হাসি, শুরুতে হাসির জায়গা। \"খুব ভিতু\" অনুনয়ে। (নমুনা আছে, নতুন জেনারেশন নয়।)",
+   "pause_after": 0.3,
+   "words": 13,
+   "file": "M01P2-07_BUYER_W.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P2-08",
+   "speaker": "MEGHLA",
+   "tags": "[deadpan, adding fuel]",
+   "text": "আর জানলাগুলো ঠিক করে বন্ধ হয় না, দরজার ছিটকিনিও ভাঙা। পাশের বাড়ির কুকুরটা সারারাত কাঁদে।",
+   "direction": "একদম নির্বিকার মুখে আগুনে ঘি। তালিকা সপাট, \"সারারাত কাঁদে\" শুকনো।",
+   "pause_after": 0.3,
+   "words": 15,
+   "file": "M01P2-08_MEGHLA.wav",
+   "est_seconds": 6.5
+  },
+  {
+   "id": "P2-09",
+   "speaker": "NAR",
+   "tags": "[the turn]",
+   "text": "ক্রেতারা চা না খেয়েই বেরিয়ে গেলেন। দরজায় দাঁড়িয়ে বাবা সব শুনছিলেন। হাতের ট্রেতে চায়ের কাপগুলো ঠুকঠুক করে কাঁপছিল।",
+   "direction": "মোড়, মজা থেমে যায়। \"দরজায় দাঁড়িয়ে বাবা সব শুনছিলেন।\" থেমে। কাঁপা কাপের ছবি ধীরে।",
+   "pause_after": 0.4,
+   "words": 18,
+   "file": "M01P2-09_NAR.wav",
+   "est_seconds": 8.6
+  },
+  {
+   "id": "P2-10",
+   "speaker": "BABA",
+   "tags": "[quiet fury]",
+   "text": "এটা কী হলো, অয়ন? মেঘলা, তুইও? এই বয়সে বাইরের লোকের সামনে আমাকে ছোট করলি?",
+   "direction": "চাপা রাগ, চিৎকার নয়। \"ছোট করলি?\" আহত।",
+   "pause_after": 0.3,
+   "words": 14,
+   "file": "M01P2-10_BABA.wav",
+   "est_seconds": 6.1
+  },
+  {
+   "id": "P2-11",
+   "speaker": "AYON",
+   "tags": "[shouting back, voice breaking]",
+   "text": "আর তুমি? গেটে কাগজ ঝুলিয়ে আমাদের ছোট করোনি? কাউকে না বলে গ্রামে চলে যাওয়ার প্ল্যান, সেটা ঠিক?",
+   "direction": "পাল্টা চিৎকার, গলা ভেঙে। ১৭ বছরের রাগ আর কষ্ট একসঙ্গে।",
+   "pause_after": 0.3,
+   "words": 17,
+   "file": "M01P2-11_AYON.wav",
+   "est_seconds": 7.4
+  },
+  {
+   "id": "P2-12",
+   "speaker": "BABA",
+   "tags": "[taken aback]",
+   "text": "গ্রামে? গ্রামের কথা তোকে কে বলল?",
+   "direction": "থমকে, সত্যি অবাক।",
+   "pause_after": 0.3,
+   "words": 6,
+   "file": "M01P2-12_BABA.wav",
+   "est_seconds": 2.6
+  },
+  {
+   "id": "P2-13",
+   "speaker": "MA",
+   "tags": "[stepping in, firm]",
+   "text": "থামো দুজনেই। অয়ন, ঘরে যা। আর তুমি, ছেলেমেয়েকে না বলে গেটে কাগজ টাঙালে, ওরা তো এমন করবেই।",
+   "direction": "দৃঢ়, দুজনকে থামানো। \"অয়ন, ঘরে যা।\" কড়া। বাবাকে বলার অংশ শান্ত কিন্তু স্পষ্ট।",
+   "pause_after": 0.3,
+   "words": 17,
+   "file": "M01P2-13_MA.wav",
+   "est_seconds": 7.4
+  },
+  {
+   "id": "P2-14",
+   "speaker": "NAR",
+   "tags": "[quiet]",
+   "text": "বাবা কিছু না বলে ছাদে উঠে গেলেন। রাতে খাওয়ার টেবিলে কেউ কথা বলল না। পরে মেঘলা শুভকে ফোন করল।",
+   "direction": "নিচু, চুপচাপ রাত। \"কেউ কথা বলল না।\" থেমে।",
+   "pause_after": 0.3,
+   "words": 19,
+   "file": "M01P2-14_NAR.wav",
+   "est_seconds": 9.0
+  },
+  {
+   "id": "P2-15",
+   "speaker": "SHUVO",
+   "tags": "[gentle, on the phone]",
+   "text": "একটা কথা বলি, রাগ কোরো না। তোমার রাগটা কীসের? বাড়িটা যাচ্ছে বলে, নাকি তোমাকে জিজ্ঞেস করা হয়নি বলে?",
+   "direction": "নরম, ফোনে। \"রাগ কোরো না\" আদরে। প্রশ্নটা ধীরে, চিন্তা করানো।",
+   "pause_after": 0.3,
+   "words": 18,
+   "file": "M01P2-15_SHUVO.wav",
+   "est_seconds": 7.8
+  },
+  {
+   "id": "P2-16",
+   "speaker": "MEGHLA",
+   "tags": "[stung, then thinking]",
+   "text": "দুটোই। কিন্তু ওঁরা যদি একবার নিজের মুখে বলতেন…",
+   "direction": "খোঁচা খেয়ে, তারপর ভাবনায়। শেষ \"বলতেন…\" ঝুলে।",
+   "pause_after": 0.4,
+   "words": 8,
+   "file": "M01P2-16_MEGHLA.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P2-17",
+   "speaker": "SHUVO",
+   "tags": "[soft]",
+   "text": "আর তুমি? তুমি কখনো জিজ্ঞেস করেছ, ওঁরা নিজেরা কী চান?",
+   "direction": "নরম, আসল প্রশ্ন। \"নিজেরা\" শব্দে ভার।",
+   "pause_after": 0.5,
+   "words": 10,
+   "file": "M01P2-17_SHUVO.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P2-18",
+   "speaker": "NAR",
+   "tags": "[slow]",
+   "text": "মেঘলা উত্তর দিতে পারল না। রান্নাঘরে আলো জ্বলছিল। মা একা বসে হাঁটুতে মলম ঘষছিলেন, চোখ সেই সমুদ্রের ক্যালেন্ডারে।",
+   "direction": "ধীর। \"উত্তর দিতে পারল না।\" থেমে। মলম আর ক্যালেন্ডারের ছবি নরম।",
+   "pause_after": 0.4,
+   "words": 18,
+   "file": "M01P2-18_NAR.wav",
+   "est_seconds": 8.6
+  },
+  {
+   "id": "P2-19",
+   "speaker": "MEGHLA",
+   "tags": "[softly]",
+   "text": "মা, তোমরা কোথায় যাচ্ছ? এবার সত্যিটা বলো।",
+   "direction": "খুব নরম, এবার সত্যি জানতে চাওয়া।",
+   "pause_after": 0.4,
+   "words": 7,
+   "file": "M01P2-19_MEGHLA.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P2-20",
+   "speaker": "MA",
+   "tags": "[a long breath, then simple]",
+   "text": "কোথাও পালাচ্ছি না রে। আর তোদের জন্যও বেচছি না। এবার একটু নিজেদের জন্য।",
+   "direction": "লম্বা নিঃশ্বাস, তারপর সরল। \"এবার একটু নিজেদের জন্য।\" শান্ত, লজ্জা মেশানো।",
+   "pause_after": 0.3,
+   "words": 13,
+   "file": "M01P2-20_MA.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P2-21",
+   "speaker": "BABA",
+   "tags": "[from the doorway, quiet]",
+   "text": "ছাব্বিশ বছর এই বাড়িতে আমরা শুধু তোদের মা-বাবা ছিলাম, মেঘলা। বাকি কটা বছর একটু নিজেদের মতো বাঁচতে চাই।",
+   "direction": "দরজা থেকে, নিচু, রাগ নেই। \"শুধু তোদের মা-বাবা ছিলাম\" ধীরে।",
+   "pause_after": 0.4,
+   "words": 18,
+   "file": "M01P2-21_BABA.wav",
+   "est_seconds": 7.8
+  },
+  {
+   "id": "P2-22",
+   "speaker": "NAR",
+   "tags": "[cliffhanger]",
+   "text": "নিজেদের জন্য। মা-বাবার নিজেদের কিছু চাওয়ার থাকতে পারে, এটা মেঘলার মাথায় কোনোদিন আসেনি। কী চান ওঁরা? আর অয়ন কি এটা মানবে?",
+   "direction": "ক্লিফহ্যাঙ্গার। প্রথম অংশ উপলব্ধি, ধীর; শেষ দুটো প্রশ্ন ঝুলিয়ে।",
+   "pause_after": 0.0,
+   "words": 21,
+   "file": "M01P2-22_NAR.wav",
+   "est_seconds": 10.0
+  }
+ ]
+}

@@ -15,7 +15,7 @@ from dryness_score import score
 
 CODE = {'কথক': 'NAR', 'মেঘলা': 'MEGHLA', 'শুভ': 'SHUVO', 'মা': 'MA', 'বাবা': 'BABA', 'শাশুড়ি': 'MIL', 'শ্বশুর': 'FIL',
         'মালতী মাসি': 'MALTI', 'নুসরাত ভাবি': 'NUSRAT', 'রাফি': 'RAFI', 'মিমি': 'MIMI', 'অয়ন': 'AYON', 'দিদা': 'DIDA',
-        'রাশেদ': 'RASHED', 'ডাক্তার': 'DOCTOR'}
+        'রাশেদ': 'RASHED', 'ডাক্তার': 'DOCTOR', 'রেখা কাকিমা': 'AUNTY', 'ক্রেতা': 'BUYER', 'ক্রেতার স্ত্রী': 'BUYER_W'}
 BN = {v: k for k, v in CODE.items()}
 # চূড়ান্ত/চলতি কণ্ঠ (S01-এ ব্যবহৃত)। নতুনগুলো সিরিজের ডেটা ফাইলে প্রস্তাব হিসেবে।
 FIXED = {'NAR': 'Antorjoyi (Literary Bangla Narrator)', 'MEGHLA': 'Swati S (Young Sweet Bengali female)',
@@ -27,7 +27,7 @@ def beats_loops(code):
     if code in ('S02', 'S03'):
         a = sys.argv; sys.argv = ['x']; import check_series as CS; sys.argv = a
         return (CS.S02_BEATS, CS.S02_LOOPS) if code == 'S02' else (CS.S03_BEATS, CS.S03_LOOPS)
-    m = importlib.import_module({'S04': 'make_s04', 'S05': 'make_s05', 'S06': 'make_s06', 'S07': 'make_s07'}[code])
+    m = importlib.import_module('make_' + code.lower() if code.startswith('M') else {'S04': 'make_s04', 'S05': 'make_s05', 'S06': 'make_s06', 'S07': 'make_s07'}[code])
     return m.BEATS, m.LOOPS
 
 def est(sp, w, nar=2.1, oth=OTHER):
@@ -101,7 +101,7 @@ def report(code, data, item, n, write=True):
     voices = sorted(cnt, key=lambda s: -cnt[s])
     md = []
     md += [f"# {code} {ep['title']}: ভয়েসওভার স্ক্রিপ্ট · সংস্করণ ১", "",
-           f"> **অবস্থা: ✅ অ্যাপ্রুভড (২০২৬-১২-১৬, ব্যবহারকারী: “S2 থেকে S07 এর অডিও স্ক্রিপ্ট অ্যাপ্রুভড”)।** সংস্করণ ১-এর ওপর ১১টা প্রস্তাব বসানো (decision-log #৭৯)। ৭টা নতুন কণ্ঠ ✅ চূড়ান্ত (২০২৬-১২-১৬, ব্যবহারকারী নমুনা শুনে, `audio/voice-tests/`); শুধু রাফি আর মিমির শিশু কণ্ঠ (Voice Design) বাকি। লেখা অ্যাপ্রুভড গল্পের ফাইল (`{os.path.relpath(story_path(code), ROOT)}`) থেকে হুবহু, ট্যাগও সেখান থেকে; এখানে শুধু অভিনয়ের নির্দেশ, বিরতি, কাস্টিং আর পরীক্ষা (নিয়ম ৯, ১১)। অডিও বানানো হয়নি।",
+           f"> **অবস্থা: " + getattr(data, "STATUS", "✅ অ্যাপ্রুভড (২০২৬-১২-১৬, ব্যবহারকারী: “S2 থেকে S07 এর অডিও স্ক্রিপ্ট অ্যাপ্রুভড”)।** সংস্করণ ১-এর ওপর ১১টা প্রস্তাব বসানো (decision-log #৭৯)। ৭টা নতুন কণ্ঠ ✅ চূড়ান্ত (২০২৬-১২-১৬, ব্যবহারকারী নমুনা শুনে, `audio/voice-tests/`); শুধু রাফি আর মিমির শিশু কণ্ঠ (Voice Design) বাকি।") + f" লেখা অ্যাপ্রুভড গল্পের ফাইল (`{os.path.relpath(story_path(code), ROOT)}`) থেকে হুবহু, ট্যাগও সেখান থেকে; এখানে শুধু অভিনয়ের নির্দেশ, বিরতি, কাস্টিং আর পরীক্ষা (নিয়ম ৯, ১১)। অডিও বানানো হয়নি।",
            f"> - উৎস আর JSON: `production/tools/make_vo.py {code}` + নির্দেশ `production/tools/vo_{code.lower()}.py` → `production/{code}P{n}-script.json`।",
            f"> - ElevenLabs `eleven_v4`, প্রতি লাইন **১ টেক** (`generations_count: 1`), রিট্রাই নয়, আগে `estimate_only`। ফাইল `audio/{code}P{n}/{code}P{n}-xx_SPEAKER.wav`।",
            "> - হার: কথক ২.১ শব্দ/সে., বাকিরা ২.৩ (S01 পর্ব ১-২-এর মাপা অডিও থেকে)। ধীর হিসাব: কথক ১.৯, বাকিরা ২.১। অডিও হলে মাপা সেকেন্ড বসবে।", "", "---", "",
@@ -147,7 +147,7 @@ def report(code, data, item, n, write=True):
     md.append("")
     open(os.path.join(ROOT, f'production/{code}P{n}-voiceover-script.md'), 'w', encoding='utf-8').write(bn_digits("\n".join(md)))
     js = dict(series=code, episode=n, title=f"{ep['title']} · ভয়েসওভার স্ক্রিপ্ট", youtube_title=ep['yt'], end_card=D.get('card', ep['card']),
-              note="One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-16); audio pending.",
+              note="One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: " + getattr(data, "STATUS_EN", "v1, awaiting approval (2026-12-16); audio pending."),
               voices={s: (FIXED.get(s) or data.CAST.get(s, 'TBD')) for s in voices}, lines=lines)
     json.dump(js, open(os.path.join(ROOT, f'production/{code}P{n}-script.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     return stats

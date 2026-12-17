@@ -1,0 +1,272 @@
+{
+ "series": "M01",
+ "episode": 3,
+ "title": "শেষ পর্ব — চৌকাঠের দাগ · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "In 26 Years, My Mother Had Never Seen the Sea | শেষ পর্ব",
+ "end_card": "সমাপ্ত · আপনার মা-বাবা নিজেদের জন্য কী চান, কখনো জিজ্ঞেস করেছেন?",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-17); audio pending.",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "MA": "Sharmin (Soft and Easygoing)",
+  "BABA": "Habib (Mellow and Grounded)",
+  "AYON": "✅ **চূড়ান্ত** (S04): **Huzaifa (Energetic Bangla Ads)** (`weckp3he1bDk1N4Oy6I0`)। নমুনায় খুব নিচু ছিল (−২৯ LUFS), মিক্সে loudnorm",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
+  "BUYER_W": "✅ **চূড়ান্ত** (২০২৬-১২-১৬): **Israt (Female Bangla Storyteller)** (`bAflOx3qWJ0dSskWpOUH`)। নমুনা `M01P2-07_BUYERW_Israt.mp3` এই লাইনেরই",
+  "DIDA": "✅ **চূড়ান্ত** (S04): **Jahanara (Crafty and Wry)** (`DCOSBwCoQcrLth8OVv5v`)"
+ },
+ "lines": [
+  {
+   "id": "P3-01",
+   "speaker": "NAR",
+   "tags": "[hook, tender]",
+   "text": "ছাব্বিশ বছরের সংসারে মা একবারও সমুদ্র দেখেননি।",
+   "direction": "হুক, কোমল কিন্তু টান। \"একবারও\" জোর। \"সমুদ্র দেখেননি\" ধীরে, থামা।",
+   "pause_after": 0.2,
+   "words": 7,
+   "file": "M01P3-01_NAR.wav",
+   "est_seconds": 3.3
+  },
+  {
+   "id": "P3-02",
+   "speaker": "NAR",
+   "tags": "[morning, quiet]",
+   "text": "পরদিন সকালে ছাদে চারজন। অয়ন মুখ গোঁজ করে বসে। মা রান্নাঘরের সেই পুরোনো ক্যালেন্ডারটা হাতে করে এনেছিলেন।",
+   "direction": "সকাল, শান্ত। \"মুখ গোঁজ করে\" হালকা।",
+   "pause_after": 0.3,
+   "words": 17,
+   "file": "M01P3-02_NAR.wav",
+   "est_seconds": 8.1
+  },
+  {
+   "id": "P3-03",
+   "speaker": "MA",
+   "tags": "[a little shy]",
+   "text": "বিয়ের পরের বছর এটা কিনেছিলাম। ঠিক হয়েছিল শীতের ছুটিতে সমুদ্রে যাব। সেই শীতেই তুই হলি, মেঘলা।",
+   "direction": "একটু লাজুক, স্মৃতি। \"সেই শীতেই তুই হলি\" হাসিমুখে, মেঘলার দিকে।",
+   "pause_after": 0.3,
+   "words": 16,
+   "file": "M01P3-03_MA.wav",
+   "est_seconds": 7.0
+  },
+  {
+   "id": "P3-04",
+   "speaker": "MA",
+   "tags": "[laughing softly, counting]",
+   "text": "তারপর একবার তোর পরীক্ষা, একবার অয়নের জ্বর, একবার ছাদ সারানো। তারপর তোর বিয়ের জন্য জমানো। পাতাটা আর ওল্টাইনি। ভাবতাম, কোনোদিন।",
+   "direction": "আস্তে হেসে গোনা, তালিকা হালকা ছন্দে। \"ভাবতাম, কোনোদিন।\" নরম, থেমে।",
+   "pause_after": 0.4,
+   "words": 20,
+   "file": "M01P3-04_MA.wav",
+   "est_seconds": 8.7
+  },
+  {
+   "id": "P3-05",
+   "speaker": "BABA",
+   "tags": "[plain, practical]",
+   "text": "আর তোর মায়ের হাঁটু দোতলার সিঁড়ি আর নিতে পারে না। রোজ রাতে মলম। ডাক্তার বলেছেন একতলায় থাকতে।",
+   "direction": "সাদামাটা, বাস্তব। \"রোজ রাতে মলম\" সহজ, কোনো নাটক নয়।",
+   "pause_after": 0.3,
+   "words": 17,
+   "file": "M01P3-05_BABA.wav",
+   "est_seconds": 7.4
+  },
+  {
+   "id": "P3-06",
+   "speaker": "NAR",
+   "tags": "[the plan, warm]",
+   "text": "পরিকল্পনাটা আসলে খুব ছোট। দিদার গলিতে একতলায় দুই কামরার একটা ফ্ল্যাট, দিদা থাকবেন দুই পা দূরে। আর বাকি টাকায় প্রথমে সমুদ্র, শীত থাকতে থাকতে। তাই এত তাড়া।",
+   "direction": "উষ্ণ, পরিকল্পনা খুলে বলা। \"দিদা থাকবেন দুই পা দূরে\" হাসিতে। \"তাই এত তাড়া।\" ধাঁধার উত্তর, থেমে।",
+   "pause_after": 0.3,
+   "words": 27,
+   "file": "M01P3-06_NAR.wav",
+   "est_seconds": 12.9
+  },
+  {
+   "id": "P3-07",
+   "speaker": "AYON",
+   "tags": "[still hurt]",
+   "text": "আর আমার কলেজ? আমার জন্য না বেচলে, ভর্তির টাকাটা কোথা থেকে আসবে?",
+   "direction": "এখনো আহত, শেষ প্রশ্ন। গলায় অভিমান।",
+   "pause_after": 0.3,
+   "words": 12,
+   "file": "M01P3-07_AYON.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P3-08",
+   "speaker": "BABA",
+   "tags": "[a small smile]",
+   "text": "তোর পড়ার টাকা তোর জন্মের বছর থেকে আলাদা অ্যাকাউন্টে, মেঘলারটা যেমন ছিল। ওতে কেউ হাত দেয়নি, দেবেও না।",
+   "direction": "ছোট হাসি, স্নেহ। \"ওতে কেউ হাত দেয়নি, দেবেও না।\" দৃঢ়, কোমল।",
+   "pause_after": 0.4,
+   "words": 18,
+   "file": "M01P3-08_BABA.wav",
+   "est_seconds": 7.8
+  },
+  {
+   "id": "P3-09",
+   "speaker": "MEGHLA",
+   "tags": "[realizing, slow]",
+   "text": "আমরা ধরে নিয়েছিলাম, তোমরা যা করো সব আমাদের জন্য। কোনোদিন জিজ্ঞেস করিনি, তোমরা নিজেরা কী চাও।",
+   "direction": "উপলব্ধি, ধীর। \"কোনোদিন জিজ্ঞেস করিনি\" ভারী।",
+   "pause_after": 0.4,
+   "words": 16,
+   "file": "M01P3-09_MEGHLA.wav",
+   "est_seconds": 7.0
+  },
+  {
+   "id": "P3-10",
+   "speaker": "BABA",
+   "tags": "[admitting, softer]",
+   "text": "আর আমি ভেবেছিলাম, জিজ্ঞেস করলে তোরা আটকে দিবি। তাই কাউকে না বলে গেটে কাগজ। ওটা আমার ভুল ছিল, মেঘলা।",
+   "direction": "ভুল মেনে নেওয়া, নরম। \"ওটা আমার ভুল ছিল, মেঘলা।\" ধীরে, চোখ নামিয়ে।",
+   "pause_after": 0.5,
+   "words": 19,
+   "file": "M01P3-10_BABA.wav",
+   "est_seconds": 8.3
+  },
+  {
+   "id": "P3-11",
+   "speaker": "NAR",
+   "tags": "[shift]",
+   "text": "অয়ন অনেকক্ষণ চুপ করে রইল। তারপর নিচে নেমে রান্নাঘরের দরজার সামনে দাঁড়াল।",
+   "direction": "মোড়, চুপচাপ। \"অনেকক্ষণ চুপ করে রইল।\" থেমে।",
+   "pause_after": 0.3,
+   "words": 12,
+   "file": "M01P3-11_NAR.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P3-12",
+   "speaker": "AYON",
+   "tags": "[quiet, then firm]",
+   "text": "বাড়ি বেচো। কিন্তু একটা জিনিস আমরা নিয়ে যাব। এই চৌকাঠটা। আমাদের দাগগুলো।",
+   "direction": "শান্ত, তারপর দৃঢ়। \"এই চৌকাঠটা।\" থেমে। \"আমাদের দাগগুলো।\" নরম।",
+   "pause_after": 0.5,
+   "words": 12,
+   "file": "M01P3-12_AYON.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P3-13",
+   "speaker": "NAR",
+   "tags": "[comic payoff]",
+   "text": "বাবা নিজে ফোন করে সেই ভিতু ক্রেতাদের কাছে ক্ষমা চাইলেন। ওঁরা আবার এলেন। চৌকাঠের কথা শুনে ভদ্রমহিলা এক মুহূর্তও ভাবলেন না।",
+   "direction": "মজার শেষ, হালকা। \"এক মুহূর্তও ভাবলেন না\" হাসিতে।",
+   "pause_after": 0.3,
+   "words": 21,
+   "file": "M01P3-13_NAR.wav",
+   "est_seconds": 10.0
+  },
+  {
+   "id": "P3-14",
+   "speaker": "BUYER_W",
+   "tags": "[relieved laugh]",
+   "text": "ভূতের বাড়ির চৌকাঠ? নিয়ে যান, নিয়ে যান! নতুন দরজায় আমার মেয়ের দাগ শুরু হবে।",
+   "direction": "স্বস্তির হাসি। \"নিয়ে যান, নিয়ে যান!\" উচ্ছ্বসিত, শেষ বাক্য কোমল।",
+   "pause_after": 0.4,
+   "words": 14,
+   "file": "M01P3-14_BUYER_W.wav",
+   "est_seconds": 6.1
+  },
+  {
+   "id": "P3-15",
+   "speaker": "NAR",
+   "tags": "[a month later, warm]",
+   "text": "এক মাস পরে, দিদার গলিতে একতলার ছোট ফ্ল্যাট। বসার ঘরের দেয়ালে পুরোনো চৌকাঠটা দাঁড় করানো, পেনসিলের দাগগুলো সমেত।",
+   "direction": "এক মাস পরে, উষ্ণ। \"দাগগুলো সমেত\" নরম।",
+   "pause_after": 0.3,
+   "words": 18,
+   "file": "M01P3-15_NAR.wav",
+   "est_seconds": 8.6
+  },
+  {
+   "id": "P3-16",
+   "speaker": "BABA",
+   "tags": "[gentle, teasing]",
+   "text": "সবার দাগ আছে, শুধু তোমারটা নেই। দাঁড়াও তো সোজা হয়ে।",
+   "direction": "মৃদু খুনসুটি, স্ত্রীকে। \"দাঁড়াও তো সোজা হয়ে।\" হাসিমুখে।",
+   "pause_after": 0.3,
+   "words": 10,
+   "file": "M01P3-16_BABA.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P3-17",
+   "speaker": "MA",
+   "tags": "[shy laugh]",
+   "text": "এই বয়সে আমার দাগ? লোকে শুনলে হাসবে!",
+   "direction": "লাজুক হাসি। \"লোকে শুনলে হাসবে!\" আধা আপত্তি।",
+   "pause_after": 0.3,
+   "words": 7,
+   "file": "M01P3-17_MA.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P3-18",
+   "speaker": "DIDA",
+   "tags": "[mischievous]",
+   "text": "লোকের কথা রাখ। এত বছর পরে আমার মেয়ে নিজের মাপ নিচ্ছে, এটা দেখার জন্যই বেঁচে আছি।",
+   "direction": "দুষ্টু, তারপর নরম। \"এটা দেখার জন্যই বেঁচে আছি\" আবেগ, কিন্তু ঠাট্টার মোড়কে।",
+   "pause_after": 0.4,
+   "words": 16,
+   "file": "M01P3-18_DIDA.wav",
+   "est_seconds": 7.0
+  },
+  {
+   "id": "P3-19",
+   "speaker": "NAR",
+   "tags": "[tender]",
+   "text": "বাবা পেনসিলে মায়ের মাথা বরাবর একটা দাগ টানলেন। পাশে লিখলেন, মা, বাহান্ন। এই প্রথম চৌকাঠে মায়ের নিজের দাগ।",
+   "direction": "কোমল, ধীর। \"মা, বাহান্ন।\" আলাদা, থেমে। শেষ বাক্য সবচেয়ে নরম।",
+   "pause_after": 0.5,
+   "words": 18,
+   "file": "M01P3-19_NAR.wav",
+   "est_seconds": 8.6
+  },
+  {
+   "id": "P3-20",
+   "speaker": "NAR",
+   "tags": "[weeks later, light]",
+   "text": "দেড় মাস পরে মেঘলার ফোনে ভিডিও কল। পর্দায় মা, শাড়ি একটু তুলে ধরা, পায়ে ঢেউ।",
+   "direction": "দেড় মাস পরে, হালকা। \"পায়ে ঢেউ।\" হাসিতে।",
+   "pause_after": 0.3,
+   "words": 15,
+   "file": "M01P3-20_NAR.wav",
+   "est_seconds": 7.1
+  },
+  {
+   "id": "P3-21",
+   "speaker": "MA",
+   "tags": "[overjoyed, almost a child]",
+   "text": "মেঘলা, দেখ! এত বড়! তোর বাবা বলছে আরও দুটো দিন থাকি। থাকব?",
+   "direction": "উচ্ছ্বসিত, প্রায় শিশুর মতো। \"এত বড়!\" উঁচু। \"থাকব?\" অনুমতি চাওয়ার মতো।",
+   "pause_after": 0.3,
+   "words": 12,
+   "file": "M01P3-21_MA.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P3-22",
+   "speaker": "MEGHLA",
+   "tags": "[laughing through tears]",
+   "text": "থাকো মা। যতদিন খুশি। এবার আর কারো পরীক্ষা নেই।",
+   "direction": "কান্নার মধ্যে হাসি। \"এবার আর কারো পরীক্ষা নেই।\" স্নেহের খোঁচা।",
+   "pause_after": 0.5,
+   "words": 9,
+   "file": "M01P3-22_MEGHLA.wav",
+   "est_seconds": 3.9
+  },
+  {
+   "id": "P3-23",
+   "speaker": "NAR",
+   "tags": "[closing, soft]",
+   "text": "ক্যালেন্ডারের পাতাটা মা এবার উল্টে দিয়েছেন। পরের পাতায় পাহাড়।",
+   "direction": "শেষ ছবি, নরম। \"পরের পাতায় পাহাড়।\" হালকা হাসি, নামিয়ে থামা। পরে ২ সে. নীরবতা, তারপর \"সমাপ্ত\"।",
+   "pause_after": 0.0,
+   "words": 9,
+   "file": "M01P3-23_NAR.wav",
+   "est_seconds": 4.3
+  }
+ ]
+}

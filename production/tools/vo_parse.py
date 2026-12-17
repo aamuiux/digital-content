@@ -3,7 +3,8 @@
 import re, glob, os
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 def story_path(code):
-    p = glob.glob(os.path.join(ROOT, f'stories/series/{code}-*--APPROVED.md')); assert len(p) == 1, (code, p); return p[0]
+    sub = 'sequel-2' if code.startswith('M') else 'series'   # সিকুয়েল ২ (M01…) আলাদা ফোল্ডারে
+    p = glob.glob(os.path.join(ROOT, f'stories/{sub}/{code}-*--APPROVED.md')); assert len(p) == 1, (code, p); return p[0]
 def parse(code):
     s = open(story_path(code), encoding='utf-8').read(); eps = []
     for blk in re.split(r'\n(?=## )', s):
