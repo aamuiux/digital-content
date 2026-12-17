@@ -4,7 +4,7 @@
  "title": "পর্ব ২ — ভূতের বাড়ি · ভয়েসওভার স্ক্রিপ্ট",
  "youtube_title": "My Brother Told the Buyers Our House Was Haunted | পর্ব ২",
  "end_card": "কী হলো? জানতে চোখ রাখুন, শেষ পর্ব",
- "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-17); audio pending.",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, APPROVED (2026-12-17); audio pending.",
  "voices": {
   "NAR": "Antorjoyi (Literary Bangla Narrator)",
   "MEGHLA": "Swati S (Young Sweet Bengali female)",

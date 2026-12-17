@@ -4,7 +4,7 @@
  "title": "শেষ পর্ব — চৌকাঠের দাগ · ভয়েসওভার স্ক্রিপ্ট",
  "youtube_title": "In 26 Years, My Mother Had Never Seen the Sea | শেষ পর্ব",
  "end_card": "সমাপ্ত · আপনার মা-বাবা নিজেদের জন্য কী চান, কখনো জিজ্ঞেস করেছেন?",
- "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-17); audio pending.",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, APPROVED (2026-12-17); audio pending.",
  "voices": {
   "NAR": "Antorjoyi (Literary Bangla Narrator)",
   "MA": "Sharmin (Soft and Easygoing)",

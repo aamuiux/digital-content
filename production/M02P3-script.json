@@ -1,0 +1,272 @@
+{
+ "series": "M02",
+ "episode": 3,
+ "title": "শেষ পর্ব — দুই হাতে দুই বালা · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "One Baby, Two Names, and the Secret My Mother-in-Law Kept for 45 Years | শেষ পর্ব",
+ "end_card": "সমাপ্ত · আপনার নামটা কে রেখেছিলেন? নামের পেছনের গল্পটা কমেন্টে লিখুন।",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-17); audio pending.",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
+  "MIL": "✅ **চূড়ান্ত** (S02): **Shirin (Bold and Assured)** (`LfOfAMiRitn3E5dOWmra`)",
+  "SHUVO": "Mehedi (Calm Bangla Narrator)",
+  "MA": "Sharmin (Soft and Easygoing)",
+  "FIL": "✅ **চূড়ান্ত** (S02): **Sabbir (Lively and Upbeat)**। নমুনায় খুব নিচু ছিল (−২৬ LUFS), মিক্সে loudnorm",
+  "MALTI": "✅ **চূড়ান্ত** (S02): **Indrani K (Energetic & Animated)**"
+ },
+ "lines": [
+  {
+   "id": "P3-01",
+   "speaker": "NAR",
+   "tags": "[hook, tense]",
+   "text": "ফর্মে নামের ঘর একটা, দাবিদার দুজন।",
+   "direction": "হুক, টানটান। \"নামের ঘর একটা\" থেমে, \"দাবিদার দুজন\" জোর। শান্ত নয়।",
+   "pause_after": 0.2,
+   "words": 6,
+   "file": "M02P3-01_NAR.wav",
+   "est_seconds": 2.9
+  },
+  {
+   "id": "P3-02",
+   "speaker": "NAR",
+   "tags": "[night, quiet]",
+   "text": "সে রাতে মেঘলা ঘুমোয়নি। কানে বাজছিল মায়ের কথাটা, সেদিন চুপ করে ছিলাম।",
+   "direction": "রাত, শান্ত। শেষে \"সেদিন চুপ করে ছিলাম\" মায়ের কথার প্রতিধ্বনি, কথকের গলায় নিচু।",
+   "pause_after": 0.3,
+   "words": 12,
+   "file": "M02P3-02_NAR.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P3-03",
+   "speaker": "MEGHLA",
+   "tags": "[realizing, to Shuvo]",
+   "text": "জানো, আমিও তো ঠিক তাই করছি। নিজের মেয়ের নাম, আর আমি চুপ করে দুজনের ঝগড়া দেখছি। যেন সিদ্ধান্তটা অন্য কারো।",
+   "direction": "উপলব্ধি, নিজের ওপর একটু রাগ। \"যেন সিদ্ধান্তটা অন্য কারো\" ধীরে।",
+   "pause_after": 0.3,
+   "words": 20,
+   "file": "M02P3-03_MEGHLA.wav",
+   "est_seconds": 8.7
+  },
+  {
+   "id": "P3-04",
+   "speaker": "SHUVO",
+   "tags": "[soft, then teasing]",
+   "text": "তাহলে এবার তুমি বলো। যা ঠিক করবে, আমি পাশে আছি। শুধু ফর্মে আমার নামের বানানটা তুমিই লিখো।",
+   "direction": "নরম, তারপর খুনসুটি। শেষ বাক্য হাসিতে।",
+   "pause_after": 0.4,
+   "words": 17,
+   "file": "M02P3-04_SHUVO.wav",
+   "est_seconds": 7.4
+  },
+  {
+   "id": "P3-05",
+   "speaker": "NAR",
+   "tags": "[setup, warm]",
+   "text": "রবিবার দুপুরে শুভর মা-বাবার বাড়িতে খাওয়া। এবার মেঘলা মাকেও ডেকেছিল। মা এলেন, শাশুড়ির দিকে না তাকিয়ে।",
+   "direction": "উষ্ণ সেটআপ। \"শাশুড়ির দিকে না তাকিয়ে\" হালকা টান।",
+   "pause_after": 0.3,
+   "words": 16,
+   "file": "M02P3-05_NAR.wav",
+   "est_seconds": 7.6
+  },
+  {
+   "id": "P3-06",
+   "speaker": "NAR",
+   "tags": "[tense, building]",
+   "text": "খাওয়ার পরে মেঘলা মেয়েকে কোলে নিয়ে দুজনের মাঝখানে বসল। সামনে জন্মনিবন্ধনের ফর্ম আর দুটো লাল বাক্স।",
+   "direction": "টানটান, জমে ওঠা। \"দুটো লাল বাক্স\" থেমে।",
+   "pause_after": 0.3,
+   "words": 16,
+   "file": "M02P3-06_NAR.wav",
+   "est_seconds": 7.6
+  },
+  {
+   "id": "P3-07",
+   "speaker": "MEGHLA",
+   "tags": "[steady, a little nervous]",
+   "text": "দুজনেই একটু শোনো। নামটা আজ আমি ঠিক করব। কারো কথা ফেলব না, আবার কারো জেদও রাখব না।",
+   "direction": "দৃঢ়, একটু নার্ভাস। \"নামটা আজ আমি ঠিক করব।\" স্পষ্ট, আলাদা।",
+   "pause_after": 0.4,
+   "words": 17,
+   "file": "M02P3-07_MEGHLA.wav",
+   "est_seconds": 7.4
+  },
+  {
+   "id": "P3-08",
+   "speaker": "MEGHLA",
+   "tags": "[to her mother]",
+   "text": "ভালো নাম পৌষালী। কাগজে, স্কুলে, সারাজীবন। পঁচিশ বছর আগে যে নামটা লেখা হয়নি, এবার হবে।",
+   "direction": "মায়ের দিকে, কোমল কিন্তু দৃঢ়। \"এবার হবে।\" থেমে।",
+   "pause_after": 0.4,
+   "words": 15,
+   "file": "M02P3-08_MEGHLA.wav",
+   "est_seconds": 6.5
+  },
+  {
+   "id": "P3-09",
+   "speaker": "NAR",
+   "tags": "[slow]",
+   "text": "মায়ের হাত মুখে উঠে গেল। শাশুড়ির মুখ শক্ত, চোখ নিচে।",
+   "direction": "ধীর। দুজনের প্রতিক্রিয়া আলাদা সুরে, শাশুড়ির অংশ টানটান।",
+   "pause_after": 0.4,
+   "words": 10,
+   "file": "M02P3-09_NAR.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P3-10",
+   "speaker": "MEGHLA",
+   "tags": "[softer, to her mother-in-law]",
+   "text": "আর ডাকনাম পারুল। কাগজে থাকে ভালো নাম, কিন্তু রোজ ডাকা হয় ডাকনামে। সকাল-সন্ধে, সারা বাড়িতে, পারুল।",
+   "direction": "আরও নরম, শাশুড়ির দিকে। শেষে \"পারুল।\" একা, আদরে।",
+   "pause_after": 0.5,
+   "words": 16,
+   "file": "M02P3-10_MEGHLA.wav",
+   "est_seconds": 7.0
+  },
+  {
+   "id": "P3-11",
+   "speaker": "MIL",
+   "tags": "[startled, turning to her husband]",
+   "text": "রোজ ডাকা… তুমি জানলে কী করে? এই, তুমি বলেছ?",
+   "direction": "চমকে, স্বামীর দিকে ফিরে। \"এই, তুমি বলেছ?\" সন্দেহ।",
+   "pause_after": 0.3,
+   "words": 9,
+   "file": "M02P3-11_MIL.wav",
+   "est_seconds": 3.9
+  },
+  {
+   "id": "P3-12",
+   "speaker": "FIL",
+   "tags": "[comic, hiding behind the newspaper]",
+   "text": "আমি? আমি তো সারাক্ষণ খবরের কাগজ পড়ছিলাম।",
+   "direction": "মজার, কাগজের আড়াল থেকে, ধরা পড়া নিরীহ ভান।",
+   "pause_after": 0.4,
+   "words": 7,
+   "file": "M02P3-12_FIL.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P3-13",
+   "speaker": "NAR",
+   "tags": "[the break, slow]",
+   "text": "শাশুড়ি অনেকক্ষণ চুপ। তারপর আঁচলে চোখ মুছলেন। এ বাড়িতে কেউ ওঁকে কোনোদিন কাঁদতে দেখেনি।",
+   "direction": "ভাঙন, ধীর। \"কাঁদতে দেখেনি\" নরম, থেমে।",
+   "pause_after": 0.4,
+   "words": 14,
+   "file": "M02P3-13_NAR.wav",
+   "est_seconds": 6.7
+  },
+  {
+   "id": "P3-14",
+   "speaker": "MIL",
+   "tags": "[low, telling it for the first time]",
+   "text": "পারুল রোজ চুল বেঁধে দেওয়ার বায়না করত। ভাবতাম বড় হলে রোজ বেঁধে দেব। ও আর বড় হলো না। পঁয়তাল্লিশ বছর নামটা কারো মুখে শুনিনি।",
+   "direction": "নিচু, প্রথমবার বলা। \"ও আর বড় হলো না।\" থেমে। শেষ বাক্য সবচেয়ে নরম। কোনো নাটক নয়।",
+   "pause_after": 0.6,
+   "words": 24,
+   "file": "M02P3-14_MIL.wav",
+   "est_seconds": 10.4
+  },
+  {
+   "id": "P3-15",
+   "speaker": "MA",
+   "tags": "[moved, reaching across]",
+   "text": "বেয়াইন, আমি জানতাম না। নিজের পুরোনো রাগটা আপনার ওপর ঝেড়েছি। মাফ করবেন।",
+   "direction": "আবেগে, হাত বাড়িয়ে। \"মাফ করবেন।\" নরম।",
+   "pause_after": 0.4,
+   "words": 12,
+   "file": "M02P3-15_MA.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P3-16",
+   "speaker": "MIL",
+   "tags": "[gruff, tender]",
+   "text": "আমিও তো কিছু বলিনি, শুধু জেদ দেখিয়েছি। আর পৌষালী নামটা সুন্দর। মাসের নামে হলেও।",
+   "direction": "রুক্ষ ভান, ভেতরে কোমল। \"মাসের নামে হলেও।\" খুনসুটি, হাসি ফেরার শুরু।",
+   "pause_after": 0.4,
+   "words": 14,
+   "file": "M02P3-16_MIL.wav",
+   "est_seconds": 6.1
+  },
+  {
+   "id": "P3-17",
+   "speaker": "NAR",
+   "tags": "[the small act, warm]",
+   "text": "মেঘলা বাক্স দুটো খুলল। ডান হাতে পারুলের পুরোনো বালা, বাঁ হাতে নতুন পৌষালী। মেয়ে হাত নাড়তেই টুংটাং।",
+   "direction": "ছোট কাজ, উষ্ণ। \"টুংটাং\" হালকা, হাসিতে।",
+   "pause_after": 0.3,
+   "words": 17,
+   "file": "M02P3-17_NAR.wav",
+   "est_seconds": 8.1
+  },
+  {
+   "id": "P3-18",
+   "speaker": "MALTI",
+   "tags": "[delighted, confused]",
+   "text": "বলেছিলাম না, এক হাতে একটা! কিন্তু আমি তো গুলিয়ে ফেলব। ডান হাত পারুল, বাঁ হাত পৌষালী, তাই তো?",
+   "direction": "খুশি আর গুলিয়ে ফেলা। প্রশ্নটা সরল মজায়।",
+   "pause_after": 0.3,
+   "words": 18,
+   "file": "M02P3-18_MALTI.wav",
+   "est_seconds": 7.8
+  },
+  {
+   "id": "P3-19",
+   "speaker": "SHUVO",
+   "tags": "[comic, wounded]",
+   "text": "আর আমিও যে একটা নাম ভেবে রেখেছিলাম, সেটা কেউ শুনবে না?",
+   "direction": "মজার আহত ভান।",
+   "pause_after": 0.2,
+   "words": 11,
+   "file": "M02P3-19_SHUVO.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P3-20",
+   "speaker": "MA",
+   "tags": "[comic payoff, in unison with her co-grandmother, then laughing]",
+   "text": "একদম না! এই প্রথম আমরা দুজন একমত, তাই না বেয়াইন?",
+   "direction": "মজার জবাব, \"একদম না!\" জোরে, তারপর হাসি। (দুই বেয়াইন একসঙ্গে, নিচে এডিটের নোট।)",
+   "pause_after": 0.4,
+   "words": 10,
+   "file": "M02P3-20_MA.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P3-21",
+   "speaker": "NAR",
+   "tags": "[tender, slow]",
+   "text": "ফর্মে নামটা মেঘলা নিজে লিখল না। কলমটা মায়ের হাতে দিল। পঁচিশ বছর পরে মা নিজের হাতে লিখলেন, পৌষালী।",
+   "direction": "কোমল, ধীর। \"কলমটা মায়ের হাতে দিল।\" থেমে। \"পৌষালী।\" একা, সবচেয়ে নরম।",
+   "pause_after": 0.5,
+   "words": 18,
+   "file": "M02P3-21_NAR.wav",
+   "est_seconds": 8.6
+  },
+  {
+   "id": "P3-22",
+   "speaker": "MIL",
+   "tags": "[soft, holding the baby]",
+   "text": "পারুল। ও পারুল। দেখো, আমার আঙুল ধরেছে।",
+   "direction": "নরম, বাচ্চাকে কোলে। \"পারুল। ও পারুল।\" আদরে, প্রায় ফিসফিস। শেষ বাক্যে বিস্ময়ের হাসি।",
+   "pause_after": 0.5,
+   "words": 7,
+   "file": "M02P3-22_MIL.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P3-23",
+   "speaker": "NAR",
+   "tags": "[closing, warm, light]",
+   "text": "সেদিন থেকে ও বাড়িতে দুটো ডাক। কাগজে পৌষালী, মুখে পারুল। আর দুই বেয়াইন এখন প্রথম জন্মদিনের রান্না নিয়ে ঝগড়া করেন। তবে হাসতে হাসতে।",
+   "direction": "শেষ ছবি, উষ্ণ, হালকা। \"তবে হাসতে হাসতে।\" হাসিতে, নামিয়ে থামা। পরে ২ সে. নীরবতা, তারপর \"সমাপ্ত\"।",
+   "pause_after": 0.0,
+   "words": 23,
+   "file": "M02P3-23_NAR.wav",
+   "est_seconds": 11.0
+  }
+ ]
+}

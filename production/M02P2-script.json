@@ -1,0 +1,249 @@
+{
+ "series": "M02",
+ "episode": 2,
+ "title": "পর্ব ২ — পারুল কে · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "Mom Never Got to Name Me. Now She Wants to Name My Daughter. | পর্ব ২",
+ "end_card": "কী হলো? জানতে চোখ রাখুন, শেষ পর্ব",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-17); audio pending.",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "MA": "Sharmin (Soft and Easygoing)",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
+  "FIL": "✅ **চূড়ান্ত** (S02): **Sabbir (Lively and Upbeat)**। নমুনায় খুব নিচু ছিল (−২৬ LUFS), মিক্সে loudnorm",
+  "MIL": "✅ **চূড়ান্ত** (S02): **Shirin (Bold and Assured)** (`LfOfAMiRitn3E5dOWmra`)",
+  "SHUVO": "Mehedi (Calm Bangla Narrator)"
+ },
+ "lines": [
+  {
+   "id": "P2-01",
+   "speaker": "NAR",
+   "tags": "[hook, low]",
+   "text": "মেঘলার নাম আসলে হওয়ার কথা ছিল পৌষালী।",
+   "direction": "হুক, নিচু, গোপন কথা ফাঁস করার মতো। \"পৌষালী\" আলাদা, শেষে থেমে।",
+   "pause_after": 0.2,
+   "words": 7,
+   "file": "M02P2-01_NAR.wav",
+   "est_seconds": 3.3
+  },
+  {
+   "id": "P2-02",
+   "speaker": "NAR",
+   "tags": "[setup, quiet]",
+   "text": "পরদিন সকালে মা এলেন, কাঁথায় শেষ ফোঁড় দিতে। মেঘলা দরজা ভেজিয়ে পাশে বসল।",
+   "direction": "শান্ত, সকাল। \"দরজা ভেজিয়ে\" গোপনে।",
+   "pause_after": 0.3,
+   "words": 13,
+   "file": "M02P2-02_NAR.wav",
+   "est_seconds": 6.2
+  },
+  {
+   "id": "P2-03",
+   "speaker": "MEGHLA",
+   "tags": "[gentle, direct]",
+   "text": "দিদা সব বলেছে, মা। পৌষালী আমার নাম হওয়ার কথা ছিল। তাহলে মেঘলা রাখল কে?",
+   "direction": "নরম কিন্তু সরাসরি। শেষ প্রশ্ন স্পষ্ট।",
+   "pause_after": 0.3,
+   "words": 14,
+   "file": "M02P2-03_MEGHLA.wav",
+   "est_seconds": 6.1
+  },
+  {
+   "id": "P2-04",
+   "speaker": "MA",
+   "tags": "[a small laugh, the needle stops]",
+   "text": "তোর ঠাকুমা। তুই হওয়ার দিন আকাশ ভরা মেঘ। উনি কোলে নিয়েই বললেন, এর নাম মেঘলা। ব্যস, হয়ে গেল।",
+   "direction": "ছোট হাসি, সুচ থেমে যায়। স্মৃতি, হালকা। \"ব্যস, হয়ে গেল।\" ছোট, ভেতরে চাপা কষ্ট।",
+   "pause_after": 0.4,
+   "words": 18,
+   "file": "M02P2-04_MA.wav",
+   "est_seconds": 7.8
+  },
+  {
+   "id": "P2-05",
+   "speaker": "MEGHLA",
+   "tags": "[surprised]",
+   "text": "আর তুমি কিছু বললে না, মা? একটা কথাও না?",
+   "direction": "অবাক, একটু আহত।",
+   "pause_after": 0.3,
+   "words": 9,
+   "file": "M02P2-05_MEGHLA.wav",
+   "est_seconds": 3.9
+  },
+  {
+   "id": "P2-06",
+   "speaker": "MA",
+   "tags": "[quiet, an old hurt]",
+   "text": "তখন বাড়ির বড়রা কিছু বললে বউরা চুপ করে থাকত। আমিও ছিলাম। নামটা ভালো, তুইও ভালো। শুধু পৌষালী বলে কাউকে আর কোনোদিন ডাকা হলো না।",
+   "direction": "শান্ত, পুরোনো ব্যথা। \"নামটা ভালো, তুইও ভালো।\" স্নেহে। শেষ বাক্য সবচেয়ে নরম, থেমে।",
+   "pause_after": 0.5,
+   "words": 24,
+   "file": "M02P2-06_MA.wav",
+   "est_seconds": 10.4
+  },
+  {
+   "id": "P2-07",
+   "speaker": "MA",
+   "tags": "[firmer, eyes wet]",
+   "text": "সেদিন চুপ করে ছিলাম। এবারও চুপ থাকলে নিজেকে মাফ করতে পারব না।",
+   "direction": "দৃঢ়, চোখে জল। \"নিজেকে মাফ করতে পারব না\" ভারী।",
+   "pause_after": 0.3,
+   "words": 12,
+   "file": "M02P2-07_MA.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P2-08",
+   "speaker": "NAR",
+   "tags": "[the turn, tense]",
+   "text": "ঠিক তখনই দরজাটা খুলে গেল। চৌকাঠে শাশুড়ি, হাতে পায়েসের কৌটো। শেষ কথাটা উনি শুনে ফেলেছেন।",
+   "direction": "মোড়, টানটান। \"শেষ কথাটা উনি শুনে ফেলেছেন।\" থেমে।",
+   "pause_after": 0.3,
+   "words": 15,
+   "file": "M02P2-08_NAR.wav",
+   "est_seconds": 7.1
+  },
+  {
+   "id": "P2-09",
+   "speaker": "MIL",
+   "tags": "[cold, controlled]",
+   "text": "চুপ থাকার কথা হচ্ছে, বেয়াইন? আমি তো কাউকে চুপ করাইনি। শুধু একটা নাম চেয়েছি।",
+   "direction": "ঠান্ডা, নিয়ন্ত্রিত। \"শুধু একটা নাম চেয়েছি।\" শান্ত কিন্তু ধারালো।",
+   "pause_after": 0.3,
+   "words": 14,
+   "file": "M02P2-09_MIL.wav",
+   "est_seconds": 6.1
+  },
+  {
+   "id": "P2-10",
+   "speaker": "MA",
+   "tags": "[standing up, hurt]",
+   "text": "শুধু একটা নাম? ছেলের নাম আপনি রেখেছেন, এবার নাতনিরটাও। আমার মেয়ের মেয়ের নামে আমার কি একবারও বলার অধিকার নেই?",
+   "direction": "উঠে দাঁড়িয়ে, আহত। প্রশ্নটা কাঁপা, চিৎকার নয়।",
+   "pause_after": 0.3,
+   "words": 19,
+   "file": "M02P2-10_MA.wav",
+   "est_seconds": 8.3
+  },
+  {
+   "id": "P2-11",
+   "speaker": "MIL",
+   "tags": "[voice rising, then cracking]",
+   "text": "অধিকারের কথা না, বেয়াইন। নাম একবার রাখলে সারাজীবন ডাকা হয়। এই নামে আবার কাউকে ডাকতে চাই। শুধু এই একটা নাম।",
+   "direction": "গলা চড়ে, তারপর ভেঙে যায়। \"এই নামে আবার কাউকে ডাকতে চাই\" থেকে ভাঙা। \"শুধু এই একটা নাম।\" প্রায় ফিসফিস।",
+   "pause_after": 0.4,
+   "words": 20,
+   "file": "M02P2-11_MIL.wav",
+   "est_seconds": 8.7
+  },
+  {
+   "id": "P2-12",
+   "speaker": "NAR",
+   "tags": "[quiet]",
+   "text": "বলেই শাশুড়ি থেমে গেলেন, যেন বেশি বলে ফেলেছেন। বালার বাক্সটা টেবিলে রেখেই বেরিয়ে গেলেন।",
+   "direction": "নিচু। \"যেন বেশি বলে ফেলেছেন\" থেমে।",
+   "pause_after": 0.3,
+   "words": 14,
+   "file": "M02P2-12_NAR.wav",
+   "est_seconds": 6.7
+  },
+  {
+   "id": "P2-13",
+   "speaker": "MA",
+   "tags": "[shaken, picking up her bag]",
+   "text": "দেখলি? আমি কী এমন বললাম? থাক, আমিও যাই। নাম তোরাই ঠিক কর।",
+   "direction": "কাঁপা, অভিমান। \"থাক, আমিও যাই।\" দ্রুত।",
+   "pause_after": 0.4,
+   "words": 12,
+   "file": "M02P2-13_MA.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P2-14",
+   "speaker": "MEGHLA",
+   "tags": "[on the phone, upset]",
+   "text": "তোমার মায়ের গলা আজ কেঁপে গেল, শুভ। জীবনে প্রথম। পারুল কে? তুমি সত্যিই জানো না?",
+   "direction": "ফোনে, অস্থির। \"জীবনে প্রথম।\" থেমে। শেষ প্রশ্ন জোর দিয়ে।",
+   "pause_after": 0.3,
+   "words": 15,
+   "file": "M02P2-14_MEGHLA.wav",
+   "est_seconds": 6.5
+  },
+  {
+   "id": "P2-15",
+   "speaker": "SHUVO",
+   "tags": "[helpless, on the phone]",
+   "text": "বিশ্বাস করো, জানি না। মায়ের মুখে এ নাম কোনোদিন শুনিনি। দাঁড়াও, বাবা হয়তো জানে।",
+   "direction": "অসহায়, সৎ। \"বাবা হয়তো জানে\" আশায়।",
+   "pause_after": 0.3,
+   "words": 14,
+   "file": "M02P2-15_SHUVO.wav",
+   "est_seconds": 6.1
+  },
+  {
+   "id": "P2-16",
+   "speaker": "NAR",
+   "tags": "[night, slow]",
+   "text": "রাত নটায় শ্বশুর এলেন। বাক্স থেকে বালাটা তুলে অনেকক্ষণ উল্টেপাল্টে দেখলেন।",
+   "direction": "রাত, ধীর। বালা উল্টে দেখার ছবি ধীরে।",
+   "pause_after": 0.4,
+   "words": 11,
+   "file": "M02P2-16_NAR.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P2-17",
+   "speaker": "FIL",
+   "tags": "[softly, unusually serious]",
+   "text": "তোমার শাশুড়ি নিজে কোনোদিন বলবে না, বউমা, তাই আমি বলি। পারুল ওর ছোট বোন। পাঁচ বছর বয়সে জ্বরে চলে গিয়েছিল। তোমার শাশুড়ির তখন দশ।",
+   "direction": "নরম, অস্বাভাবিক গম্ভীর (Sabbir-এর হালকা স্বভাবের উল্টো, ধীর আর নিচু)। \"পারুল ওর ছোট বোন।\" থেমে। মৃত্যুর বাক্য সংযত, কোনো নাটক নয়।",
+   "pause_after": 0.5,
+   "words": 24,
+   "file": "M02P2-17_FIL.wav",
+   "est_seconds": 10.4
+  },
+  {
+   "id": "P2-18",
+   "speaker": "FIL",
+   "tags": "[quiet]",
+   "text": "এই বালাটা নতুন নয়। ওদের মা দুই বোনকে এক জোড়া কিনে দিয়েছিলেন। এটা পারুলের। পঁয়তাল্লিশ বছর আলমারিতে তোলা ছিল।",
+   "direction": "শান্ত। \"এটা পারুলের।\" থেমে। \"পঁয়তাল্লিশ বছর\" ধীরে।",
+   "pause_after": 0.4,
+   "words": 19,
+   "file": "M02P2-18_FIL.wav",
+   "est_seconds": 8.3
+  },
+  {
+   "id": "P2-19",
+   "speaker": "MEGHLA",
+   "tags": "[whisper]",
+   "text": "এতগুলো বছর কাউকে বলেননি? শুভকেও না?",
+   "direction": "ফিসফিস, বিস্ময়।",
+   "pause_after": 0.3,
+   "words": 6,
+   "file": "M02P2-19_MEGHLA.wav",
+   "est_seconds": 2.6
+  },
+  {
+   "id": "P2-20",
+   "speaker": "FIL",
+   "tags": "[a sad little smile]",
+   "text": "ও নিজের কষ্ট রাগ দিয়ে ঢেকে রাখে, বউমা। তুমি তো জানো।",
+   "direction": "বিষণ্ণ ছোট হাসি, স্নেহে।",
+   "pause_after": 0.4,
+   "words": 11,
+   "file": "M02P2-20_FIL.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P2-21",
+   "speaker": "NAR",
+   "tags": "[cliffhanger]",
+   "text": "দুই বেয়াইন দুই দিকে। দুটো নামের পেছনে দুটো পুরোনো কষ্ট, মায়ের হারানো ডাক, শাশুড়ির হারানো বোন। আর সোমবারের ফর্মে নামের ঘর একটাই। কার নাম লিখবে মেঘলা?",
+   "direction": "ক্লিফহ্যাঙ্গার। দুটো কষ্টের তালিকা ধীরে, \"নামের ঘর একটাই\" টান, শেষ প্রশ্ন ঝুলিয়ে।",
+   "pause_after": 0.0,
+   "words": 26,
+   "file": "M02P2-21_NAR.wav",
+   "est_seconds": 12.4
+  }
+ ]
+}
