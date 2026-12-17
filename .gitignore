@@ -47,3 +47,4 @@ production/video/s01p3/*.log
 production/video/s01p3/jobs*.json
 production/video/s01p3/test*.png
 production/video/s01p3/out*.mp4
+production/video/s01p3/*.f
