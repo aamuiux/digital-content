@@ -4,7 +4,7 @@
  "title": "শেষ পর্ব — গল্পের শেষটা · ভয়েসওভার স্ক্রিপ্ট",
  "youtube_title": "For Years, Nobody Let Dad Finish His Story. This Time, We Did. | শেষ পর্ব",
  "end_card": "সমাপ্ত · শেষ কবে বাবার একটা গল্প পুরোটা শুনেছেন?",
- "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-17); audio pending. P1-08 and P1-12 reuse the P1-03 take (no new generation).",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, APPROVED (2026-12-17); audio pending. P1-08 and P1-12 reuse the P1-03 take (no new generation).",
  "voices": {
   "NAR": "Antorjoyi (Literary Bangla Narrator)",
   "BABA": "Habib (Mellow and Grounded)",

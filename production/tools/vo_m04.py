@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 # M04 "একই গল্প তিনবার" (সিকুয়েল ২): ভয়েসওভার নির্দেশ। লেখা আর ট্যাগ অ্যাপ্রুভড গল্পের ফাইল থেকে (নিয়ম ১১); এখানে শুধু অভিনয়ের নির্দেশ আর পরের বিরতি।
-STATUS = ("✍️ সংস্করণ ১ (২০২৬-১২-১৭), ব্যবহারকারীর রিভিউর অপেক্ষায়।** সব কণ্ঠ ✅ চূড়ান্ত, নতুন কণ্ঠ নেই। "
+STATUS = ("✅ অ্যাপ্রুভড সংস্করণ ১ (২০২৬-১২-১৭, ব্যবহারকারী: “M04 অ্যাপ্রুভ”)।** সব কণ্ঠ ✅ চূড়ান্ত, নতুন কণ্ঠ নেই। "
           "বাবার একই লাইন তিনবার (P1-03, P1-08, P1-12): গল্পের নোট মেনে একটাই টেক, তাই জেনারেশন তিনটে কম।")
-STATUS_EN = "v1, awaiting approval (2026-12-17); audio pending. P1-08 and P1-12 reuse the P1-03 take (no new generation)."
+STATUS_EN = "v1, APPROVED (2026-12-17); audio pending. P1-08 and P1-12 reuse the P1-03 take (no new generation)."
 CAST = {
  'AYON': '✅ **চূড়ান্ত** (S04): **Huzaifa (Energetic Bangla Ads)** (`weckp3he1bDk1N4Oy6I0`)। নমুনায় খুব নিচু, মিক্সে loudnorm',
  'DIDA': '✅ **চূড়ান্ত** (S04): **Jahanara (Crafty and Wry)** (`DCOSBwCoQcrLth8OVv5v`)',

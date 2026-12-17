@@ -1,0 +1,249 @@
+{
+ "series": "M05",
+ "episode": 1,
+ "title": "পর্ব ১ — সাত দিনের অবসর · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "Seven Days After He Retired, She Packed Her Bag | পর্ব ১",
+ "end_card": "কী হলো? জানতে চোখ রাখুন, পর্ব ২",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-17); audio pending.",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "MIL": "✅ **চূড়ান্ত** (S02): **Shirin (Bold and Assured)** (`LfOfAMiRitn3E5dOWmra`)",
+  "MALTI": "✅ **চূড়ান্ত** (S02): **Indrani K (Energetic & Animated)**",
+  "SHUVO": "Mehedi (Calm Bangla Narrator)",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
+  "FIL": "✅ **চূড়ান্ত** (S02): **Sabbir (Lively and Upbeat)**। নমুনায় খুব নিচু ছিল, মিক্সে loudnorm"
+ },
+ "lines": [
+  {
+   "id": "P1-01",
+   "speaker": "NAR",
+   "tags": "[hook, puzzled]",
+   "text": "অবসরের সাত দিনে শাশুড়ি ব্যাগ গোছালেন।",
+   "direction": "হুক, ধাঁধায়। \"অবসরের সাত দিনে\" স্পষ্ট, \"ব্যাগ গোছালেন\" শেষে নামিয়ে থামা। শান্ত নয়, ঠোঁটে চাপা মজা।",
+   "pause_after": 0.2,
+   "words": 6,
+   "file": "M05P1-01_NAR.wav",
+   "est_seconds": 2.9
+  },
+  {
+   "id": "P1-02",
+   "speaker": "NAR",
+   "tags": "[brisk, comic]",
+   "text": "রবিবার নয়, মঙ্গলবার সকাল সাতটা। দরজা খুলে মেঘলা দেখল, শাশুড়ি দাঁড়িয়ে, হাতে বড় একটা ব্যাগ।",
+   "direction": "চটপটে, মজার। \"রবিবার নয়, মঙ্গলবার\" খোঁচায়। \"হাতে বড় একটা ব্যাগ।\" থেমে।",
+   "pause_after": 0.3,
+   "words": 15,
+   "file": "M05P1-02_NAR.wav",
+   "est_seconds": 7.1
+  },
+  {
+   "id": "P1-03",
+   "speaker": "MIL",
+   "tags": "[too casual]",
+   "text": "নাতনিটাকে দেখতে এলাম। কদিন থাকব। তোদের অসুবিধা হবে না তো?",
+   "direction": "খুব বেশি সহজ, ভান করা সাধারণ সুর। \"কদিন থাকব।\" হালকা, যেন কিছুই না।",
+   "pause_after": 0.3,
+   "words": 10,
+   "file": "M05P1-03_MIL.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P1-05",
+   "speaker": "SHUVO",
+   "tags": "[whisper, alarmed]",
+   "text": "মেঘলা, মা থাকবেন কদিন? আটত্রিশ বছরে মা এক রাতও নিজের বাড়ির বাইরে কাটাননি। বাবার সঙ্গে ঝগড়া হলো নাকি?",
+   "direction": "ফিসফিস, চমকে। \"আটত্রিশ বছরে এক রাতও\" ভারী। শেষ প্রশ্ন চিন্তায়।",
+   "pause_after": 0.3,
+   "words": 18,
+   "file": "M05P1-05_SHUVO.wav",
+   "est_seconds": 7.8
+  },
+  {
+   "id": "P1-06",
+   "speaker": "MEGHLA",
+   "tags": "[whisper, teasing]",
+   "text": "তোমার বাবা? যিনি খবরের কাগজ থেকে মুখই তোলেন না? উনি ঝগড়া করবেন কখন?",
+   "direction": "ফিসফিস, খুনসুটি। \"উনি ঝগড়া করবেন কখন?\" হাসি চেপে।",
+   "pause_after": 0.3,
+   "words": 13,
+   "file": "M05P1-06_MEGHLA.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P1-07",
+   "speaker": "NAR",
+   "tags": "[setup, warm]",
+   "text": "শ্বশুরমশাই আটত্রিশ বছর একটা ওষুধ কোম্পানির হিসাব বিভাগে। দুপুরে খেতে আসতেন, আবার ফিরে যেতেন। গত মঙ্গলবার শেষ অফিস। ফুলের মালা, মিষ্টি, আর একটা দেয়ালঘড়ি।",
+   "direction": "উষ্ণ সেটআপ। চাকরির কথা স্নেহে। শেষে \"আর একটা দেয়ালঘড়ি।\" হালকা থেমে (সূত্র)।",
+   "pause_after": 0.3,
+   "words": 24,
+   "file": "M05P1-07_NAR.wav",
+   "est_seconds": 11.4
+  },
+  {
+   "id": "P1-08",
+   "speaker": "NAR",
+   "tags": "[curious]",
+   "text": "সাত দিনে বাড়িতে কী হয়েছে, জানা গেল দুপুরে। সেদিন মালতী মাসির মেঘলার ফ্ল্যাটে কাজের দিন।",
+   "direction": "কৌতূহল। \"জানা গেল দুপুরে।\" টান।",
+   "pause_after": 0.3,
+   "words": 15,
+   "file": "M05P1-08_NAR.wav",
+   "est_seconds": 7.1
+  },
+  {
+   "id": "P1-09",
+   "speaker": "MALTI",
+   "tags": "[gossipy, excited whisper]",
+   "text": "বউদি, শুনলে তুমি হাসবে। মেসোমশাই এই সাত দিনে রান্নাঘরটাকে অফিস বানিয়ে ফেলেছেন। মশলার কৌটোয় কাগজ সেঁটে নম্বর দিয়েছেন।",
+   "direction": "গল্পবাজ, উত্তেজিত ফিসফিস। \"অফিস বানিয়ে ফেলেছেন\" মজায়। \"নম্বর দিয়েছেন\" অবিশ্বাসে।",
+   "pause_after": 0.3,
+   "words": 18,
+   "file": "M05P1-09_MALTI.wav",
+   "est_seconds": 7.8
+  },
+  {
+   "id": "P1-10",
+   "speaker": "MEGHLA",
+   "tags": "[laughing in disbelief]",
+   "text": "নম্বর? মশলার কৌটোয় নম্বর দিয়েছেন কেন মাসি?",
+   "direction": "হাসতে হাসতে অবিশ্বাস।",
+   "pause_after": 0.3,
+   "words": 7,
+   "file": "M05P1-10_MEGHLA.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P1-11",
+   "speaker": "MALTI",
+   "tags": "[mimicking him, comic]",
+   "text": "বলেন, হিসেবে ভুল চলবে না। প্রেশার কুকারের সিটি গুনে খাতায় লেখেন। বাজার থেকে ফিরলে রসিদ চান। পরশু আমার ঝাড়ু দেখে বললেন, কোণগুলো বাদ যাচ্ছে মালতী।",
+   "direction": "শ্বশুরকে নকল করে, মজায়। তালিকা দ্রুত ছন্দে। শেষে \"কোণগুলো বাদ যাচ্ছে মালতী\" শ্বশুরের গম্ভীর গলা নকল।",
+   "pause_after": 0.3,
+   "words": 25,
+   "file": "M05P1-11_MALTI.wav",
+   "est_seconds": 10.9
+  },
+  {
+   "id": "P1-12",
+   "speaker": "NAR",
+   "tags": "[comic beat, then a turn]",
+   "text": "মেঘলা হাসি চাপল। কিন্তু মালতী মাসির পরের কথায় হাসিটা থেমে গেল।",
+   "direction": "মজার বিরতি, তারপর মোড়। \"হাসিটা থেমে গেল।\" নিচু।",
+   "pause_after": 0.3,
+   "words": 11,
+   "file": "M05P1-12_NAR.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P1-13",
+   "speaker": "MALTI",
+   "tags": "[lower, serious]",
+   "text": "কাল সন্ধেয় মাসিমার রোজকার সিরিয়ালের মাঝখানে টিভি বন্ধ করে বললেন, এসব সময়ের অপচয়। মাসিমা কিছু বলেননি। শুধু আজ ভোরে উঠে ব্যাগটা গোছালেন।",
+   "direction": "নিচু, গম্ভীর। \"এসব সময়ের অপচয়।\" শ্বশুরের কথা নকল নয়, সোজা বলা। \"শুধু আজ ভোরে উঠে ব্যাগটা গোছালেন।\" নরম, থেমে।",
+   "pause_after": 0.4,
+   "words": 22,
+   "file": "M05P1-13_MALTI.wav",
+   "est_seconds": 9.6
+  },
+  {
+   "id": "P1-14",
+   "speaker": "NAR",
+   "tags": "[the small answer, soft]",
+   "text": "তাহলে নাতনি দেখা নয়। আটত্রিশ বছরের সংসার থেকে শাশুড়ি এই প্রথম পালিয়ে এসেছেন। মাত্র দুই গলি দূরে, ছেলের বাড়িতে।",
+   "direction": "ছোট উত্তর, নরম। \"এই প্রথম পালিয়ে এসেছেন\" ধীরে। \"মাত্র দুই গলি দূরে\" একটু হাসি।",
+   "pause_after": 0.4,
+   "words": 19,
+   "file": "M05P1-14_NAR.wav",
+   "est_seconds": 9.0
+  },
+  {
+   "id": "P1-15",
+   "speaker": "NAR",
+   "tags": "[shift, light]",
+   "text": "সন্ধেয় শুভ সাহস করে নিজের বাবাকে ফোন করল, স্পিকারে।",
+   "direction": "দৃশ্য বদল, হালকা। \"সাহস করে\" মজায়।",
+   "pause_after": 0.3,
+   "words": 9,
+   "file": "M05P1-15_NAR.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P1-16",
+   "speaker": "FIL",
+   "tags": "[puzzled, a little hurt]",
+   "text": "তোর মা ওখানে? আমি তো কিছুই করিনি রে। সংসারটা একটু গুছিয়ে দিচ্ছিলাম। আটত্রিশ বছর অফিস সামলেছি, একটা রান্নাঘর সামলাতে পারব না?",
+   "direction": "একটু অবাক, একটু আহত, ফোনে। \"আমি তো কিছুই করিনি রে।\" সরল। শেষ প্রশ্ন অফিসের গর্বে।",
+   "pause_after": 0.3,
+   "words": 21,
+   "file": "M05P1-16_FIL.wav",
+   "est_seconds": 9.1
+  },
+  {
+   "id": "P1-17",
+   "speaker": "MIL",
+   "tags": "[from the next room, dry]",
+   "text": "পারবে তো সামলাও। আমি তো বাধা দিচ্ছি না।",
+   "direction": "পাশের ঘর থেকে, শুকনো। \"আমি তো বাধা দিচ্ছি না।\" ঠান্ডা।",
+   "pause_after": 0.3,
+   "words": 8,
+   "file": "M05P1-17_MIL.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P1-18",
+   "speaker": "NAR",
+   "tags": "[tense, building]",
+   "text": "শুভর মুখ শুকিয়ে গেল। কারণ সামনে রবিবার।",
+   "direction": "টানটান, জমে ওঠা। \"কারণ সামনে রবিবার।\" থেমে।",
+   "pause_after": 0.3,
+   "words": 7,
+   "file": "M05P1-18_NAR.wav",
+   "est_seconds": 3.3
+  },
+  {
+   "id": "P1-19",
+   "speaker": "SHUVO",
+   "tags": "[nervous]",
+   "text": "মা, তাহলে রবিবারের খাওয়া? আমার বিয়ের পর থেকে একটা রবিবারও বাদ যায়নি। সবাই তো আসবে।",
+   "direction": "নার্ভাস। \"একটা রবিবারও বাদ যায়নি\" তাড়াহুড়োয়।",
+   "pause_after": 0.3,
+   "words": 15,
+   "file": "M05P1-19_SHUVO.wav",
+   "est_seconds": 6.5
+  },
+  {
+   "id": "P1-20",
+   "speaker": "MIL",
+   "tags": "[calm, final]",
+   "text": "এই রবিবার আমি রাঁধব না। যিনি হিসেব রাখেন, তিনিই রাঁধুন।",
+   "direction": "শান্ত, চূড়ান্ত। \"যিনি হিসেব রাখেন, তিনিই রাঁধুন।\" ধীরে, বাক্যটা কাটা কাটা।",
+   "pause_after": 0.3,
+   "words": 10,
+   "file": "M05P1-20_MIL.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P1-21",
+   "speaker": "FIL",
+   "tags": "[on speaker, far too confident]",
+   "text": "ঠিক আছে! রবিবার দুপুর একটা। আমিই রাঁধব। কারও সাহায্য লাগবে না।",
+   "direction": "স্পিকারে, অতি-আত্মবিশ্বাসী। \"ঠিক আছে!\" জোরে। \"কারও সাহায্য লাগবে না।\" গর্বে, মজার।",
+   "pause_after": 0.4,
+   "words": 11,
+   "file": "M05P1-21_FIL.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P1-22",
+   "speaker": "NAR",
+   "tags": "[cliffhanger, slow]",
+   "text": "যে মানুষ জীবনে একটা ডিমও ভাজেননি, তিনি রাঁধবেন রবিবারের খাওয়া। আর শাশুড়ি সেদিন খেতে যাবেন কিনা, কেউ জানে না।",
+   "direction": "ক্লিফহ্যাঙ্গার, ধীর। \"একটা ডিমও ভাজেননি\" মজায় জোর। শেষ বাক্য ঝুলিয়ে।",
+   "pause_after": 0.0,
+   "words": 19,
+   "file": "M05P1-22_NAR.wav",
+   "est_seconds": 9.0
+  }
+ ]
+}

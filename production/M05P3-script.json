@@ -1,0 +1,260 @@
+{
+ "series": "M05",
+ "episode": 3,
+ "title": "শেষ পর্ব — রবিবার দুপুর একটা · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "He Cooked Sunday Lunch for the First Time. One Chair Stayed Empty. | শেষ পর্ব",
+ "end_card": "সমাপ্ত · অবসরের পর আপনার বাড়িতে কে সবচেয়ে বদলেছেন?",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-17); audio pending.",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "FIL": "✅ **চূড়ান্ত** (S02): **Sabbir (Lively and Upbeat)**। নমুনায় খুব নিচু ছিল, মিক্সে loudnorm",
+  "MIL": "✅ **চূড়ান্ত** (S02): **Shirin (Bold and Assured)** (`LfOfAMiRitn3E5dOWmra`)",
+  "MALTI": "✅ **চূড়ান্ত** (S02): **Indrani K (Energetic & Animated)**",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
+  "SHUVO": "Mehedi (Calm Bangla Narrator)"
+ },
+ "lines": [
+  {
+   "id": "P3-01",
+   "speaker": "NAR",
+   "tags": "[hook, tense]",
+   "text": "শ্বশুরের প্রথম রান্না সাজানো, একটা চেয়ার ফাঁকা।",
+   "direction": "হুক, টানটান। \"প্রথম রান্না সাজানো\" গর্ব, \"একটা চেয়ার ফাঁকা\" নামিয়ে থামা।",
+   "pause_after": 0.2,
+   "words": 7,
+   "file": "M05P3-01_NAR.wav",
+   "est_seconds": 3.3
+  },
+  {
+   "id": "P3-02",
+   "speaker": "NAR",
+   "tags": "[setup, comic]",
+   "text": "মেঘলা আর শুভ এসেছে, মালতী মাসিও। শ্বশুরমশাই সকাল ছটা থেকে রান্নাঘরে।",
+   "direction": "মজার সেটআপ। \"সকাল ছটা থেকে রান্নাঘরে।\" হাসিতে।",
+   "pause_after": 0.3,
+   "words": 11,
+   "file": "M05P3-02_NAR.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P3-03",
+   "speaker": "MALTI",
+   "tags": "[whisper, impressed]",
+   "text": "বউদি, বিশ্বাস করবে না। ভাত, ডাল, বেগুন ভাজা, মোচার ঘণ্ট। নিজে বাজার করেছেন, নিজে কেটেছেন। আমাকে একবারও হাত লাগাতে দেননি। বলেছেন, এটা আমার পরীক্ষা।",
+   "direction": "ফিসফিস, মুগ্ধ। খাবারের তালিকা ছন্দে। \"এটা আমার পরীক্ষা।\" শ্বশুরকে নকল করে।",
+   "pause_after": 0.3,
+   "words": 24,
+   "file": "M05P3-03_MALTI.wav",
+   "est_seconds": 10.4
+  },
+  {
+   "id": "P3-04",
+   "speaker": "FIL",
+   "tags": "[trying to sound casual, failing]",
+   "text": "বোস বোস। তোর মা না এলে না আসুক। খাবার ঠান্ডা হয়ে যাচ্ছে।",
+   "direction": "সাধারণ ভান, ব্যর্থ। \"না আসুক\" মুখে, গলায় অপেক্ষা।",
+   "pause_after": 0.3,
+   "words": 12,
+   "file": "M05P3-04_FIL.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P3-05",
+   "speaker": "NAR",
+   "tags": "[quiet]",
+   "text": "কিন্তু শ্বশুরমশাইয়ের চোখ বারবার দরজায়। সোয়া একটা বাজল। কেউ ভাতে হাত দিল না।",
+   "direction": "নিচু, টানটান। \"চোখ বারবার দরজায়\" ধীরে। \"কেউ ভাতে হাত দিল না।\" থেমে।",
+   "pause_after": 0.3,
+   "words": 13,
+   "file": "M05P3-05_NAR.wav",
+   "est_seconds": 6.2
+  },
+  {
+   "id": "P3-06",
+   "speaker": "MEGHLA",
+   "tags": "[whisper to Shuvo, a small smile]",
+   "text": "চিন্তা কোরো না। সকালে বেরোনোর আগে মাকে একটা কথাই বলে এসেছি। বারান্দায় বাবা তোমাকে যা বলেছিলেন, সকাল দশটার ফোনের কথা।",
+   "direction": "শুভকে ফিসফিস, ছোট হাসি। \"সকাল দশটার ফোনের কথা।\" আলাদা, কানে বসাতে।",
+   "pause_after": 0.3,
+   "words": 20,
+   "file": "M05P3-06_MEGHLA.wav",
+   "est_seconds": 8.7
+  },
+  {
+   "id": "P3-07",
+   "speaker": "NAR",
+   "tags": "[tense, then release]",
+   "text": "ঠিক দেড়টায় দরজায় কড়া। শাশুড়ি। মুখ গম্ভীর, হাতে ব্যাগ নেই।",
+   "direction": "টানটান, তারপর মুক্তি। \"দরজায় কড়া।\" থেমে। \"হাতে ব্যাগ নেই।\" অর্থপূর্ণ, নরম।",
+   "pause_after": 0.3,
+   "words": 10,
+   "file": "M05P3-07_NAR.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P3-08",
+   "speaker": "MIL",
+   "tags": "[stern, sitting down]",
+   "text": "এসেছি খেতে, থাকতে নয়। দেখি কী রেঁধেছ।",
+   "direction": "কঠোর ভান, বসতে বসতে। \"এসেছি খেতে, থাকতে নয়।\" কাটা কাটা।",
+   "pause_after": 0.3,
+   "words": 7,
+   "file": "M05P3-08_MIL.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P3-09",
+   "speaker": "NAR",
+   "tags": "[comic, a beat]",
+   "text": "প্রথম গ্রাস। শাশুড়ি থামলেন। সবাই দম বন্ধ করে বসে।",
+   "direction": "মজার দম আটকানো। \"শাশুড়ি থামলেন।\" থেমে।",
+   "pause_after": 0.3,
+   "words": 9,
+   "file": "M05P3-09_NAR.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P3-10",
+   "speaker": "MIL",
+   "tags": "[dry, one fault at a time]",
+   "text": "ভাত শক্ত। ডালে জল বেশি। বেগুনে নুনই নেই।",
+   "direction": "শুকনো, একটা একটা খুঁত। তিনটে বাক্য আলাদা, মাঝে ছোট বিরতি।",
+   "pause_after": 0.4,
+   "words": 8,
+   "file": "M05P3-10_MIL.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P3-11",
+   "speaker": "FIL",
+   "tags": "[deflating, then brave]",
+   "text": "জানি। চার দিন চেষ্টা করেছি, তবু হলো না। আটত্রিশ বছর তুমি রোজ এটা করেছ, আর আমি কোনোদিন জিজ্ঞেস করিনি, কষ্ট হয় কিনা।",
+   "direction": "মুষড়ে পড়া, তারপর সাহস। \"কষ্ট হয় কিনা।\" ধীরে, আন্তরিক।",
+   "pause_after": 0.5,
+   "words": 22,
+   "file": "M05P3-11_FIL.wav",
+   "est_seconds": 9.6
+  },
+  {
+   "id": "P3-12",
+   "speaker": "NAR",
+   "tags": "[emotion, slow]",
+   "text": "শাশুড়ি কিছু বললেন না। মোচার ঘণ্টের বাটিটা টেনে নিলেন। এক চামচ মুখে দিলেন। তারপর অনেকক্ষণ চুপ।",
+   "direction": "আবেগ, ধীর। \"তারপর অনেকক্ষণ চুপ।\" থেমে।",
+   "pause_after": 0.5,
+   "words": 16,
+   "file": "M05P3-12_NAR.wav",
+   "est_seconds": 7.6
+  },
+  {
+   "id": "P3-13",
+   "speaker": "MIL",
+   "tags": "[soft, then her usual gruffness]",
+   "text": "নুন কম। পরের রবিবার আবার মোচাটাই রেঁধো।",
+   "direction": "প্রথম অংশ নরম, তারপর অভ্যাসের রুক্ষতা। \"নুন কম।\" নরম। \"পরের রবিবার আবার মোচাটাই রেঁধো।\" রুক্ষ ভানে (গল্পের নোট: এটাই প্রশংসা)।",
+   "pause_after": 0.4,
+   "words": 7,
+   "file": "M05P3-13_MIL.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P3-14",
+   "speaker": "SHUVO",
+   "tags": "[stunned, laughing]",
+   "text": "মা, এটা তো তুমি প্রায় প্রশংসা করে ফেললে!",
+   "direction": "স্তম্ভিত হাসি।",
+   "pause_after": 0.3,
+   "words": 8,
+   "file": "M05P3-14_SHUVO.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P3-15",
+   "speaker": "MALTI",
+   "tags": "[delighted, unable to hold it]",
+   "text": "বলেছিলাম না বউদি! মাসিমা যেটা খারাপ বলেন, সেটাই আবার চান।",
+   "direction": "খুশিতে, চেপে রাখতে না পেরে।",
+   "pause_after": 0.3,
+   "words": 10,
+   "file": "M05P3-15_MALTI.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P3-15b",
+   "speaker": "FIL",
+   "tags": "[beaming despite himself]",
+   "text": "খারাপ বলেছে, তাতেই আমি খুশি। আটত্রিশ বছরে এই প্রথম আমার রান্নার খুঁত ধরল।",
+   "direction": "হাসিমুখে, নিজের অজান্তেই গর্ব। \"এই প্রথম আমার রান্নার খুঁত ধরল।\" খুশিতে।",
+   "pause_after": 0.4,
+   "words": 13,
+   "file": "M05P3-15b_FIL.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P3-16",
+   "speaker": "NAR",
+   "tags": "[the small act, warm]",
+   "text": "খাওয়ার পর শ্বশুরমশাই চাবির গোছাটা শাশুড়ির হাতে দিলেন। প্রতিটা চাবিতে কাগজের ছোট লেবেল, নিজের হাতে লেখা। আলমারি। ভাঁড়ার। ছাদ।",
+   "direction": "ছোট কাজ, উষ্ণ। \"আলমারি। ভাঁড়ার। ছাদ।\" তিনটে আলাদা, ধীরে।",
+   "pause_after": 0.3,
+   "words": 19,
+   "file": "M05P3-16_NAR.wav",
+   "est_seconds": 9.0
+  },
+  {
+   "id": "P3-17",
+   "speaker": "FIL",
+   "tags": "[shy, practical]",
+   "text": "চার দিনে সবকটা চিনেছি। এবার থেকে রান্নাঘর তোমার, মাসে একটা রবিবার আমার। আর হিসেব রাখব অন্য জায়গায়।",
+   "direction": "লাজুক, বাস্তব। \"অন্য জায়গায়।\" রহস্যে।",
+   "pause_after": 0.3,
+   "words": 17,
+   "file": "M05P3-17_FIL.wav",
+   "est_seconds": 7.4
+  },
+  {
+   "id": "P3-18",
+   "speaker": "MIL",
+   "tags": "[suspicious, teasing]",
+   "text": "অন্য জায়গা মানে? আবার কার হিসেব ধরবে শুনি?",
+   "direction": "সন্দেহে খুনসুটি।",
+   "pause_after": 0.3,
+   "words": 8,
+   "file": "M05P3-18_MIL.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P3-19",
+   "speaker": "NAR",
+   "tags": "[comic payoff]",
+   "text": "জানা গেল পরের সপ্তাহে। পাড়ার মোড়ের মুদির দোকানে এখন বিকেলে একজন বসে খাতা মেলান, বিনা পয়সায়। দোকানদার ডাকেন, হিসাববাবু।",
+   "direction": "মজার উত্তর। \"হিসাববাবু।\" শেষে হাসিতে।",
+   "pause_after": 0.3,
+   "words": 19,
+   "file": "M05P3-19_NAR.wav",
+   "est_seconds": 9.0
+  },
+  {
+   "id": "P3-20",
+   "speaker": "FIL",
+   "tags": "[proud, on the phone]",
+   "text": "দোকানের তিন মাসের হিসেবে সাড়ে চারশো টাকার গরমিল ধরেছি রে শুভ! সকাল দশটায় আবার ফোন বাজে।",
+   "direction": "গর্বে, ফোনে। \"সাড়ে চারশো টাকার গরমিল\" উৎসাহে। \"সকাল দশটায় আবার ফোন বাজে।\" খুশিতে, শেষে থেমে।",
+   "pause_after": 0.4,
+   "words": 16,
+   "file": "M05P3-20_FIL.wav",
+   "est_seconds": 7.0
+  },
+  {
+   "id": "P3-21",
+   "speaker": "NAR",
+   "tags": "[closing, warm, light]",
+   "text": "আর শাশুড়ির সিরিয়াল? সন্ধে সাতটায় এখন দুজনে পাশাপাশি দেখেন। শ্বশুরমশাই বলেন, সময়ের অপচয়। তারপর পরের পর্বের জন্য অপেক্ষা করেন।",
+   "direction": "শেষ ছবি, উষ্ণ, হালকা। \"সময়ের অপচয়।\" শ্বশুরের কথার প্রতিধ্বনি, কথকের গলায় হাসিমুখে। শেষ বাক্য মজায়, নামিয়ে থামা। পরে ২ সে. নীরবতা, তারপর \"সমাপ্ত\"।",
+   "pause_after": 0.0,
+   "words": 19,
+   "file": "M05P3-21_NAR.wav",
+   "est_seconds": 9.0
+  }
+ ]
+}
