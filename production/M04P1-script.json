@@ -1,0 +1,282 @@
+{
+ "series": "M04",
+ "episode": 1,
+ "title": "পর্ব ১ — এক সন্ধেয় তিনবার · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "Dad Told the Same Story Three Times in One Evening | পর্ব ১",
+ "end_card": "কী হলো? জানতে চোখ রাখুন, পর্ব ২",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-17); audio pending. P1-08 and P1-12 reuse the P1-03 take (no new generation).",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "BABA": "Habib (Mellow and Grounded)",
+  "AYON": "✅ **চূড়ান্ত** (S04): **Huzaifa (Energetic Bangla Ads)** (`weckp3he1bDk1N4Oy6I0`)। নমুনায় খুব নিচু, মিক্সে loudnorm",
+  "MA": "Sharmin (Soft and Easygoing)",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
+  "SHUVO": "Mehedi (Calm Bangla Narrator)"
+ },
+ "lines": [
+  {
+   "id": "P1-01",
+   "speaker": "NAR",
+   "tags": "[hook, uneasy]",
+   "text": "বাবা এক সন্ধেয় একই গল্প তিনবার বললেন।",
+   "direction": "হুক, অস্বস্তি। \"একই গল্প তিনবার\" স্পষ্ট, \"তিনবার\" শেষে নামিয়ে থামা। শান্ত নয়, হালকা শিরশির।",
+   "pause_after": 0.2,
+   "words": 7,
+   "file": "M04P1-01_NAR.wav",
+   "est_seconds": 3.3
+  },
+  {
+   "id": "P1-02",
+   "speaker": "NAR",
+   "tags": "[warm, setup]",
+   "text": "শনিবারের সন্ধে, মা-বাবার একতলার ফ্ল্যাট। মেঘলা আর শুভ এসেছে। চায়ের সঙ্গে বাবা শুরু করলেন তাঁর প্রিয় গল্প।",
+   "direction": "উষ্ণ সেটআপ। \"তাঁর প্রিয় গল্প\" হাসিমুখে।",
+   "pause_after": 0.3,
+   "words": 17,
+   "file": "M04P1-02_NAR.wav",
+   "est_seconds": 8.1
+  },
+  {
+   "id": "P1-03",
+   "speaker": "BABA",
+   "tags": "[delighted storyteller]",
+   "text": "উনিশশো নব্বই সাল। বাজারের মোড়ে চায়ের দোকান। রিকশাওয়ালা রহিম চাচা এসে বললেন, বাবু, এক দান খেলবেন?",
+   "direction": "আনন্দে গল্প বলা, চোখ চকচকে। \"উনিশশো নব্বই সাল।\" থেমে, নাটুকে শুরু। রহিম চাচার কথা নকল করে। **এই টেকটাই P1-08 আর P1-12-এ বসবে, তাই সুর স্বাভাবিক আর চেনা রাখা।**",
+   "pause_after": 0.3,
+   "words": 16,
+   "file": "M04P1-03_BABA.wav",
+   "est_seconds": 7.0
+  },
+  {
+   "id": "P1-04",
+   "speaker": "AYON",
+   "tags": "[groaning, teasing]",
+   "text": "বাবা, এই গল্প আমরা একশোবার শুনেছি। রহিম চাচা তোমাকে দাবায় হারিয়েছিল। ব্যস, শেষ।",
+   "direction": "গোঙানো খুনসুটি। \"একশোবার\" বাড়িয়ে। \"ব্যস, শেষ।\" ঠাট্টায়।",
+   "pause_after": 0.3,
+   "words": 13,
+   "file": "M04P1-04_AYON.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P1-05",
+   "speaker": "BABA",
+   "tags": "[a little hurt, laughing it off]",
+   "text": "ব্যস না রে। আসল কথাটা তো একদম শেষে…",
+   "direction": "একটু আহত, হেসে উড়িয়ে। শেষে \"…\" ঝুলে, কথা কেটে যাওয়ার জায়গা।",
+   "pause_after": 0.1,
+   "words": 8,
+   "file": "M04P1-05_BABA.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P1-06",
+   "speaker": "MA",
+   "tags": "[cutting in, cheerful]",
+   "text": "পরে বোলো, চা ঠান্ডা হয়ে যাচ্ছে। মেঘলা, পিঠে নে।",
+   "direction": "কথা কেটে, হাসিখুশি। \"মেঘলা, পিঠে নে।\" স্বাভাবিক মায়ের সুর।",
+   "pause_after": 0.3,
+   "words": 9,
+   "file": "M04P1-06_MA.wav",
+   "est_seconds": 3.9
+  },
+  {
+   "id": "P1-07",
+   "speaker": "NAR",
+   "tags": "[comic]",
+   "text": "রাত আটটায় খাওয়ার টেবিল। ডাল-ভাতের মাঝখানে বাবা হঠাৎ গলা ঝাড়লেন।",
+   "direction": "মজার, ছোট টান। \"হঠাৎ গলা ঝাড়লেন।\" থেমে।",
+   "pause_after": 0.3,
+   "words": 10,
+   "file": "M04P1-07_NAR.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P1-08",
+   "speaker": "BABA",
+   "tags": "[fresh, eager, exactly as before]",
+   "text": "উনিশশো নব্বই সাল। বাজারের মোড়ে চায়ের দোকান। রিকশাওয়ালা রহিম চাচা এসে বললেন, বাবু, এক দান খেলবেন?",
+   "direction": "**নতুন জেনারেশন নয়: P1-03-এর টেক হুবহু।** (একই সুর, একই হাসি, সেটাই ভয়।)",
+   "pause_after": 0.3,
+   "words": 16,
+   "file": "M04P1-08_BABA.wav",
+   "est_seconds": 7.0
+  },
+  {
+   "id": "P1-09",
+   "speaker": "AYON",
+   "tags": "[laughing]",
+   "text": "বাবা, আবার! এক ঘণ্টা আগেই তো বললে। রিপিট মোড চালু নাকি?",
+   "direction": "হাসতে হাসতে। \"রিপিট মোড চালু নাকি?\" ঠাট্টায়।",
+   "pause_after": 0.3,
+   "words": 11,
+   "file": "M04P1-09_AYON.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P1-09b",
+   "speaker": "MEGHLA",
+   "tags": "[laughing, then unsure]",
+   "text": "অয়ন, থাম তো। বাবা, তুমি কি ইচ্ছে করে আমাদের পরীক্ষা নিচ্ছ, কে মন দিয়ে শোনে?",
+   "direction": "হাসি, তারপর একটু অনিশ্চিত। প্রশ্নটা হালকা, কিন্তু শেষে সন্দেহ ঢুকে পড়ে।",
+   "pause_after": 0.4,
+   "words": 15,
+   "file": "M04P1-09b_MEGHLA.wav",
+   "est_seconds": 6.5
+  },
+  {
+   "id": "P1-10",
+   "speaker": "NAR",
+   "tags": "[the shift, quiet]",
+   "text": "সবাই হাসল। শুধু মা হাসলেন না। চুপচাপ বাবার থালায় আরেকটু ভাত দিলেন।",
+   "direction": "মোড়, নিচু। \"শুধু মা হাসলেন না।\" থেমে। ভাত দেওয়া নরম, চুপচাপ।",
+   "pause_after": 0.4,
+   "words": 12,
+   "file": "M04P1-10_NAR.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P1-11",
+   "speaker": "NAR",
+   "tags": "[tense, slow]",
+   "text": "রাত সাড়ে নটা। দরজায় জুতো পরছে মেঘলা আর শুভ। বাবা এগিয়ে এলেন, মুখে সেই একই হাসি।",
+   "direction": "টানটান, ধীর। \"মুখে সেই একই হাসি।\" শিরশির, থেমে।",
+   "pause_after": 0.3,
+   "words": 16,
+   "file": "M04P1-11_NAR.wav",
+   "est_seconds": 7.6
+  },
+  {
+   "id": "P1-12",
+   "speaker": "BABA",
+   "tags": "[exactly the same, eager]",
+   "text": "উনিশশো নব্বই সাল। বাজারের মোড়ে চায়ের দোকান…",
+   "direction": "**নতুন জেনারেশন নয়: P1-03-এর টেকের প্রথম অংশ, \"চায়ের দোকান\" পর্যন্ত, তারপর কাট।** এডিটে কেটে দেওয়া, যেন মেঘলা থামিয়ে দেয়।",
+   "pause_after": 0.1,
+   "words": 7,
+   "file": "M04P1-12_BABA.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P1-13",
+   "speaker": "MEGHLA",
+   "tags": "[frozen, gentle]",
+   "text": "বাবা, এটা তো আজ তিনবার হলো। তোমার সত্যিই মনে নেই?",
+   "direction": "জমে যাওয়া, কোমল। \"আজ তিনবার হলো\" ধীরে। প্রশ্নটা ভয়ে, অভিযোগ নয়।",
+   "pause_after": 0.4,
+   "words": 10,
+   "file": "M04P1-13_MEGHLA.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P1-14",
+   "speaker": "BABA",
+   "tags": "[genuinely confused, then irritated]",
+   "text": "তিনবার? কী বলছিস? আজ তো প্রথম বললাম। তোরা আজকাল আমার সঙ্গে মজা করিস।",
+   "direction": "সত্যিকারের অবাক, তারপর বিরক্তি। \"আজ তো প্রথম বললাম।\" বিশ্বাসে। শেষ বাক্য অভিমানে।",
+   "pause_after": 0.4,
+   "words": 13,
+   "file": "M04P1-14_BABA.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P1-15",
+   "speaker": "NAR",
+   "tags": "[low]",
+   "text": "বাবা মজা করছিলেন না। সত্যিই মনে ছিল না। মা মেঘলাকে রান্নাঘরে টেনে নিলেন।",
+   "direction": "নিচু। \"সত্যিই মনে ছিল না।\" ভারী, থেমে।",
+   "pause_after": 0.3,
+   "words": 13,
+   "file": "M04P1-15_NAR.wav",
+   "est_seconds": 6.2
+  },
+  {
+   "id": "P1-16",
+   "speaker": "MA",
+   "tags": "[low, worried]",
+   "text": "এক মাস ধরে এমন হচ্ছে। কারেন্টের বিল দুবার দিয়েছে। প্রেশারের ওষুধ খেয়েছে কিনা, তিনবার জিজ্ঞেস করে।",
+   "direction": "নিচু, চিন্তিত। তিনটে উদাহরণ ক্লান্ত তালিকায়।",
+   "pause_after": 0.3,
+   "words": 16,
+   "file": "M04P1-16_MA.wav",
+   "est_seconds": 7.0
+  },
+  {
+   "id": "P1-16b",
+   "speaker": "MEGHLA",
+   "tags": "[hurt, whisper]",
+   "text": "এক মাস! আর তুমি আমাকে একবারও বলোনি, মা?",
+   "direction": "আহত ফিসফিস। \"এক মাস!\" চমকে।",
+   "pause_after": 0.3,
+   "words": 8,
+   "file": "M04P1-16b_MEGHLA.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P1-16c",
+   "speaker": "MA",
+   "tags": "[tired]",
+   "text": "ভেবেছিলাম বয়সের ভুল, সবারই হয়। আজ তিনবার শুনে আর চুপ থাকতে পারলাম না।",
+   "direction": "ক্লান্ত, অসহায়। শেষ বাক্য স্বীকারোক্তি।",
+   "pause_after": 0.3,
+   "words": 13,
+   "file": "M04P1-16c_MA.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P1-17",
+   "speaker": "AYON",
+   "tags": "[quietly, shaken]",
+   "text": "সেদিন বাজার থেকে ফিরে বলল, থলেটা কোথায় যেন ফেলে এলাম। থলে তখন বাবার হাতেই, দিদি।",
+   "direction": "শান্ত, নাড়া খাওয়া। \"থলে তখন বাবার হাতেই\" থেমে, কষ্টের হাসি ছাড়া।",
+   "pause_after": 0.3,
+   "words": 15,
+   "file": "M04P1-17_AYON.wav",
+   "est_seconds": 6.5
+  },
+  {
+   "id": "P1-18",
+   "speaker": "SHUVO",
+   "tags": "[careful, practical]",
+   "text": "মা, কাল একবার ডাক্তার দেখালে হয় না? ভয়ের কিছু না, শুধু নিশ্চিত হতে।",
+   "direction": "সাবধানী, বাস্তব। \"ভয়ের কিছু না\" আশ্বাসে।",
+   "pause_after": 0.2,
+   "words": 13,
+   "file": "M04P1-18_SHUVO.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P1-19",
+   "speaker": "NAR",
+   "tags": "[the turn]",
+   "text": "কথাটা শেষ হওয়ার আগেই দরজায় বাবা। হাতে মেঘলার ফেলে যাওয়া ছাতা। সব শুনে ফেলেছেন।",
+   "direction": "মোড়, দ্রুত। \"সব শুনে ফেলেছেন।\" থেমে।",
+   "pause_after": 0.3,
+   "words": 14,
+   "file": "M04P1-19_NAR.wav",
+   "est_seconds": 6.7
+  },
+  {
+   "id": "P1-20",
+   "speaker": "BABA",
+   "tags": "[quiet fury]",
+   "text": "ডাক্তার? আমি পাগল হইনি, শুভ। একটা গল্প দুবার বললে কেউ পাগল হয় না।",
+   "direction": "চাপা রাগ, চিৎকার নয়। \"আমি পাগল হইনি, শুভ।\" দৃঢ়, ভেতরে আহত। (ব্যবহারকারীর সিদ্ধান্তে লাইনটা থাকছে, decision-log #১০৩।)",
+   "pause_after": 0.4,
+   "words": 13,
+   "file": "M04P1-20_BABA.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P1-21",
+   "speaker": "NAR",
+   "tags": "[cliffhanger, slow]",
+   "text": "বাবা ছাতাটা রেখে বারান্দায় গিয়ে দাঁড়ালেন। বাবা কি সত্যিই ভুলে যাচ্ছেন? আর কে তাঁকে ডাক্তারের কাছে নেবে?",
+   "direction": "ক্লিফহ্যাঙ্গার, ধীর। বারান্দার ছবি নরম, দুটো প্রশ্ন ঝুলিয়ে।",
+   "pause_after": 0.0,
+   "words": 17,
+   "file": "M04P1-21_NAR.wav",
+   "est_seconds": 8.1
+  }
+ ]
+}

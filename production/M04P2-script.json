@@ -1,0 +1,260 @@
+{
+ "series": "M04",
+ "episode": 2,
+ "title": "পর্ব ২ — কিস্তিমাত · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "Dad Refused to See a Doctor. So My Brother Challenged Him to Chess. | পর্ব ২",
+ "end_card": "কী হলো? জানতে চোখ রাখুন, শেষ পর্ব",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-17); audio pending. P1-08 and P1-12 reuse the P1-03 take (no new generation).",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "BABA": "Habib (Mellow and Grounded)",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
+  "AYON": "✅ **চূড়ান্ত** (S04): **Huzaifa (Energetic Bangla Ads)** (`weckp3he1bDk1N4Oy6I0`)। নমুনায় খুব নিচু, মিক্সে loudnorm",
+  "MA": "Sharmin (Soft and Easygoing)",
+  "DIDA": "✅ **চূড়ান্ত** (S04): **Jahanara (Crafty and Wry)** (`DCOSBwCoQcrLth8OVv5v`)"
+ },
+ "lines": [
+  {
+   "id": "P2-01",
+   "speaker": "NAR",
+   "tags": "[hook, low]",
+   "text": "তিন দিন বাবা ডাক্তারের নামও শুনতে চাননি।",
+   "direction": "হুক, নিচু। \"ডাক্তারের নামও শুনতে চাননি\" জেদের ছবি। শান্ত নয়।",
+   "pause_after": 0.2,
+   "words": 7,
+   "file": "M04P2-01_NAR.wav",
+   "est_seconds": 3.3
+  },
+  {
+   "id": "P2-02",
+   "speaker": "MA",
+   "tags": "[on the phone, tired]",
+   "text": "তোর বাবা ফোন ধরেই বলে, ভালো আছি, তারপর আমাকে দিয়ে দেয়। আজ সকালে প্রেশারের ওষুধ দুবার খেয়ে ফেলেছিল। ভাগ্যিস দেখে ফেললাম। আমি একা আর পারছি না রে।",
+   "direction": "ফোনে, ক্লান্ত। \"দুবার খেয়ে ফেলেছিল\" ভয়ে। \"আমি একা আর পারছি না রে।\" ভাঙা, থেমে।",
+   "pause_after": 0.4,
+   "words": 27,
+   "file": "M04P2-02_MA.wav",
+   "est_seconds": 11.7
+  },
+  {
+   "id": "P2-03",
+   "speaker": "NAR",
+   "tags": "[setup]",
+   "text": "শুক্রবার সন্ধেয় মেঘলা এল, সঙ্গে শুভ। দিদাও এলেন লাঠি ঠুকে, দুই পা দূরের বাড়ি থেকে।",
+   "direction": "সেটআপ, হালকা। \"লাঠি ঠুকে\" মজায়।",
+   "pause_after": 0.3,
+   "words": 15,
+   "file": "M04P2-03_NAR.wav",
+   "est_seconds": 7.1
+  },
+  {
+   "id": "P2-03b",
+   "speaker": "DIDA",
+   "tags": "[mischievous, settling in]",
+   "text": "শুনলাম জামাই একই গল্প তিনবার বলে রেকর্ড করেছে? আমাকেও একবার শোনাও তো, বাবা।",
+   "direction": "দুষ্টু, আরাম করে বসে। \"রেকর্ড করেছে?\" ঠাট্টায়।",
+   "pause_after": 0.3,
+   "words": 13,
+   "file": "M04P2-03b_DIDA.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P2-03c",
+   "speaker": "BABA",
+   "tags": "[stiff, forced smile]",
+   "text": "আপনিও ওদের দলে, মা? আমি একদম ঠিক আছি।",
+   "direction": "শক্ত, জোর করা হাসি। \"একদম ঠিক আছি।\" বেশি জোরে।",
+   "pause_after": 0.3,
+   "words": 8,
+   "file": "M04P2-03c_BABA.wav",
+   "est_seconds": 3.5
+  },
+  {
+   "id": "P2-04",
+   "speaker": "MEGHLA",
+   "tags": "[pleading, gentle]",
+   "text": "বাবা, শুধু একটা রক্ত পরীক্ষা। কিছু না পেলে আর কোনোদিন বলব না, কথা দিচ্ছি।",
+   "direction": "অনুনয়, কোমল। \"কথা দিচ্ছি।\" আন্তরিক।",
+   "pause_after": 0.3,
+   "words": 14,
+   "file": "M04P2-04_MEGHLA.wav",
+   "est_seconds": 6.1
+  },
+  {
+   "id": "P2-05",
+   "speaker": "BABA",
+   "tags": "[stubborn, sharp]",
+   "text": "কিছু নেই আমার। বয়স হলে মানুষ একটু ভোলে। তোরা সবকিছুতে অসুখ খুঁজিস।",
+   "direction": "জেদি, ধারালো।",
+   "pause_after": 0.3,
+   "words": 12,
+   "file": "M04P2-05_BABA.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P2-06",
+   "speaker": "MEGHLA",
+   "tags": "[flaring]",
+   "text": "আর তুমি সবকিছুতে জেদ! মা একা সব সামলাচ্ছে, সেটা চোখে পড়ে না?",
+   "direction": "ফুঁসে ওঠা। \"আর তুমি সবকিছুতে জেদ!\" জোরে। শেষ প্রশ্ন আহত।",
+   "pause_after": 0.2,
+   "words": 12,
+   "file": "M04P2-06_MEGHLA.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P2-07",
+   "speaker": "NAR",
+   "tags": "[the turn, slow]",
+   "text": "বলেই মেঘলা থেমে গেল। বাবার মুখটা হঠাৎ অচেনা লাগল। ওখানে রাগ নেই। ভয়।",
+   "direction": "মোড়, ধীর। \"ওখানে রাগ নেই।\" থেমে। \"ভয়।\" একা, সবচেয়ে নিচু।",
+   "pause_after": 0.5,
+   "words": 13,
+   "file": "M04P2-07_NAR.wav",
+   "est_seconds": 6.2
+  },
+  {
+   "id": "P2-08",
+   "speaker": "DIDA",
+   "tags": "[quiet, aside to Meghla]",
+   "text": "ওকে বকিস না। ওর বাবার কথা মনে পড়ছে। শেষ দুবছর নিজের ছেলেকেও চিনতেন না। তোর বাবা নিজের হাতে খাইয়ে দিত।",
+   "direction": "নিচু, আড়ালে। \"শেষ দুবছর নিজের ছেলেকেও চিনতেন না।\" ভারী। শেষ বাক্য নরম।",
+   "pause_after": 0.4,
+   "words": 20,
+   "file": "M04P2-08_DIDA.wav",
+   "est_seconds": 8.7
+  },
+  {
+   "id": "P2-09",
+   "speaker": "MEGHLA",
+   "tags": "[stunned whisper]",
+   "text": "ঠাকুরদার কথা? আমি তো তখন খুব ছোট, কিছুই জানতাম না।",
+   "direction": "স্তম্ভিত ফিসফিস।",
+   "pause_after": 0.4,
+   "words": 10,
+   "file": "M04P2-09_MEGHLA.wav",
+   "est_seconds": 4.3
+  },
+  {
+   "id": "P2-10",
+   "speaker": "MA",
+   "tags": "[soft, to both her children]",
+   "text": "জানবি কী করে? শেষ কবে বাবার কোনো গল্প পুরোটা শুনেছিস? সবসময় বলিস, জানি বাবা, আগে শুনেছি।",
+   "direction": "নরম কিন্তু খোঁচা, দুই সন্তানকে। \"জানি বাবা, আগে শুনেছি।\" তাদের সুর নকল করে, কষ্টে।",
+   "pause_after": 0.4,
+   "words": 16,
+   "file": "M04P2-10_MA.wav",
+   "est_seconds": 7.0
+  },
+  {
+   "id": "P2-11",
+   "speaker": "AYON",
+   "tags": "[quiet, guilty]",
+   "text": "মা ঠিকই বলেছে, দিদি। রহিম চাচার গল্পের শেষটা আমি কোনোদিন শুনিনি। কেউই শোনেনি।",
+   "direction": "শান্ত, অপরাধবোধ। \"কেউই শোনেনি।\" নিচু।",
+   "pause_after": 0.4,
+   "words": 13,
+   "file": "M04P2-11_AYON.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P2-12",
+   "speaker": "AYON",
+   "tags": "[gathering courage, opening the chess box]",
+   "text": "বাবা, এক দান হবে? তুমি জিতলে কেউ আর ডাক্তারের কথা তুলবে না। আমি জিতলে কাল সকালে ডাক্তার।",
+   "direction": "সাহস জড়ো করে, বোর্ডের বাক্স খুলে। শর্তটা স্পষ্ট, একটু কাঁপা।",
+   "pause_after": 0.3,
+   "words": 17,
+   "file": "M04P2-12_AYON.wav",
+   "est_seconds": 7.4
+  },
+  {
+   "id": "P2-13",
+   "speaker": "BABA",
+   "tags": "[a spark, proud]",
+   "text": "আমাকে দাবায় চ্যালেঞ্জ? বোর্ড সাজা। দশ চালে শেষ করব।",
+   "direction": "ঝিলিক, গর্বে। \"দশ চালে শেষ করব।\" পুরোনো বাবার ঝলক।",
+   "pause_after": 0.3,
+   "words": 9,
+   "file": "M04P2-13_BABA.wav",
+   "est_seconds": 3.9
+  },
+  {
+   "id": "P2-14",
+   "speaker": "NAR",
+   "tags": "[tense, building]",
+   "text": "খেলা চলল চল্লিশ মিনিট। বাবা দুবার একই চাল দিতে গিয়ে থেমে গেলেন। অয়ন চোখ নামিয়ে রাখল। জিততে চাইছিল না, হারতেও না।",
+   "direction": "টানটান, জমে ওঠা। \"দুবার একই চাল দিতে গিয়ে থেমে গেলেন।\" ধীরে। শেষ বাক্য নরম।",
+   "pause_after": 0.4,
+   "words": 21,
+   "file": "M04P2-14_NAR.wav",
+   "est_seconds": 10.0
+  },
+  {
+   "id": "P2-15",
+   "speaker": "AYON",
+   "tags": "[barely audible]",
+   "text": "কিস্তিমাত, বাবা। আমি… আমি জিতে গেছি।",
+   "direction": "প্রায় শোনা যায় না। \"আমি… আমি জিতে গেছি।\" অপরাধীর মতো।",
+   "pause_after": 0.5,
+   "words": 6,
+   "file": "M04P2-15_AYON.wav",
+   "est_seconds": 2.6
+  },
+  {
+   "id": "P2-16",
+   "speaker": "NAR",
+   "tags": "[the small act, slow]",
+   "text": "সবাই ভেবেছিল বাবা বোর্ড উল্টে দেবেন। বাবা নিজের রাজাটা শুইয়ে দিলেন। তারপর ধীরে ধীরে গুটিগুলো আবার সাজাতে লাগলেন।",
+   "direction": "ছোট কাজ, ধীর। \"রাজাটা শুইয়ে দিলেন।\" থেমে। গুটি সাজানো ধীরে।",
+   "pause_after": 0.4,
+   "words": 18,
+   "file": "M04P2-16_NAR.wav",
+   "est_seconds": 8.6
+  },
+  {
+   "id": "P2-17",
+   "speaker": "BABA",
+   "tags": "[quiet, steady]",
+   "text": "কাল সকাল নটায়। অয়ন, তুই সঙ্গে যাবি। তুই জিতেছিস।",
+   "direction": "শান্ত, স্থির। \"তুই জিতেছিস।\" স্নেহে, মর্যাদায়।",
+   "pause_after": 0.4,
+   "words": 9,
+   "file": "M04P2-17_BABA.wav",
+   "est_seconds": 3.9
+  },
+  {
+   "id": "P2-18",
+   "speaker": "NAR",
+   "tags": "[time, low]",
+   "text": "পরদিন রক্ত পরীক্ষা, রিপোর্ট বৃহস্পতিবার। সে রাতে বাবা মেঘলাকে ফোন করলেন, এই প্রথম নিজে থেকে।",
+   "direction": "সময়, নিচু। \"এই প্রথম নিজে থেকে।\" ভারী।",
+   "pause_after": 0.3,
+   "words": 15,
+   "file": "M04P2-18_NAR.wav",
+   "est_seconds": 7.1
+  },
+  {
+   "id": "P2-19",
+   "speaker": "BABA",
+   "tags": "[on the phone, very quiet]",
+   "text": "মেঘলা, যদি কোনোদিন তোদের চিনতে না পারি… রাগ করিস না, মা।",
+   "direction": "ফোনে, খুব শান্ত। \"রাগ করিস না, মা।\" প্রায় ফিসফিস, সবচেয়ে কষ্টের লাইন।",
+   "pause_after": 0.5,
+   "words": 11,
+   "file": "M04P2-19_BABA.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P2-20",
+   "speaker": "NAR",
+   "tags": "[cliffhanger]",
+   "text": "বৃহস্পতিবার রিপোর্টে কী আসবে? আর রহিম চাচার গল্পের শেষে বাবা আসলে কী বলতে চাইতেন?",
+   "direction": "ক্লিফহ্যাঙ্গার। দুটো প্রশ্ন, দ্বিতীয়টা নরম, রহস্যে।",
+   "pause_after": 0.0,
+   "words": 14,
+   "file": "M04P2-20_NAR.wav",
+   "est_seconds": 6.7
+  }
+ ]
+}

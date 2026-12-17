@@ -1,0 +1,250 @@
+{
+ "series": "M04",
+ "episode": 3,
+ "title": "শেষ পর্ব — গল্পের শেষটা · ভয়েসওভার স্ক্রিপ্ট",
+ "youtube_title": "For Years, Nobody Let Dad Finish His Story. This Time, We Did. | শেষ পর্ব",
+ "end_card": "সমাপ্ত · শেষ কবে বাবার একটা গল্প পুরোটা শুনেছেন?",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-17); audio pending. P1-08 and P1-12 reuse the P1-03 take (no new generation).",
+ "voices": {
+  "NAR": "Antorjoyi (Literary Bangla Narrator)",
+  "BABA": "Habib (Mellow and Grounded)",
+  "DOCTOR": "✅ **চূড়ান্ত** (S07): **Farzana (Gentle and Expressive)** (`4udwfiaoVe3bALBpYCxX`)। মা (Sharmin) থেকে কানে আলাদা হতে হবে, একই দৃশ্যে",
+  "MEGHLA": "Swati S (Young Sweet Bengali female)",
+  "AYON": "✅ **চূড়ান্ত** (S04): **Huzaifa (Energetic Bangla Ads)** (`weckp3he1bDk1N4Oy6I0`)। নমুনায় খুব নিচু, মিক্সে loudnorm",
+  "DIDA": "✅ **চূড়ান্ত** (S04): **Jahanara (Crafty and Wry)** (`DCOSBwCoQcrLth8OVv5v`)",
+  "MA": "Sharmin (Soft and Easygoing)"
+ },
+ "lines": [
+  {
+   "id": "P3-01",
+   "speaker": "NAR",
+   "tags": "[hook, tense]",
+   "text": "বৃহস্পতিবার সকাল দশটা। রিপোর্টের খাম ডাক্তারের টেবিলে।",
+   "direction": "হুক, টানটান। \"রিপোর্টের খাম ডাক্তারের টেবিলে।\" থেমে, শান্ত নয়।",
+   "pause_after": 0.2,
+   "words": 7,
+   "file": "M04P3-01_NAR.wav",
+   "est_seconds": 3.3
+  },
+  {
+   "id": "P3-02",
+   "speaker": "NAR",
+   "tags": "[quiet]",
+   "text": "চেম্বারে বাবা, মা, মেঘলা আর অয়ন। বাবার হাত হাঁটুর ওপর শক্ত মুঠো।",
+   "direction": "নিচু। \"শক্ত মুঠো\" ভারী।",
+   "pause_after": 0.3,
+   "words": 12,
+   "file": "M04P3-02_NAR.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P3-03",
+   "speaker": "DOCTOR",
+   "tags": "[warm, professional]",
+   "text": "ভয়ের মতো কিছু পাইনি। আপনার শরীরে ভিটামিন বি-টুয়েলভ অনেক কম। এর ঘাটতিতে ভুলে যাওয়া, একই কথা বারবার বলা, এসব হয়।",
+   "direction": "উষ্ণ, পেশাদার। \"ভয়ের মতো কিছু পাইনি।\" প্রথমেই স্পষ্ট, তারপর ব্যাখ্যা শান্তভাবে।",
+   "pause_after": 0.3,
+   "words": 20,
+   "file": "M04P3-03_DOCTOR.wav",
+   "est_seconds": 8.7
+  },
+  {
+   "id": "P3-04",
+   "speaker": "DOCTOR",
+   "tags": "[reassuring]",
+   "text": "ইনজেকশন আর ওষুধে কয়েক মাসের মধ্যে অনেকটাই ঠিক হয়ে যাওয়ার কথা। শুধু নিয়ম করে খাবেন, আর মাঝে মাঝে দেখিয়ে যাবেন।",
+   "direction": "আশ্বাস। \"অনেকটাই ঠিক হয়ে যাওয়ার কথা\" সাবধানী আশায়, নিশ্চয়তা নয়।",
+   "pause_after": 0.4,
+   "words": 20,
+   "file": "M04P3-04_DOCTOR.wav",
+   "est_seconds": 8.7
+  },
+  {
+   "id": "P3-05",
+   "speaker": "NAR",
+   "tags": "[release]",
+   "text": "মায়ের হাত থেকে ব্যাগটা পড়ে গেল। অয়ন জানলার দিকে মুখ ফেরাল। আর বাবা খুব আস্তে একবার হাসলেন।",
+   "direction": "মুক্তি, ধীর। তিনটে প্রতিক্রিয়া আলাদা, শেষে \"খুব আস্তে একবার হাসলেন\" নরম।",
+   "pause_after": 0.4,
+   "words": 17,
+   "file": "M04P3-05_NAR.wav",
+   "est_seconds": 8.1
+  },
+  {
+   "id": "P3-06",
+   "speaker": "BABA",
+   "tags": "[admitting, slow]",
+   "text": "আমার বাবাও এভাবেই শুরু করেছিলেন। একই গল্প, বারবার। সেজন্যই ডাক্তার শুনলে রাগ উঠত। রাগ না রে, ভয়।",
+   "direction": "স্বীকারোক্তি, ধীর। \"রাগ না রে, ভয়।\" শেষে নরম, থেমে।",
+   "pause_after": 0.5,
+   "words": 17,
+   "file": "M04P3-06_BABA.wav",
+   "est_seconds": 7.4
+  },
+  {
+   "id": "P3-07",
+   "speaker": "MEGHLA",
+   "tags": "[teary, firm]",
+   "text": "ভয়টা আমাদের বলতে পারতে, বাবা। আর আমরা? তোমার একটা গল্পও কোনোদিন শেষ পর্যন্ত শুনিনি।",
+   "direction": "চোখে জল, দৃঢ়। দ্বিতীয় অংশ নিজের দোষ মানা।",
+   "pause_after": 0.4,
+   "words": 14,
+   "file": "M04P3-07_MEGHLA.wav",
+   "est_seconds": 6.1
+  },
+  {
+   "id": "P3-08",
+   "speaker": "NAR",
+   "tags": "[shift, warm]",
+   "text": "বাড়ি ফিরে চায়ের টেবিলে মেঘলা বাবার মুখোমুখি বসল। পাশে অয়ন, ফোন হাতে, রেকর্ড চালু।",
+   "direction": "উষ্ণ। \"রেকর্ড চালু।\" হাসিতে।",
+   "pause_after": 0.3,
+   "words": 14,
+   "file": "M04P3-08_NAR.wav",
+   "est_seconds": 6.7
+  },
+  {
+   "id": "P3-09",
+   "speaker": "MEGHLA",
+   "tags": "[gentle]",
+   "text": "বাবা, রহিম চাচার গল্পটা বলো। এবার কেউ থামাবে না। একদম শেষ পর্যন্ত।",
+   "direction": "কোমল। \"একদম শেষ পর্যন্ত।\" প্রতিজ্ঞায়।",
+   "pause_after": 0.3,
+   "words": 12,
+   "file": "M04P3-09_MEGHLA.wav",
+   "est_seconds": 5.2
+  },
+  {
+   "id": "P3-10",
+   "speaker": "BABA",
+   "tags": "[storyteller, slowly warming]",
+   "text": "উনিশশো নব্বই সাল। রহিম চাচা আমাকে এগারো চালে হারালেন। আমার তখন বাইশ বছর, রাগে বোর্ডটাই উল্টে দিলাম।",
+   "direction": "গল্প বলা, ধীরে জমে ওঠা। \"রাগে বোর্ডটাই উল্টে দিলাম।\" হাসি আর লজ্জা।",
+   "pause_after": 0.3,
+   "words": 17,
+   "file": "M04P3-10_BABA.wav",
+   "est_seconds": 7.4
+  },
+  {
+   "id": "P3-11",
+   "speaker": "BABA",
+   "tags": "[the ending, quiet]",
+   "text": "রহিম চাচা গুটিগুলো কুড়িয়ে আবার সাজালেন। বললেন, বাবু, হারলে বোর্ড উল্টাতে নেই। আবার সাজাতে হয়। খেলা তো শেষ হয়নি।",
+   "direction": "শেষটা, নিচু। রহিম চাচার কথা নরম করে। \"খেলা তো শেষ হয়নি।\" থেমে।",
+   "pause_after": 0.5,
+   "words": 19,
+   "file": "M04P3-11_BABA.wav",
+   "est_seconds": 8.3
+  },
+  {
+   "id": "P3-12",
+   "speaker": "AYON",
+   "tags": "[realizing, soft]",
+   "text": "বাবা, সেদিন আমার কাছে হেরে তুমি ঠিক তাই করলে। বোর্ড উল্টাওনি। আবার সাজালে।",
+   "direction": "উপলব্ধি, নরম। \"আবার সাজালে।\" আস্তে।",
+   "pause_after": 0.5,
+   "words": 13,
+   "file": "M04P3-12_AYON.wav",
+   "est_seconds": 5.7
+  },
+  {
+   "id": "P3-13",
+   "speaker": "NAR",
+   "tags": "[emotion, slow]",
+   "text": "বাবা কিছু বললেন না। চশমা খুলে মুছলেন। মা আঁচলে চোখ মুছলেন, যেন চোখে কিছু পড়েছে।",
+   "direction": "আবেগ, ধীর। \"যেন চোখে কিছু পড়েছে।\" হালকা হাসি।",
+   "pause_after": 0.3,
+   "words": 15,
+   "file": "M04P3-13_NAR.wav",
+   "est_seconds": 7.1
+  },
+  {
+   "id": "P3-14",
+   "speaker": "DIDA",
+   "tags": "[mischievous, breaking the mood]",
+   "text": "এত বছর পরে গল্পের শেষটা শুনলাম। জামাই তো ভালোই গল্প বলে! এতদিন শেষ করতে দিসনি কেন তোরা?",
+   "direction": "দুষ্টু, মুড ভাঙা। \"জামাই তো ভালোই গল্প বলে!\" জোরে, হাসিতে।",
+   "pause_after": 0.4,
+   "words": 17,
+   "file": "M04P3-14_DIDA.wav",
+   "est_seconds": 7.4
+  },
+  {
+   "id": "P3-15",
+   "speaker": "NAR",
+   "tags": "[time jump]",
+   "text": "তিন মাস পরে। ইনজেকশন চলছে, ওষুধের বাক্সে দিনের নাম লেখা। বিল আর একবারও দুবার দেওয়া হয়নি।",
+   "direction": "সময়ের লাফ, হালকা। \"বিল আর একবারও দুবার দেওয়া হয়নি।\" মজায়।",
+   "pause_after": 0.3,
+   "words": 16,
+   "file": "M04P3-15_NAR.wav",
+   "est_seconds": 7.6
+  },
+  {
+   "id": "P3-16",
+   "speaker": "NAR",
+   "tags": "[the new ritual, warm]",
+   "text": "আর বাড়িতে একটা নতুন নিয়ম। প্রতি শনিবার সন্ধেয় বাবার একটা গল্প, শুরু থেকে শেষ। অয়ন রেকর্ড করে রাখে, ফোনের ফোল্ডারের নাম, বাবার গল্প।",
+   "direction": "নতুন নিয়ম, উষ্ণ। \"বাবার গল্প।\" নরম, থেমে।",
+   "pause_after": 0.3,
+   "words": 23,
+   "file": "M04P3-16_NAR.wav",
+   "est_seconds": 11.0
+  },
+  {
+   "id": "P3-17",
+   "speaker": "AYON",
+   "tags": "[cheeky]",
+   "text": "আজকেরটা কী, বাবা? খবরদার, রহিম চাচা না। ওটা এখন সবার মুখস্থ।",
+   "direction": "দুষ্টু। \"খবরদার, রহিম চাচা না।\" ঠাট্টায়।",
+   "pause_after": 0.3,
+   "words": 11,
+   "file": "M04P3-17_AYON.wav",
+   "est_seconds": 4.8
+  },
+  {
+   "id": "P3-18",
+   "speaker": "BABA",
+   "tags": "[mock challenge]",
+   "text": "মুখস্থ? বল তো দেখি, শেষ লাইনটা কী?",
+   "direction": "মজার চ্যালেঞ্জ।",
+   "pause_after": 0.3,
+   "words": 7,
+   "file": "M04P3-18_BABA.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P3-19",
+   "speaker": "MA",
+   "tags": "[in chorus with everyone, laughing]",
+   "text": "হারলে বোর্ড উল্টাতে নেই, আবার সাজাতে হয়!",
+   "direction": "সবাই একসঙ্গে, হাসতে হাসতে। মায়ের কণ্ঠে পুরো লাইন (নিচে এডিটের নোট)।",
+   "pause_after": 0.3,
+   "words": 7,
+   "file": "M04P3-19_MA.wav",
+   "est_seconds": 3.0
+  },
+  {
+   "id": "P3-20",
+   "speaker": "BABA",
+   "tags": "[mock offended, delighted]",
+   "text": "আরে! আমি তো এখনো শুরুই করিনি!",
+   "direction": "মজার অভিমান, খুশিতে। \"এখনো শুরুই করিনি!\" হাসিতে।",
+   "pause_after": 0.4,
+   "words": 6,
+   "file": "M04P3-20_BABA.wav",
+   "est_seconds": 2.6
+  },
+  {
+   "id": "P3-21",
+   "speaker": "NAR",
+   "tags": "[closing, soft]",
+   "text": "সেদিন বাবা অন্য একটা গল্প বললেন। একবারই। আর সবাই শুনল, শেষ পর্যন্ত।",
+   "direction": "শেষ ছবি, নরম। \"একবারই।\" থেমে। \"শেষ পর্যন্ত।\" নামিয়ে থামা। পরে ২ সে. নীরবতা, তারপর \"সমাপ্ত\"।",
+   "pause_after": 0.0,
+   "words": 12,
+   "file": "M04P3-21_NAR.wav",
+   "est_seconds": 5.7
+  }
+ ]
+}
