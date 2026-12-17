@@ -4,7 +4,7 @@
  "title": "পর্ব ২ — তিনের পাতা · ভয়েসওভার স্ক্রিপ্ট",
  "youtube_title": "He Opened the Newspaper and Saw His Own Face | পর্ব ২",
  "end_card": "কী হলো? জানতে চোখ রাখুন, শেষ পর্ব",
- "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, awaiting approval (2026-12-17); audio pending.",
+ "note": "One line = one ElevenLabs generation (eleven_v4, generations_count 1, no retries; estimate_only first). Text and tags verbatim from the approved story file. est_seconds is an estimate (NAR 2.1 w/s, others 2.3); replace with measured seconds after audio. STATUS: v1, APPROVED (2026-12-17); audio pending.",
  "voices": {
   "NAR": "Antorjoyi (Literary Bangla Narrator)",
   "MA": "Sharmin (Soft and Easygoing)",
