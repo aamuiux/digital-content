@@ -1,0 +1,2615 @@
+{
+ "P3-01": {
+  "file": "S01P3-01_NAR.wav",
+  "duration": 5.28,
+  "generation_id": "FAiA9LgZOGiM6pyMfSdO",
+  "words": [
+   {
+    "text": "নিজের",
+    "type": "word",
+    "start": 0,
+    "end": 0.48
+   },
+   {
+    "text": "বাপের",
+    "type": "word",
+    "start": 0.52,
+    "end": 0.88
+   },
+   {
+    "text": "বাড়িতে",
+    "type": "word",
+    "start": 0.92,
+    "end": 1.36
+   },
+   {
+    "text": "মেঘলা",
+    "type": "word",
+    "start": 1.44,
+    "end": 1.84
+   },
+   {
+    "text": "ঢুকল",
+    "type": "word",
+    "start": 1.867,
+    "end": 2.32
+   },
+   {
+    "text": "চোরের",
+    "type": "word",
+    "start": 2.4,
+    "end": 2.72
+   },
+   {
+    "text": "মতো।",
+    "type": "word",
+    "start": 2.76,
+    "end": 3.6
+   },
+   {
+    "text": "সকালে",
+    "type": "word",
+    "start": 3.68,
+    "end": 4.08
+   },
+   {
+    "text": "শুভকে",
+    "type": "word",
+    "start": 4.12,
+    "end": 4.56
+   },
+   {
+    "text": "বলেছিল,",
+    "type": "word",
+    "start": 4.6,
+    "end": 5.28
+   }
+  ]
+ },
+ "P3-02": {
+  "file": "S01P3-02_MEGHLA.wav",
+  "duration": 3.12,
+  "generation_id": "SKBJpeu8dszUe9YNolJh",
+  "words": [
+   {
+    "text": "[trying",
+    "type": "word",
+    "start": 0,
+    "end": 0.022
+   },
+   {
+    "text": "to",
+    "type": "word",
+    "start": 0.029,
+    "end": 0.036
+   },
+   {
+    "text": "sound",
+    "type": "word",
+    "start": 0.044,
+    "end": 0.051
+   },
+   {
+    "text": "normal]",
+    "type": "word",
+    "start": 0.058,
+    "end": 0.073
+   },
+   {
+    "text": "আজ",
+    "type": "word",
+    "start": 0.08,
+    "end": 0.48
+   },
+   {
+    "text": "রুম্পার",
+    "type": "word",
+    "start": 0.56,
+    "end": 0.96
+   },
+   {
+    "text": "বাড়ি",
+    "type": "word",
+    "start": 1,
+    "end": 1.2
+   },
+   {
+    "text": "যাব।",
+    "type": "word",
+    "start": 1.24,
+    "end": 1.76
+   },
+   {
+    "text": "ফিরতে",
+    "type": "word",
+    "start": 2,
+    "end": 2.32
+   },
+   {
+    "text": "দেরি",
+    "type": "word",
+    "start": 2.36,
+    "end": 2.56
+   },
+   {
+    "text": "হবে।",
+    "type": "word",
+    "start": 2.64,
+    "end": 3.2
+   }
+  ]
+ },
+ "P3-03": {
+  "file": "S01P3-03_SHUVO.wav",
+  "duration": 3.28,
+  "generation_id": "yPlGTyBY2pK8LhnK2ZPA",
+  "words": [
+   {
+    "text": "[gentle,",
+    "type": "word",
+    "start": 0,
+    "end": 0.133
+   },
+   {
+    "text": "a",
+    "type": "word",
+    "start": 0.16,
+    "end": 0.24
+   },
+   {
+    "text": "little",
+    "type": "word",
+    "start": 0.4,
+    "end": 0.72
+   },
+   {
+    "text": "too",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.147
+   },
+   {
+    "text": "relieved]",
+    "type": "word",
+    "start": 1.173,
+    "end": 1.253
+   },
+   {
+    "text": "যাও।",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.88
+   },
+   {
+    "text": "সাবধানে",
+    "type": "word",
+    "start": 2.16,
+    "end": 2.64
+   },
+   {
+    "text": "যেও।",
+    "type": "word",
+    "start": 2.68,
+    "end": 3.28
+   }
+  ]
+ },
+ "P3-04": {
+  "file": "S01P3-04_NAR.wav",
+  "duration": 9.04,
+  "generation_id": "Yown52SAqcA8gdHpQSTJ",
+  "words": [
+   {
+    "text": "[wry,",
+    "type": "word",
+    "start": 0,
+    "end": 0.14
+   },
+   {
+    "text": "then",
+    "type": "word",
+    "start": 0.17,
+    "end": 0.2
+   },
+   {
+    "text": "quiet]",
+    "type": "word",
+    "start": 0.23,
+    "end": 0.29
+   },
+   {
+    "text": "বিয়ের",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.64
+   },
+   {
+    "text": "পর",
+    "type": "word",
+    "start": 0.72,
+    "end": 1.2
+   },
+   {
+    "text": "মেঘলার",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.76
+   },
+   {
+    "text": "প্রথম",
+    "type": "word",
+    "start": 1.787,
+    "end": 2.16
+   },
+   {
+    "text": "মিথ্যে।",
+    "type": "word",
+    "start": 2.24,
+    "end": 3.28
+   },
+   {
+    "text": "আর",
+    "type": "word",
+    "start": 3.32,
+    "end": 3.44
+   },
+   {
+    "text": "শুভ",
+    "type": "word",
+    "start": 3.52,
+    "end": 3.76
+   },
+   {
+    "text": "জিজ্ঞেসও",
+    "type": "word",
+    "start": 3.84,
+    "end": 4.32
+   },
+   {
+    "text": "করল",
+    "type": "word",
+    "start": 4.4,
+    "end": 4.64
+   },
+   {
+    "text": "না,",
+    "type": "word",
+    "start": 4.72,
+    "end": 5.12
+   },
+   {
+    "text": "কখন",
+    "type": "word",
+    "start": 5.2,
+    "end": 5.52
+   },
+   {
+    "text": "ফিরবে।",
+    "type": "word",
+    "start": 5.547,
+    "end": 6.4
+   },
+   {
+    "text": "যে",
+    "type": "word",
+    "start": 6.48,
+    "end": 6.56
+   },
+   {
+    "text": "নিজে",
+    "type": "word",
+    "start": 6.64,
+    "end": 6.96
+   },
+   {
+    "text": "লুকোয়,",
+    "type": "word",
+    "start": 7.04,
+    "end": 7.76
+   },
+   {
+    "text": "সে",
+    "type": "word",
+    "start": 7.84,
+    "end": 8
+   },
+   {
+    "text": "হিসেব",
+    "type": "word",
+    "start": 8.04,
+    "end": 8.4
+   },
+   {
+    "text": "চায়",
+    "type": "word",
+    "start": 8.48,
+    "end": 8.64
+   },
+   {
+    "text": "না।",
+    "type": "word",
+    "start": 8.72,
+    "end": 9.12
+   }
+  ]
+ },
+ "P3-05": {
+  "file": "S01P3-05_NAR.wav",
+  "duration": 7.28,
+  "generation_id": "O3gpaxcNYRN79hZ6T7AU",
+  "words": [
+   {
+    "text": "সন্ধে",
+    "type": "word",
+    "start": 0,
+    "end": 0.4
+   },
+   {
+    "text": "সাতটায়",
+    "type": "word",
+    "start": 0.48,
+    "end": 1.12
+   },
+   {
+    "text": "গলির",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.6
+   },
+   {
+    "text": "মোড়ে",
+    "type": "word",
+    "start": 1.68,
+    "end": 1.92
+   },
+   {
+    "text": "সেই",
+    "type": "word",
+    "start": 2,
+    "end": 2.16
+   },
+   {
+    "text": "মুদির",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.56
+   },
+   {
+    "text": "দোকান।",
+    "type": "word",
+    "start": 2.6,
+    "end": 3.44
+   },
+   {
+    "text": "প্রতি",
+    "type": "word",
+    "start": 3.467,
+    "end": 3.72
+   },
+   {
+    "text": "বৃহস্পতিবার",
+    "type": "word",
+    "start": 3.76,
+    "end": 4.64
+   },
+   {
+    "text": "এখান",
+    "type": "word",
+    "start": 4.72,
+    "end": 5.04
+   },
+   {
+    "text": "থেকেই",
+    "type": "word",
+    "start": 5.08,
+    "end": 5.44
+   },
+   {
+    "text": "বাবা",
+    "type": "word",
+    "start": 5.52,
+    "end": 5.76
+   },
+   {
+    "text": "দুটো",
+    "type": "word",
+    "start": 5.92,
+    "end": 6.16
+   },
+   {
+    "text": "লজেন্স",
+    "type": "word",
+    "start": 6.24,
+    "end": 6.64
+   },
+   {
+    "text": "আনতেন।",
+    "type": "word",
+    "start": 6.68,
+    "end": 7.36
+   }
+  ]
+ },
+ "P3-05b": {
+  "file": "S01P3-05b_MEGHLA.wav",
+  "duration": 3.6,
+  "generation_id": "ifuCHfyIYjeE40lKclQt",
+  "words": [
+   {
+    "text": "[whisper",
+    "type": "word",
+    "start": 0,
+    "end": 0.096
+   },
+   {
+    "text": "to",
+    "type": "word",
+    "start": 0.104,
+    "end": 0.112
+   },
+   {
+    "text": "herself,",
+    "type": "word",
+    "start": 0.12,
+    "end": 0.152
+   },
+   {
+    "text": "a",
+    "type": "word",
+    "start": 0.16,
+    "end": 0.168
+   },
+   {
+    "text": "small",
+    "type": "word",
+    "start": 0.176,
+    "end": 0.184
+   },
+   {
+    "text": "sad",
+    "type": "word",
+    "start": 0.192,
+    "end": 0.2
+   },
+   {
+    "text": "smile]",
+    "type": "word",
+    "start": 0.208,
+    "end": 0.232
+   },
+   {
+    "text": "একটা",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.56
+   },
+   {
+    "text": "খেলার",
+    "type": "word",
+    "start": 0.64,
+    "end": 1.04
+   },
+   {
+    "text": "আগে,",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.72
+   },
+   {
+    "text": "একটা",
+    "type": "word",
+    "start": 2,
+    "end": 2.4
+   },
+   {
+    "text": "হারার",
+    "type": "word",
+    "start": 2.44,
+    "end": 2.8
+   },
+   {
+    "text": "পরে।",
+    "type": "word",
+    "start": 2.88,
+    "end": 3.6
+   }
+  ]
+ },
+ "P3-06": {
+  "file": "S01P3-06_NAR.wav",
+  "duration": 12.08,
+  "generation_id": "99syzWqTdyzoc4LaG37D",
+  "words": [
+   {
+    "text": "[tense",
+    "type": "word",
+    "start": 0,
+    "end": 0.098
+   },
+   {
+    "text": "again,",
+    "type": "word",
+    "start": 0.116,
+    "end": 0.151
+   },
+   {
+    "text": "hushed]",
+    "type": "word",
+    "start": 0.169,
+    "end": 0.222
+   },
+   {
+    "text": "দরজায়",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.72
+   },
+   {
+    "text": "শুভর",
+    "type": "word",
+    "start": 0.76,
+    "end": 1.2
+   },
+   {
+    "text": "জুতো।",
+    "type": "word",
+    "start": 1.24,
+    "end": 2.16
+   },
+   {
+    "text": "বাবার",
+    "type": "word",
+    "start": 2.32,
+    "end": 2.56
+   },
+   {
+    "text": "ঘরে",
+    "type": "word",
+    "start": 2.64,
+    "end": 2.88
+   },
+   {
+    "text": "আলো",
+    "type": "word",
+    "start": 2.92,
+    "end": 3.12
+   },
+   {
+    "text": "জ্বলছে।",
+    "type": "word",
+    "start": 3.147,
+    "end": 4
+   },
+   {
+    "text": "বৃহস্পতিবার",
+    "type": "word",
+    "start": 4.08,
+    "end": 4.76
+   },
+   {
+    "text": "রাত",
+    "type": "word",
+    "start": 4.8,
+    "end": 5.04
+   },
+   {
+    "text": "হলেই",
+    "type": "word",
+    "start": 5.08,
+    "end": 5.36
+   },
+   {
+    "text": "জ্বলে,",
+    "type": "word",
+    "start": 5.387,
+    "end": 5.92
+   },
+   {
+    "text": "পাড়ার",
+    "type": "word",
+    "start": 5.947,
+    "end": 6.16
+   },
+   {
+    "text": "সবাই",
+    "type": "word",
+    "start": 6.24,
+    "end": 6.56
+   },
+   {
+    "text": "জানে।",
+    "type": "word",
+    "start": 6.6,
+    "end": 7.6
+   },
+   {
+    "text": "আজও",
+    "type": "word",
+    "start": 7.68,
+    "end": 8.16
+   },
+   {
+    "text": "ব্যাগে",
+    "type": "word",
+    "start": 8.24,
+    "end": 8.48
+   },
+   {
+    "text": "রাখা",
+    "type": "word",
+    "start": 8.52,
+    "end": 8.8
+   },
+   {
+    "text": "পুরোনো",
+    "type": "word",
+    "start": 8.88,
+    "end": 9.2
+   },
+   {
+    "text": "চাবিটা",
+    "type": "word",
+    "start": 9.28,
+    "end": 9.68
+   },
+   {
+    "text": "ঘুরিয়ে",
+    "type": "word",
+    "start": 9.707,
+    "end": 10.32
+   },
+   {
+    "text": "মেঘলা",
+    "type": "word",
+    "start": 10.4,
+    "end": 10.8
+   },
+   {
+    "text": "চুপচাপ",
+    "type": "word",
+    "start": 10.88,
+    "end": 11.36
+   },
+   {
+    "text": "ঢুকল।",
+    "type": "word",
+    "start": 11.44,
+    "end": 12.16
+   }
+  ]
+ },
+ "P3-07": {
+  "file": "S01P3-07_BABA.wav",
+  "duration": 6,
+  "generation_id": "1ytmAGZT7PgXXPMbmIUq",
+  "words": [
+   {
+    "text": "আবার!",
+    "type": "word",
+    "start": 0,
+    "end": 0.92
+   },
+   {
+    "text": "ঘোড়া",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.44
+   },
+   {
+    "text": "সোজা",
+    "type": "word",
+    "start": 1.6,
+    "end": 1.92
+   },
+   {
+    "text": "চলে",
+    "type": "word",
+    "start": 2,
+    "end": 2.2
+   },
+   {
+    "text": "না",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.32
+   },
+   {
+    "text": "শুভ।",
+    "type": "word",
+    "start": 2.4,
+    "end": 2.96
+   },
+   {
+    "text": "দুই",
+    "type": "word",
+    "start": 3.2,
+    "end": 3.36
+   },
+   {
+    "text": "ঘর",
+    "type": "word",
+    "start": 3.44,
+    "end": 3.68
+   },
+   {
+    "text": "সোজা,",
+    "type": "word",
+    "start": 3.72,
+    "end": 4.32
+   },
+   {
+    "text": "তারপর",
+    "type": "word",
+    "start": 4.4,
+    "end": 4.88
+   },
+   {
+    "text": "এক",
+    "type": "word",
+    "start": 4.92,
+    "end": 5.12
+   },
+   {
+    "text": "ঘর",
+    "type": "word",
+    "start": 5.173,
+    "end": 5.36
+   },
+   {
+    "text": "বেঁকে।",
+    "type": "word",
+    "start": 5.4,
+    "end": 6.08
+   }
+  ]
+ },
+ "P3-08": {
+  "file": "S01P3-08_NAR.wav",
+  "duration": 12,
+  "generation_id": "UZkpwIPQ5MyWZ6qQfBmN",
+  "words": [
+   {
+    "text": "[holding",
+    "type": "word",
+    "start": 0,
+    "end": 0.03
+   },
+   {
+    "text": "breath,",
+    "type": "word",
+    "start": 0.04,
+    "end": 0.07
+   },
+   {
+    "text": "then",
+    "type": "word",
+    "start": 0.08,
+    "end": 0.32
+   },
+   {
+    "text": "relief]",
+    "type": "word",
+    "start": 0.48,
+    "end": 1.04
+   },
+   {
+    "text": "দরজার",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.52
+   },
+   {
+    "text": "ফাঁক",
+    "type": "word",
+    "start": 1.56,
+    "end": 1.76
+   },
+   {
+    "text": "দিয়ে",
+    "type": "word",
+    "start": 1.84,
+    "end": 2
+   },
+   {
+    "text": "দেখা",
+    "type": "word",
+    "start": 2.027,
+    "end": 2.24
+   },
+   {
+    "text": "যাচ্ছে,",
+    "type": "word",
+    "start": 2.32,
+    "end": 3.04
+   },
+   {
+    "text": "শুভ",
+    "type": "word",
+    "start": 3.2,
+    "end": 3.52
+   },
+   {
+    "text": "বসেছে",
+    "type": "word",
+    "start": 3.6,
+    "end": 4
+   },
+   {
+    "text": "কালোর",
+    "type": "word",
+    "start": 4.04,
+    "end": 4.32
+   },
+   {
+    "text": "দিকে,",
+    "type": "word",
+    "start": 4.4,
+    "end": 4.96
+   },
+   {
+    "text": "মেঘলার",
+    "type": "word",
+    "start": 5.04,
+    "end": 5.52
+   },
+   {
+    "text": "পুরোনো",
+    "type": "word",
+    "start": 5.54,
+    "end": 5.92
+   },
+   {
+    "text": "চেয়ারে।",
+    "type": "word",
+    "start": 5.96,
+    "end": 6.8
+   },
+   {
+    "text": "আর",
+    "type": "word",
+    "start": 6.88,
+    "end": 7.04
+   },
+   {
+    "text": "বাবা",
+    "type": "word",
+    "start": 7.12,
+    "end": 7.44
+   },
+   {
+    "text": "হাসছেন।",
+    "type": "word",
+    "start": 7.48,
+    "end": 8.4
+   },
+   {
+    "text": "ফোনে",
+    "type": "word",
+    "start": 8.48,
+    "end": 8.72
+   },
+   {
+    "text": "শোনা",
+    "type": "word",
+    "start": 8.8,
+    "end": 9.04
+   },
+   {
+    "text": "সেই",
+    "type": "word",
+    "start": 9.12,
+    "end": 9.36
+   },
+   {
+    "text": "হাসি।",
+    "type": "word",
+    "start": 9.44,
+    "end": 10.16
+   },
+   {
+    "text": "অসুস্থ",
+    "type": "word",
+    "start": 10.24,
+    "end": 10.72
+   },
+   {
+    "text": "মানুষের",
+    "type": "word",
+    "start": 10.76,
+    "end": 11.12
+   },
+   {
+    "text": "হাসি",
+    "type": "word",
+    "start": 11.16,
+    "end": 11.44
+   },
+   {
+    "text": "নয়।",
+    "type": "word",
+    "start": 11.52,
+    "end": 12.08
+   }
+  ]
+ },
+ "P3-09": {
+  "file": "S01P3-09_SHUVO.wav",
+  "duration": 3.92,
+  "generation_id": "jxIWyo89ttaVU1wcLuJG",
+  "words": [
+   {
+    "text": "দুই",
+    "type": "word",
+    "start": 0,
+    "end": 0.4
+   },
+   {
+    "text": "আর",
+    "type": "word",
+    "start": 0.48,
+    "end": 0.64
+   },
+   {
+    "text": "এক",
+    "type": "word",
+    "start": 0.72,
+    "end": 0.96
+   },
+   {
+    "text": "মিলে",
+    "type": "word",
+    "start": 1,
+    "end": 1.24
+   },
+   {
+    "text": "তো",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.44
+   },
+   {
+    "text": "তিন",
+    "type": "word",
+    "start": 1.48,
+    "end": 1.68
+   },
+   {
+    "text": "বাবা।",
+    "type": "word",
+    "start": 1.76,
+    "end": 2.32
+   },
+   {
+    "text": "লোকে",
+    "type": "word",
+    "start": 2.56,
+    "end": 2.88
+   },
+   {
+    "text": "আড়াই",
+    "type": "word",
+    "start": 2.96,
+    "end": 3.2
+   },
+   {
+    "text": "বলে",
+    "type": "word",
+    "start": 3.28,
+    "end": 3.44
+   },
+   {
+    "text": "কেন?",
+    "type": "word",
+    "start": 3.48,
+    "end": 4
+   }
+  ]
+ },
+ "P3-10": {
+  "file": "S01P3-10_BABA.wav",
+  "duration": 16.72,
+  "generation_id": "UwhaMkS0M0JNyTodPxTj",
+  "words": [
+   {
+    "text": "[proud,",
+    "type": "word",
+    "start": 0,
+    "end": 0.112
+   },
+   {
+    "text": "lost",
+    "type": "word",
+    "start": 0.128,
+    "end": 0.144
+   },
+   {
+    "text": "in",
+    "type": "word",
+    "start": 0.16,
+    "end": 0.176
+   },
+   {
+    "text": "memory]",
+    "type": "word",
+    "start": 0.192,
+    "end": 0.224
+   },
+   {
+    "text": "অত",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.56
+   },
+   {
+    "text": "জানি",
+    "type": "word",
+    "start": 0.64,
+    "end": 0.88
+   },
+   {
+    "text": "না।",
+    "type": "word",
+    "start": 0.96,
+    "end": 1.76
+   },
+   {
+    "text": "আমার",
+    "type": "word",
+    "start": 1.84,
+    "end": 2.08
+   },
+   {
+    "text": "মেয়ে",
+    "type": "word",
+    "start": 2.16,
+    "end": 2.4
+   },
+   {
+    "text": "আট",
+    "type": "word",
+    "start": 2.48,
+    "end": 2.64
+   },
+   {
+    "text": "বছর",
+    "type": "word",
+    "start": 2.72,
+    "end": 3.04
+   },
+   {
+    "text": "বয়সে",
+    "type": "word",
+    "start": 3.08,
+    "end": 3.36
+   },
+   {
+    "text": "বুঝে",
+    "type": "word",
+    "start": 3.44,
+    "end": 3.68
+   },
+   {
+    "text": "গিয়েছিল।",
+    "type": "word",
+    "start": 3.72,
+    "end": 4.64
+   },
+   {
+    "text": "ওর",
+    "type": "word",
+    "start": 4.72,
+    "end": 4.827
+   },
+   {
+    "text": "একটা",
+    "type": "word",
+    "start": 4.853,
+    "end": 5.12
+   },
+   {
+    "text": "ফাঁদ",
+    "type": "word",
+    "start": 5.2,
+    "end": 5.52
+   },
+   {
+    "text": "ছিল।",
+    "type": "word",
+    "start": 5.6,
+    "end": 6.32
+   },
+   {
+    "text": "প্রথম",
+    "type": "word",
+    "start": 6.4,
+    "end": 6.8
+   },
+   {
+    "text": "দশ",
+    "type": "word",
+    "start": 6.88,
+    "end": 7.12
+   },
+   {
+    "text": "চালের",
+    "type": "word",
+    "start": 7.16,
+    "end": 7.44
+   },
+   {
+    "text": "মধ্যে",
+    "type": "word",
+    "start": 7.56,
+    "end": 8.08
+   },
+   {
+    "text": "ঘোড়া",
+    "type": "word",
+    "start": 8.133,
+    "end": 8.4
+   },
+   {
+    "text": "দিয়ে",
+    "type": "word",
+    "start": 8.48,
+    "end": 8.72
+   },
+   {
+    "text": "রাজা",
+    "type": "word",
+    "start": 8.8,
+    "end": 9.2
+   },
+   {
+    "text": "আর",
+    "type": "word",
+    "start": 9.28,
+    "end": 9.4
+   },
+   {
+    "text": "মন্ত্রী",
+    "type": "word",
+    "start": 9.44,
+    "end": 10
+   },
+   {
+    "text": "একসঙ্গে",
+    "type": "word",
+    "start": 10.08,
+    "end": 10.52
+   },
+   {
+    "text": "ধরা।",
+    "type": "word",
+    "start": 10.56,
+    "end": 11.28
+   },
+   {
+    "text": "আমি",
+    "type": "word",
+    "start": 11.36,
+    "end": 11.52
+   },
+   {
+    "text": "নাম",
+    "type": "word",
+    "start": 11.56,
+    "end": 11.72
+   },
+   {
+    "text": "দিয়েছিলাম,",
+    "type": "word",
+    "start": 11.76,
+    "end": 12.56
+   },
+   {
+    "text": "মেঘলার",
+    "type": "word",
+    "start": 12.64,
+    "end": 13.2
+   },
+   {
+    "text": "কাঁটা।",
+    "type": "word",
+    "start": 13.24,
+    "end": 14.08
+   },
+   {
+    "text": "ওই",
+    "type": "word",
+    "start": 14.12,
+    "end": 14.24
+   },
+   {
+    "text": "ফাঁদে",
+    "type": "word",
+    "start": 14.32,
+    "end": 14.56
+   },
+   {
+    "text": "আমি",
+    "type": "word",
+    "start": 14.6,
+    "end": 14.8
+   },
+   {
+    "text": "কতবার",
+    "type": "word",
+    "start": 14.88,
+    "end": 15.44
+   },
+   {
+    "text": "পড়েছি,",
+    "type": "word",
+    "start": 15.52,
+    "end": 16.16
+   },
+   {
+    "text": "জানো?",
+    "type": "word",
+    "start": 16.2,
+    "end": 16.8
+   }
+  ]
+ },
+ "P3-11": {
+  "file": "S01P3-11_NAR.wav",
+  "duration": 11.04,
+  "generation_id": "oXvs6RVD0gaxRAFivDe0",
+  "words": [
+   {
+    "text": "[choked,",
+    "type": "word",
+    "start": 0,
+    "end": 0.064
+   },
+   {
+    "text": "then",
+    "type": "word",
+    "start": 0.08,
+    "end": 0.24
+   },
+   {
+    "text": "sudden]",
+    "type": "word",
+    "start": 0.48,
+    "end": 0.8
+   },
+   {
+    "text": "মেঘলার",
+    "type": "word",
+    "start": 0.88,
+    "end": 1.28
+   },
+   {
+    "text": "গলার",
+    "type": "word",
+    "start": 1.44,
+    "end": 1.76
+   },
+   {
+    "text": "কাছে",
+    "type": "word",
+    "start": 1.787,
+    "end": 2.08
+   },
+   {
+    "text": "কী",
+    "type": "word",
+    "start": 2.16,
+    "end": 2.24
+   },
+   {
+    "text": "একটা",
+    "type": "word",
+    "start": 2.28,
+    "end": 2.64
+   },
+   {
+    "text": "আটকে",
+    "type": "word",
+    "start": 2.72,
+    "end": 3.04
+   },
+   {
+    "text": "গেল।",
+    "type": "word",
+    "start": 3.08,
+    "end": 4.08
+   },
+   {
+    "text": "পেছনে",
+    "type": "word",
+    "start": 4.16,
+    "end": 4.64
+   },
+   {
+    "text": "দরজা",
+    "type": "word",
+    "start": 4.72,
+    "end": 5.04
+   },
+   {
+    "text": "খোলার",
+    "type": "word",
+    "start": 5.08,
+    "end": 5.36
+   },
+   {
+    "text": "শব্দ।",
+    "type": "word",
+    "start": 5.44,
+    "end": 6.32
+   },
+   {
+    "text": "মা।",
+    "type": "word",
+    "start": 6.4,
+    "end": 7.12
+   },
+   {
+    "text": "হাতে",
+    "type": "word",
+    "start": 7.16,
+    "end": 7.52
+   },
+   {
+    "text": "দু",
+    "type": "word",
+    "start": 7.54,
+    "end": 7.6
+   },
+   {
+    "text": "কাপ",
+    "type": "word",
+    "start": 7.68,
+    "end": 7.92
+   },
+   {
+    "text": "চা।",
+    "type": "word",
+    "start": 8,
+    "end": 8.56
+   },
+   {
+    "text": "মেঘলাকে",
+    "type": "word",
+    "start": 8.64,
+    "end": 9.12
+   },
+   {
+    "text": "দেখে",
+    "type": "word",
+    "start": 9.173,
+    "end": 9.52
+   },
+   {
+    "text": "কাপ",
+    "type": "word",
+    "start": 9.56,
+    "end": 9.76
+   },
+   {
+    "text": "দুটো",
+    "type": "word",
+    "start": 9.8,
+    "end": 10.08
+   },
+   {
+    "text": "কেঁপে",
+    "type": "word",
+    "start": 10.16,
+    "end": 10.44
+   },
+   {
+    "text": "উঠল।",
+    "type": "word",
+    "start": 10.48,
+    "end": 11.12
+   }
+  ]
+ },
+ "P3-12": {
+  "file": "S01P3-12_MA.wav",
+  "duration": 2.56,
+  "generation_id": "dKKYztUWnnjfe1FHnNIO",
+  "words": [
+   {
+    "text": "[startled",
+    "type": "word",
+    "start": 0,
+    "end": 0.4
+   },
+   {
+    "text": "whisper]",
+    "type": "word",
+    "start": 0.48,
+    "end": 0.8
+   },
+   {
+    "text": "তুই!",
+    "type": "word",
+    "start": 0.88,
+    "end": 1.68
+   },
+   {
+    "text": "এখানে?",
+    "type": "word",
+    "start": 1.76,
+    "end": 2.56
+   }
+  ]
+ },
+ "P3-13": {
+  "file": "S01P3-13_NAR.wav",
+  "duration": 17.92,
+  "generation_id": "Bh5CvIWho2SbNyP0JqAI",
+  "words": [
+   {
+    "text": "মা",
+    "type": "word",
+    "start": 0,
+    "end": 0.32
+   },
+   {
+    "text": "ওকে",
+    "type": "word",
+    "start": 0.4,
+    "end": 0.72
+   },
+   {
+    "text": "টেনে",
+    "type": "word",
+    "start": 0.76,
+    "end": 1.12
+   },
+   {
+    "text": "রান্নাঘরে",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.84
+   },
+   {
+    "text": "নিয়ে",
+    "type": "word",
+    "start": 1.867,
+    "end": 2.027
+   },
+   {
+    "text": "এলেন।",
+    "type": "word",
+    "start": 2.053,
+    "end": 2.72
+   },
+   {
+    "text": "গলা",
+    "type": "word",
+    "start": 2.8,
+    "end": 3.04
+   },
+   {
+    "text": "নামিয়ে",
+    "type": "word",
+    "start": 3.08,
+    "end": 3.52
+   },
+   {
+    "text": "সব",
+    "type": "word",
+    "start": 3.64,
+    "end": 3.92
+   },
+   {
+    "text": "বললেন।",
+    "type": "word",
+    "start": 4,
+    "end": 4.64
+   },
+   {
+    "text": "বাবা",
+    "type": "word",
+    "start": 4.88,
+    "end": 5.2
+   },
+   {
+    "text": "দাবা",
+    "type": "word",
+    "start": 5.24,
+    "end": 5.52
+   },
+   {
+    "text": "ছাড়েননি।",
+    "type": "word",
+    "start": 5.56,
+    "end": 6.56
+   },
+   {
+    "text": "বিয়ের",
+    "type": "word",
+    "start": 6.64,
+    "end": 6.96
+   },
+   {
+    "text": "পর",
+    "type": "word",
+    "start": 7.04,
+    "end": 7.28
+   },
+   {
+    "text": "থেকে",
+    "type": "word",
+    "start": 7.32,
+    "end": 7.68
+   },
+   {
+    "text": "প্রতি",
+    "type": "word",
+    "start": 7.76,
+    "end": 8.08
+   },
+   {
+    "text": "বৃহস্পতিবার",
+    "type": "word",
+    "start": 8.16,
+    "end": 8.88
+   },
+   {
+    "text": "রাতে",
+    "type": "word",
+    "start": 8.96,
+    "end": 9.44
+   },
+   {
+    "text": "বোর্ড",
+    "type": "word",
+    "start": 9.48,
+    "end": 9.76
+   },
+   {
+    "text": "সাজিয়ে",
+    "type": "word",
+    "start": 9.8,
+    "end": 10.16
+   },
+   {
+    "text": "বসতেন।",
+    "type": "word",
+    "start": 10.2,
+    "end": 11.04
+   },
+   {
+    "text": "কালো",
+    "type": "word",
+    "start": 11.08,
+    "end": 11.36
+   },
+   {
+    "text": "গুটিগুলো",
+    "type": "word",
+    "start": 11.44,
+    "end": 12.08
+   },
+   {
+    "text": "সামনের",
+    "type": "word",
+    "start": 12.12,
+    "end": 12.56
+   },
+   {
+    "text": "ফাঁকা",
+    "type": "word",
+    "start": 12.6,
+    "end": 12.96
+   },
+   {
+    "text": "চেয়ারের",
+    "type": "word",
+    "start": 13,
+    "end": 13.36
+   },
+   {
+    "text": "দিকে।",
+    "type": "word",
+    "start": 13.44,
+    "end": 14.08
+   },
+   {
+    "text": "দশটা",
+    "type": "word",
+    "start": 14.16,
+    "end": 14.48
+   },
+   {
+    "text": "পর্যন্ত",
+    "type": "word",
+    "start": 14.56,
+    "end": 15.04
+   },
+   {
+    "text": "বসে",
+    "type": "word",
+    "start": 15.08,
+    "end": 15.36
+   },
+   {
+    "text": "থেকে",
+    "type": "word",
+    "start": 15.4,
+    "end": 15.84
+   },
+   {
+    "text": "চুপচাপ",
+    "type": "word",
+    "start": 15.92,
+    "end": 16.72
+   },
+   {
+    "text": "গুটি",
+    "type": "word",
+    "start": 16.8,
+    "end": 17.04
+   },
+   {
+    "text": "তুলে",
+    "type": "word",
+    "start": 17.08,
+    "end": 17.28
+   },
+   {
+    "text": "রাখতেন।",
+    "type": "word",
+    "start": 17.32,
+    "end": 18
+   }
+  ]
+ },
+ "P3-14": {
+  "file": "S01P3-14_MA.wav",
+  "duration": 12.64,
+  "generation_id": "HxinmgQgs8mc2UgjVJ46",
+  "words": [
+   {
+    "text": "[gently,",
+    "type": "word",
+    "start": 0,
+    "end": 0.149
+   },
+   {
+    "text": "remembering]",
+    "type": "word",
+    "start": 0.183,
+    "end": 0.286
+   },
+   {
+    "text": "মাস",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.56
+   },
+   {
+    "text": "খানেক",
+    "type": "word",
+    "start": 0.64,
+    "end": 0.92
+   },
+   {
+    "text": "আগে",
+    "type": "word",
+    "start": 0.96,
+    "end": 1.28
+   },
+   {
+    "text": "তোর",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.76
+   },
+   {
+    "text": "জ্বর",
+    "type": "word",
+    "start": 1.8,
+    "end": 2.08
+   },
+   {
+    "text": "ছিল",
+    "type": "word",
+    "start": 2.12,
+    "end": 2.32
+   },
+   {
+    "text": "বলে",
+    "type": "word",
+    "start": 2.4,
+    "end": 2.88
+   },
+   {
+    "text": "জামাইকে",
+    "type": "word",
+    "start": 2.96,
+    "end": 3.36
+   },
+   {
+    "text": "দিয়ে",
+    "type": "word",
+    "start": 3.44,
+    "end": 3.68
+   },
+   {
+    "text": "বিয়ের",
+    "type": "word",
+    "start": 3.72,
+    "end": 3.92
+   },
+   {
+    "text": "অ্যালবামটা",
+    "type": "word",
+    "start": 3.94,
+    "end": 4.32
+   },
+   {
+    "text": "পাঠালি",
+    "type": "word",
+    "start": 4.4,
+    "end": 4.72
+   },
+   {
+    "text": "না?",
+    "type": "word",
+    "start": 4.76,
+    "end": 5.52
+   },
+   {
+    "text": "সেদিনও",
+    "type": "word",
+    "start": 5.6,
+    "end": 5.92
+   },
+   {
+    "text": "বৃহস্পতিবার।",
+    "type": "word",
+    "start": 6,
+    "end": 7.333
+   },
+   {
+    "text": "ও",
+    "type": "word",
+    "start": 7.387,
+    "end": 7.44
+   },
+   {
+    "text": "ঘরে",
+    "type": "word",
+    "start": 7.493,
+    "end": 7.76
+   },
+   {
+    "text": "ঢুকে",
+    "type": "word",
+    "start": 7.84,
+    "end": 8.24
+   },
+   {
+    "text": "ফাঁকা",
+    "type": "word",
+    "start": 8.32,
+    "end": 8.56
+   },
+   {
+    "text": "চেয়ারটা",
+    "type": "word",
+    "start": 8.64,
+    "end": 8.96
+   },
+   {
+    "text": "দেখে",
+    "type": "word",
+    "start": 9.04,
+    "end": 9.28
+   },
+   {
+    "text": "ফেলল।",
+    "type": "word",
+    "start": 9.32,
+    "end": 10.08
+   },
+   {
+    "text": "যাওয়ার",
+    "type": "word",
+    "start": 10.16,
+    "end": 10.48
+   },
+   {
+    "text": "সময়",
+    "type": "word",
+    "start": 10.56,
+    "end": 10.96
+   },
+   {
+    "text": "আমার",
+    "type": "word",
+    "start": 11.04,
+    "end": 11.2
+   },
+   {
+    "text": "কাছে",
+    "type": "word",
+    "start": 11.24,
+    "end": 11.52
+   },
+   {
+    "text": "সব",
+    "type": "word",
+    "start": 11.6,
+    "end": 11.92
+   },
+   {
+    "text": "শুনল।",
+    "type": "word",
+    "start": 11.96,
+    "end": 12.72
+   }
+  ]
+ },
+ "P3-15": {
+  "file": "S01P3-15_NAR.wav",
+  "duration": 6.48,
+  "generation_id": "BHrSBYJN4inMv86sMokO",
+  "words": [
+   {
+    "text": "[quiet",
+    "type": "word",
+    "start": 0,
+    "end": 0.09
+   },
+   {
+    "text": "realization]",
+    "type": "word",
+    "start": 0.12,
+    "end": 0.21
+   },
+   {
+    "text": "মেঘলার",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.8
+   },
+   {
+    "text": "জ্বর।",
+    "type": "word",
+    "start": 0.88,
+    "end": 1.64
+   },
+   {
+    "text": "মেঘলার",
+    "type": "word",
+    "start": 2,
+    "end": 2.4
+   },
+   {
+    "text": "পাঠানো",
+    "type": "word",
+    "start": 2.44,
+    "end": 2.8
+   },
+   {
+    "text": "অ্যালবাম।",
+    "type": "word",
+    "start": 2.82,
+    "end": 3.92
+   },
+   {
+    "text": "না",
+    "type": "word",
+    "start": 4.08,
+    "end": 4.16
+   },
+   {
+    "text": "জেনে",
+    "type": "word",
+    "start": 4.24,
+    "end": 4.64
+   },
+   {
+    "text": "শুরুটা",
+    "type": "word",
+    "start": 4.68,
+    "end": 5.04
+   },
+   {
+    "text": "মেঘলা",
+    "type": "word",
+    "start": 5.08,
+    "end": 5.36
+   },
+   {
+    "text": "নিজেই",
+    "type": "word",
+    "start": 5.44,
+    "end": 5.76
+   },
+   {
+    "text": "করেছিল।",
+    "type": "word",
+    "start": 5.8,
+    "end": 6.56
+   }
+  ]
+ },
+ "P3-16": {
+  "file": "S01P3-16_MA.wav",
+  "duration": 13.44,
+  "generation_id": "hZDCv4ApxxSQE94MdY5E",
+  "words": [
+   {
+    "text": "[voice",
+    "type": "word",
+    "start": 0,
+    "end": 0.034
+   },
+   {
+    "text": "thick,",
+    "type": "word",
+    "start": 0.046,
+    "end": 0.08
+   },
+   {
+    "text": "then",
+    "type": "word",
+    "start": 0.091,
+    "end": 0.103
+   },
+   {
+    "text": "smiling]",
+    "type": "word",
+    "start": 0.114,
+    "end": 0.149
+   },
+   {
+    "text": "পরের",
+    "type": "word",
+    "start": 0.16,
+    "end": 0.52
+   },
+   {
+    "text": "বৃহস্পতিবার",
+    "type": "word",
+    "start": 0.56,
+    "end": 1.28
+   },
+   {
+    "text": "এসে",
+    "type": "word",
+    "start": 1.32,
+    "end": 1.6
+   },
+   {
+    "text": "তোর",
+    "type": "word",
+    "start": 1.68,
+    "end": 1.84
+   },
+   {
+    "text": "বাবাকে",
+    "type": "word",
+    "start": 1.88,
+    "end": 2.24
+   },
+   {
+    "text": "বলল,",
+    "type": "word",
+    "start": 2.28,
+    "end": 2.8
+   },
+   {
+    "text": "দাবা",
+    "type": "word",
+    "start": 3.04,
+    "end": 3.28
+   },
+   {
+    "text": "শেখাবেন?",
+    "type": "word",
+    "start": 3.32,
+    "end": 4.16
+   },
+   {
+    "text": "আমি",
+    "type": "word",
+    "start": 4.32,
+    "end": 4.64
+   },
+   {
+    "text": "একদম",
+    "type": "word",
+    "start": 4.72,
+    "end": 5.28
+   },
+   {
+    "text": "পারি",
+    "type": "word",
+    "start": 5.32,
+    "end": 5.52
+   },
+   {
+    "text": "না।",
+    "type": "word",
+    "start": 5.6,
+    "end": 6.12
+   },
+   {
+    "text": "সেদিন",
+    "type": "word",
+    "start": 6.16,
+    "end": 6.48
+   },
+   {
+    "text": "তোর",
+    "type": "word",
+    "start": 6.5,
+    "end": 6.64
+   },
+   {
+    "text": "বাবার",
+    "type": "word",
+    "start": 6.72,
+    "end": 7.04
+   },
+   {
+    "text": "মুখটা",
+    "type": "word",
+    "start": 7.08,
+    "end": 7.4
+   },
+   {
+    "text": "যদি",
+    "type": "word",
+    "start": 7.44,
+    "end": 7.64
+   },
+   {
+    "text": "দেখতিস!",
+    "type": "word",
+    "start": 7.68,
+    "end": 8.72
+   },
+   {
+    "text": "এখন",
+    "type": "word",
+    "start": 8.8,
+    "end": 9.04
+   },
+   {
+    "text": "মাসের",
+    "type": "word",
+    "start": 9.08,
+    "end": 9.413
+   },
+   {
+    "text": "ওষুধটাও",
+    "type": "word",
+    "start": 9.467,
+    "end": 10
+   },
+   {
+    "text": "ও-ই",
+    "type": "word",
+    "start": 10.08,
+    "end": 10.28
+   },
+   {
+    "text": "এনে",
+    "type": "word",
+    "start": 10.32,
+    "end": 10.56
+   },
+   {
+    "text": "দেয়।",
+    "type": "word",
+    "start": 10.6,
+    "end": 11.16
+   },
+   {
+    "text": "আর",
+    "type": "word",
+    "start": 11.2,
+    "end": 11.28
+   },
+   {
+    "text": "রাতে",
+    "type": "word",
+    "start": 11.36,
+    "end": 11.68
+   },
+   {
+    "text": "না",
+    "type": "word",
+    "start": 11.72,
+    "end": 11.92
+   },
+   {
+    "text": "খাইয়ে",
+    "type": "word",
+    "start": 11.96,
+    "end": 12.4
+   },
+   {
+    "text": "আমি",
+    "type": "word",
+    "start": 12.44,
+    "end": 12.64
+   },
+   {
+    "text": "ছাড়ি",
+    "type": "word",
+    "start": 12.72,
+    "end": 12.96
+   },
+   {
+    "text": "না।",
+    "type": "word",
+    "start": 13.04,
+    "end": 13.52
+   }
+  ]
+ },
+ "P3-17": {
+  "file": "S01P3-17_MEGHLA.wav",
+  "duration": 3.28,
+  "generation_id": "kiyxuxIoRmtTH4CcImk9",
+  "words": [
+   {
+    "text": "[hurt,",
+    "type": "word",
+    "start": 0,
+    "end": 0.128
+   },
+   {
+    "text": "holding",
+    "type": "word",
+    "start": 0.16,
+    "end": 0.4
+   },
+   {
+    "text": "back",
+    "type": "word",
+    "start": 0.56,
+    "end": 0.8
+   },
+   {
+    "text": "tears]",
+    "type": "word",
+    "start": 0.96,
+    "end": 1.02
+   },
+   {
+    "text": "আমাকে",
+    "type": "word",
+    "start": 1.04,
+    "end": 1.44
+   },
+   {
+    "text": "কেউ",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.76
+   },
+   {
+    "text": "বলোনি",
+    "type": "word",
+    "start": 1.84,
+    "end": 2.32
+   },
+   {
+    "text": "কেন",
+    "type": "word",
+    "start": 2.36,
+    "end": 2.64
+   },
+   {
+    "text": "মা?",
+    "type": "word",
+    "start": 2.68,
+    "end": 3.28
+   }
+  ]
+ },
+ "P3-18": {
+  "file": "S01P3-18_NAR.wav",
+  "duration": 4,
+  "generation_id": "YRyyaUf0ftRb3wEAIv0D",
+  "words": [
+   {
+    "text": "মা",
+    "type": "word",
+    "start": 0,
+    "end": 0.32
+   },
+   {
+    "text": "উত্তর",
+    "type": "word",
+    "start": 0.4,
+    "end": 0.8
+   },
+   {
+    "text": "দিলেন",
+    "type": "word",
+    "start": 0.827,
+    "end": 1.12
+   },
+   {
+    "text": "না।",
+    "type": "word",
+    "start": 1.16,
+    "end": 1.84
+   },
+   {
+    "text": "উত্তরটা",
+    "type": "word",
+    "start": 1.92,
+    "end": 2.48
+   },
+   {
+    "text": "এল",
+    "type": "word",
+    "start": 2.52,
+    "end": 2.8
+   },
+   {
+    "text": "পাশের",
+    "type": "word",
+    "start": 2.88,
+    "end": 3.2
+   },
+   {
+    "text": "ঘর",
+    "type": "word",
+    "start": 3.28,
+    "end": 3.52
+   },
+   {
+    "text": "থেকে।",
+    "type": "word",
+    "start": 3.56,
+    "end": 4.08
+   }
+  ]
+ },
+ "P3-19": {
+  "file": "S01P3-19_BABA.wav",
+  "duration": 10.16,
+  "generation_id": "nzuZ8CAknZYLPVaRPyoU",
+  "words": [
+   {
+    "text": "[from",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 0.165,
+    "end": 0.17
+   },
+   {
+    "text": "next",
+    "type": "word",
+    "start": 0.175,
+    "end": 0.18
+   },
+   {
+    "text": "room,",
+    "type": "word",
+    "start": 0.185,
+    "end": 0.195
+   },
+   {
+    "text": "light,",
+    "type": "word",
+    "start": 0.2,
+    "end": 0.21
+   },
+   {
+    "text": "then",
+    "type": "word",
+    "start": 0.215,
+    "end": 0.22
+   },
+   {
+    "text": "grave]",
+    "type": "word",
+    "start": 0.225,
+    "end": 0.235
+   },
+   {
+    "text": "আর",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.4
+   },
+   {
+    "text": "ঘোড়াটা",
+    "type": "word",
+    "start": 0.64,
+    "end": 1.04
+   },
+   {
+    "text": "কোথায়",
+    "type": "word",
+    "start": 1.08,
+    "end": 1.34
+   },
+   {
+    "text": "হারালে?",
+    "type": "word",
+    "start": 1.36,
+    "end": 2.08
+   },
+   {
+    "text": "ওটা",
+    "type": "word",
+    "start": 2.16,
+    "end": 2.36
+   },
+   {
+    "text": "আমার",
+    "type": "word",
+    "start": 2.4,
+    "end": 2.64
+   },
+   {
+    "text": "মেয়ের",
+    "type": "word",
+    "start": 2.72,
+    "end": 2.96
+   },
+   {
+    "text": "ঘোড়া।",
+    "type": "word",
+    "start": 3.04,
+    "end": 3.76
+   },
+   {
+    "text": "বলেছিলাম,",
+    "type": "word",
+    "start": 3.84,
+    "end": 4.4
+   },
+   {
+    "text": "চাল",
+    "type": "word",
+    "start": 4.48,
+    "end": 4.72
+   },
+   {
+    "text": "শিখলে",
+    "type": "word",
+    "start": 4.8,
+    "end": 5.2
+   },
+   {
+    "text": "তবে",
+    "type": "word",
+    "start": 5.28,
+    "end": 5.52
+   },
+   {
+    "text": "ফেরত",
+    "type": "word",
+    "start": 5.56,
+    "end": 5.8
+   },
+   {
+    "text": "দেবে।",
+    "type": "word",
+    "start": 5.84,
+    "end": 6.56
+   },
+   {
+    "text": "আর",
+    "type": "word",
+    "start": 6.64,
+    "end": 6.72
+   },
+   {
+    "text": "শোনো",
+    "type": "word",
+    "start": 6.76,
+    "end": 6.933
+   },
+   {
+    "text": "শুভ,",
+    "type": "word",
+    "start": 6.96,
+    "end": 7.68
+   },
+   {
+    "text": "মেঘলা",
+    "type": "word",
+    "start": 7.84,
+    "end": 8.24
+   },
+   {
+    "text": "যেন",
+    "type": "word",
+    "start": 8.28,
+    "end": 8.56
+   },
+   {
+    "text": "এসব",
+    "type": "word",
+    "start": 8.64,
+    "end": 8.96
+   },
+   {
+    "text": "কোনোদিন",
+    "type": "word",
+    "start": 9.04,
+    "end": 9.48
+   },
+   {
+    "text": "না",
+    "type": "word",
+    "start": 9.52,
+    "end": 9.64
+   },
+   {
+    "text": "জানে।",
+    "type": "word",
+    "start": 9.68,
+    "end": 10.24
+   }
+  ]
+ },
+ "P3-20": {
+  "file": "S01P3-20_NAR.wav",
+  "duration": 11.52,
+  "generation_id": "Lp6HXCuV86zJT7mBP1FL",
+  "words": [
+   {
+    "text": "আঁচলে",
+    "type": "word",
+    "start": 0,
+    "end": 0.64
+   },
+   {
+    "text": "ঘোড়াটা",
+    "type": "word",
+    "start": 0.72,
+    "end": 1.12
+   },
+   {
+    "text": "তখনো",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.6
+   },
+   {
+    "text": "বাঁধা।",
+    "type": "word",
+    "start": 1.64,
+    "end": 2.48
+   },
+   {
+    "text": "প্রায়",
+    "type": "word",
+    "start": 2.52,
+    "end": 2.8
+   },
+   {
+    "text": "তিন",
+    "type": "word",
+    "start": 2.88,
+    "end": 3.2
+   },
+   {
+    "text": "মাস",
+    "type": "word",
+    "start": 3.28,
+    "end": 3.68
+   },
+   {
+    "text": "বাবা",
+    "type": "word",
+    "start": 3.76,
+    "end": 4
+   },
+   {
+    "text": "মেয়ের",
+    "type": "word",
+    "start": 4.08,
+    "end": 4.4
+   },
+   {
+    "text": "ফাঁকা",
+    "type": "word",
+    "start": 4.44,
+    "end": 4.72
+   },
+   {
+    "text": "চেয়ারের",
+    "type": "word",
+    "start": 4.8,
+    "end": 5.2
+   },
+   {
+    "text": "সামনে",
+    "type": "word",
+    "start": 5.24,
+    "end": 5.76
+   },
+   {
+    "text": "একা",
+    "type": "word",
+    "start": 5.8,
+    "end": 6.08
+   },
+   {
+    "text": "বসে",
+    "type": "word",
+    "start": 6.12,
+    "end": 6.4
+   },
+   {
+    "text": "ছিলেন।",
+    "type": "word",
+    "start": 6.44,
+    "end": 7.28
+   },
+   {
+    "text": "অথচ",
+    "type": "word",
+    "start": 7.36,
+    "end": 7.76
+   },
+   {
+    "text": "চান,",
+    "type": "word",
+    "start": 7.84,
+    "end": 8.44
+   },
+   {
+    "text": "মেঘলা",
+    "type": "word",
+    "start": 8.64,
+    "end": 9
+   },
+   {
+    "text": "যেন",
+    "type": "word",
+    "start": 9.04,
+    "end": 9.28
+   },
+   {
+    "text": "সেটা",
+    "type": "word",
+    "start": 9.32,
+    "end": 9.6
+   },
+   {
+    "text": "কোনোদিন",
+    "type": "word",
+    "start": 9.64,
+    "end": 10.08
+   },
+   {
+    "text": "না",
+    "type": "word",
+    "start": 10.16,
+    "end": 10.24
+   },
+   {
+    "text": "জানে।",
+    "type": "word",
+    "start": 10.32,
+    "end": 11.04
+   },
+   {
+    "text": "কেন?",
+    "type": "word",
+    "start": 11.12,
+    "end": 11.6
+   }
+  ]
+ }
+}
