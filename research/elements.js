@@ -125,3 +125,38 @@ ${shirt?shirtHanging(0,-622):''}
 </g>`;
 // লাল পাতার একই গাছ (বেতের ঝুড়িতে)
 const plantBasketRed=(x,y)=>plantBasket(x,y,'red');
+// ---------- S01 পর্ব ৩ (২০২৬-১২-১৭): বাইরের গলি, বাপের বাড়ির দরজা, মুদির দোকান ----------
+// সন্ধের গলি (পুরো ব্যাকগ্রাউন্ড, ১০৮০×১৯২০)। আকাশ কমলা-বেগুনি, দুপাশে দোতলা বাড়ি, জ্বলা জানলা, বিদ্যুতের খুঁটি আর তার।
+// রাস্তা y≥১২৫০। আকাশে জরুরি কিছু নেই (কথকের পিল y≈২৮৫–৪৫০)।
+const alleyEvening=()=>`<defs><linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8f7fa8"/><stop offset=".55" stop-color="#e9a98a"/><stop offset="1" stop-color="#f6cf97"/></linearGradient></defs>
+${rect(0,0,1080,1260,'url(#dusk)')}
+<path d="M0 470 H250 V430 H330 V1260 H0Z" fill="#b98a6c" stroke="#3a2e26" stroke-width="6"/><path d="M0 470 H330" stroke="#8a5a3c" stroke-width="18"/>
+${[[40,560],[170,560],[40,820],[170,820]].map(([x,y])=>`<rect x="${x}" y="${y}" width="96" height="140" fill="${(x+y)%3?'#ffd98a':'#f6e2b0'}" stroke="#3a2e26" stroke-width="6"/><path d="M${x+48} ${y}V${y+140}" stroke="#3a2e26" stroke-width="4"/>`).join('')}
+<path d="M760 520 H1080 V1260 H760Z" fill="#9fb0a0" stroke="#3a2e26" stroke-width="6"/><path d="M740 520 H1080" stroke="#6f8170" stroke-width="18"/>
+${[[800,600],[930,600],[800,860],[930,860]].map(([x,y])=>`<rect x="${x}" y="${y}" width="96" height="140" fill="${y>800?'#ffd98a':'#cfd8de'}" stroke="#3a2e26" stroke-width="6"/>`).join('')}
+<path d="M360 1260 V520 M352 560 H368" stroke="#4a4038" stroke-width="12"/><path d="M0 610 Q180 660 360 600 Q560 650 760 600 Q920 640 1080 590" stroke="#2f2a26" stroke-width="4" fill="none"/>
+<circle cx="372" cy="680" r="16" fill="#fff2b0"/><circle cx="372" cy="680" r="60" fill="#fff2b0" opacity=".25"/>
+${rect(0,1260,1080,660,'#8e8170')}<path d="M0 1260H1080" stroke="#3a2e26" stroke-width="7"/><path d="M0 1330H1080" stroke="#6e6355" stroke-width="10"/>`;
+// বাপের বাড়ির সদর দরজা: কাঠের দুই পাল্লা, পেতলের কড়া, নামফলক, সিঁড়ির ধাপ। (x = মাঝখান, y = মেঝে)
+const houseDoor=(x,y)=>`<g transform="translate(${x} ${y})"><rect x="-200" y="-640" width="400" height="640" fill="#e2cfa6" stroke="#3a2e26" stroke-width="7"/>
+<rect x="-150" y="-590" width="300" height="560" fill="#7a4a32" stroke="#3a2e26" stroke-width="7"/><path d="M0 -590V-30" stroke="#3a2e26" stroke-width="6"/>
+${[-1,1].map(s=>`<rect x="${s<0?-130:20}" y="-560" width="110" height="220" fill="#8a5a3c" stroke="#3a2e26" stroke-width="4"/><rect x="${s<0?-130:20}" y="-300" width="110" height="240" fill="#8a5a3c" stroke="#3a2e26" stroke-width="4"/><circle cx="${s*24}" cy="-330" r="13" fill="#d4a63a" stroke="#3a2e26" stroke-width="4"/>`).join('')}
+<rect x="-70" y="-628" width="140" height="34" rx="6" fill="#f6efe1" stroke="#3a2e26" stroke-width="4"/><text x="0" y="-603" font-size="22" text-anchor="middle" fill="#3a2e26" font-weight="700">১২/বি</text>
+<rect x="-230" y="-20" width="460" height="30" fill="#b9a88a" stroke="#3a2e26" stroke-width="6"/></g>`;
+// পিতলের চাবি (x,y = মাথার মাঝখান)
+const doorKey=(x,y,s=1,rot=0)=>`<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})"><circle r="22" fill="#d9a93a" stroke="#3a2e26" stroke-width="5"/><circle r="8" fill="none" stroke="#3a2e26" stroke-width="4"/><path d="M20 -6 H92 V6 H20Z" fill="#d9a93a" stroke="#3a2e26" stroke-width="5"/><path d="M70 6 v14 h8 v-14 M84 6 v10 h8 v-10" fill="#d9a93a" stroke="#3a2e26" stroke-width="4"/></g>`;
+// শুভর জুতো জোড়া (পর্ব ১-এর বারান্দার জুতো, একই রং)
+const shoesPair=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-70 0 q8 -46 54 -38 l12 38Z" fill="#2a2a30" stroke="#1f1713" stroke-width="4"/><path d="M14 0 q8 -46 54 -38 l12 38Z" fill="#33363f" stroke="#1f1713" stroke-width="4"/><path d="M-74 0 H8 M10 0 H84" stroke="#1f1713" stroke-width="6"/></g>`;
+// লজেন্সের কাচের বয়াম (x = মাঝখান, y = তলা)
+const lozengeJar=(x,y,s=1,cols=['#e64980','#fa8c16','#40c057','#ffd43b'])=>`<g transform="translate(${x} ${y}) scale(${s})"><rect x="-40" y="-118" width="80" height="22" rx="6" fill="#c63c36" stroke="#3a2e26" stroke-width="4"/><path d="M-46 -96 H46 V-10 Q46 0 36 0 H-36 Q-46 0 -46 -10Z" fill="#e8f3f4" fill-opacity=".85" stroke="#3a2e26" stroke-width="5"/>${[...Array(12)].map((_,i)=>`<circle cx="${-30+(i%4)*20}" cy="${-18-Math.floor(i/4)*20}" r="9" fill="${cols[i%cols.length]}" stroke="#3a2e26" stroke-width="2"/>`).join('')}<path d="M-34 -84 v60" stroke="#fff" stroke-width="6" opacity=".7" stroke-linecap="round"/></g>`;
+// গলির মোড়ের মুদির দোকান: ডোরাকাটা ছাউনি, তাকে বয়াম আর প্যাকেট, সামনে কাউন্টারে লজেন্সের বয়াম (x = মাঝখান, y = মেঝে)
+const groceryShop=(x,y)=>`<g transform="translate(${x} ${y})"><rect x="-300" y="-760" width="600" height="760" fill="#d8c3a0" stroke="#3a2e26" stroke-width="7"/>
+<rect x="-270" y="-640" width="540" height="420" fill="#5a3a28" stroke="#3a2e26" stroke-width="6"/>
+${[-560,-420].map(yy=>`<rect x="-262" y="${yy+90}" width="524" height="12" fill="#8a5a3c"/>`).join('')}
+${[-220,-130,-40,50,140,220].map((xx,i)=>lozengeJar(xx,-470,.62,[['#e64980','#ffd43b'],['#40c057','#fa8c16'],['#4dabf7','#e64980'],['#fa8c16','#ffd43b'],['#e64980','#40c057'],['#ffd43b','#4dabf7']][i])).join('')}
+${[-230,-150,-70,10,90,170].map((xx,i)=>`<rect x="${xx}" y="-322" width="64" height="${70+(i%3)*14}" rx="6" transform="translate(0 ${-((i%3)*14)})" fill="${['#e3a62a','#3f8a5a','#c63c36','#3d5a80','#e64980','#8a6a4a'][i]}" stroke="#3a2e26" stroke-width="4"/>`).join('')}
+${[-180,-60,60,180].map((xx,i)=>`<path d="M${xx} -640 v40" stroke="#3a2e26" stroke-width="3"/><rect x="${xx-22}" y="-600" width="44" height="60" rx="4" fill="${['#fa8c16','#e64980','#40c057','#ffd43b'][i]}" stroke="#3a2e26" stroke-width="4"/>`).join('')}
+<path d="M-340 -760 H340 L300 -650 H-300Z" fill="#fff3e0" stroke="#3a2e26" stroke-width="6"/>${[...Array(8)].map((_,i)=>i%2?'':`<path d="M${-340+i*85} -760 H${-340+(i+1)*85} L${-300+(i+1)*75} -650 H${-300+i*75}Z" fill="#d8352f"/>`).join('')}<path d="M-340 -760 H340 L300 -650 H-300Z" fill="none" stroke="#3a2e26" stroke-width="6"/>
+<rect x="-300" y="-220" width="600" height="220" fill="#8a5a3c" stroke="#3a2e26" stroke-width="7"/><rect x="-310" y="-240" width="620" height="30" fill="#6a4630" stroke="#3a2e26" stroke-width="6"/>
+${lozengeJar(-120,-240,1.1)}${lozengeJar(10,-240,1.1,['#4dabf7','#ffd43b','#e64980'])}${lozengeJar(140,-240,1.1,['#40c057','#fa8c16'])}
+<rect x="-90" y="-170" width="180" height="56" rx="8" fill="#f6efe1" stroke="#3a2e26" stroke-width="4"/><text x="0" y="-131" font-size="30" text-anchor="middle" fill="#8a1c3b" font-weight="700">মুদি দোকান</text></g>`;

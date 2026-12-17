@@ -16,6 +16,7 @@ h1{margin:34px 0 4px;text-align:center;font-size:34px}h2{margin:30px 40px 10px;f
 <h2>২. আসবাব</h2><div class="row" id="furn"></div>
 <h2>৩. রঙিন সাজের জিনিস (ফাঁকা বা ম্যাড়মেড়ে দৃশ্যে অন্তত একটা)</h2><div class="row" id="deco"></div>
 <h2>৪. ছোট জিনিস ও মোটিফ</h2><div class="row" id="small"></div>
+<h2>৫. বাইরের জায়গা (S01 পর্ব ৩ থেকে, ২০২৬-১২-১৭)</h2><div class="row" id="out"></div>
 <script>
 const NS='http://www.w3.org/2000/svg';
 const L=[
@@ -44,6 +45,12 @@ const L=[
  ['small',()=>chessBoard(330,1090,420,120),'দাবার বোর্ড','chessBoard(x,y,w,h)','S01-এর বোর্ড।'],
  ['small',()=>knight(540,900,1),'কাঠের ঘোড়া (দাবা)','knight(cx,cy,s)','S01-এর মূল জিনিস। চরিত্রের মতো, রং বদলায় না। scenes.js-এ।'],
  ['small',()=>`<rect x="560" y="840" width="160" height="130" fill="#9a6a3e"/>${steam(600,860,3)}`,'ধোঁয়া/ভাপ','steam(x,y,n)','গরম খাবার বা চায়ের ভাপ।'],
+ ['out',()=>alleyEvening(),'সন্ধের গলি (পুরো ব্যাকগ্রাউন্ড)','alleyEvening()','কমলা-বেগুনি আকাশ, দুপাশে দোতলা বাড়ি, জ্বলা জানলা, বিদ্যুতের খুঁটি। বাপের বাড়ির গলি।'],
+ ['out',()=>houseDoor(540,1262),'বাপের বাড়ির সদর দরজা','houseDoor(x,y)','কাঠের দুই পাল্লা, পেতলের কড়া, নামফলক ১২/বি, সিঁড়ির ধাপ।'],
+ ['out',()=>groceryShop(540,1262),'মুদির দোকান','groceryShop(x,y)','লাল-সাদা ডোরার ছাউনি, তাকে বয়াম আর প্যাকেট, কাউন্টারে লজেন্সের বয়াম। গলির মোড়।'],
+ ['small',()=>lozengeJar(540,1000,2),'লজেন্সের বয়াম','lozengeJar(x,y,s,cols)','লাল ঢাকনা, রঙিন লজেন্স। মুদির দোকানে।'],
+ ['small',()=>doorKey(540,900,3,-20),'পিতলের চাবি','doorKey(x,y,s,rot)','মেঘলার ব্যাগের পুরোনো চাবি।'],
+ ['small',()=>shoesPair(540,1000,2),'শুভর জুতো জোড়া','shoesPair(x,y,s)','কালো-ধূসর, পর্ব ১-এর বারান্দার জুতোর রং।'],
 ];
 for(const [sec,fn,name,code,desc] of L){
   const c=document.createElement('div');c.className='card';
